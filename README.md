@@ -97,6 +97,8 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-## 授權條款
+## 版權與授權條款
 
-本專案採用 [MIT License](LICENSE)。所有程式碼、研究報告與資料庫皆採潔淨室原創編寫，傳統曆法天文公式、古籍原文與歷史史實均屬公共領域文化遺產。
+Copyright © 2026 Zakk Chen ([zakk0610](https://github.com/zakk0610))
+
+本專案採用 [MIT License](LICENSE) 開源授權，歡迎自由使用、修改與散佈，使用時請保留原版權與授權宣告。專案內的程式碼、研究報告與整理資料皆採潔淨室原創編寫；傳統曆法天文公式、古籍原文與歷史史實均屬公共領域文化遺產。
