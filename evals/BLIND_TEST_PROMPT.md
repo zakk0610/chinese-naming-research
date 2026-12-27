@@ -1,8 +1,8 @@
-# GitHub 派工版：外部資料盲測與調優主 Prompt（`blind_gate.py` 強制把關）
+# 單人 Repo 派工版：外部資料盲測與調優主 Prompt（直推 `main` ＋ 報告寫入 Commit）
 
 > **適用環境**：可直接貼給任何支援 GitHub Repo 的 AI 開發代理（新開 Antigravity 對話、Claude Code、Codex、Jules 等）。
-> **目標 Repo**：`https://github.com/zakk0610/chinese-naming-research`（基準分支：`main`）
-> **設計重點**：除 `evals/blind_gate.py` 四重腳本門禁外，新增 **Git 分支隔離、裁判唯讀鎖定（禁止竄改門禁腳本）、防公開 Repo 污染盲測集，以及 Pull Request 交付驗收**。
+> **目標 Repo**：`https://github.com/zakk0610/chinese-naming-research`（`main` 分支）
+> **單人高效流程**：直接於 `main` 開發，**通過 `verify-release` 才 commit（將完整量化報告寫入 Commit Message）並直推 `origin main`**；未通過則禁止推送。
 
 ---
 
@@ -10,26 +10,26 @@
 
 ```markdown
 ### 任務目標
-請針對 GitHub 專案 `https://github.com/zakk0610/chinese-naming-research`（基準分支 `main`）中的 `chinese-naming` 系統（Python 確定性引擎＋離線字庫＋Antigravity Skill 規則），依照 `evals/accuracy_methodology.md` 的四層準確度定義，**全程透過 `evals/blind_gate.py` 門禁腳本把關**，完成一輪高標準、不縮水的：
+請針對 GitHub 專案 `https://github.com/zakk0610/chinese-naming-research`（`main` 分支）中的 `chinese-naming` 系統（Python 確定性引擎＋離線字庫＋Antigravity Skill 規則），依照 `evals/accuracy_methodology.md` 的四層準確度定義，**全程透過 `evals/blind_gate.py` 門禁腳本把關**，完成一輪高標準、不縮水的：
 
-**「外部 OOD 資料蒐集 → 加密封存盲測 → 根因診斷 → 泛化調優 → 封存終測驗收 → 開立 Pull Request」** 完整閉環。
+**「外部 OOD 資料蒐集 → 加密封存盲測 → 根因診斷 → 泛化調優 → 封存終測驗收 → 寫入 Commit 報告並推送 `main`」** 完整閉環。
 
 ---
 
 ### Stage 0：Git 環境初始化與唯讀邊界
-1. 確認工作區已同步 `https://github.com/zakk0610/chinese-naming-research` 最新 `main` 分支，並立即切出獨立開發分支：
+1. 確認工作區已同步 `https://github.com/zakk0610/chinese-naming-research` 最新 `main` 分支，並記下初始基準 commit（供結案稽核防竄改）：
    ```bash
-   git checkout main && git pull origin main
-   git checkout -b feat/blind-eval-tuning-<YYYYMMDD>
+   git checkout main && git pull --ff-only origin main
+   BASE_SHA=$(git rev-parse HEAD)
    ```
-   **嚴禁直接提交或強制推送到 `main`。**
+   *(單人專案可直接於 `main` 提交與推送，但**嚴禁 `git push --force`**，且**必須通過 Stage 5 `verify-release` 回傳 `0` 才准推送**。)*
 2. **裁判唯讀鐵律**：以下檔案為評測基礎設施，整輪任務期間**嚴禁修改或繞過**：
    - `evals/blind_gate.py`
    - `evals/accuracy_methodology.md`
    - `evals/training_and_seen_names.json`
    - `evals/seen_names_exclusion_list.txt`
-   *(結案前必驗證 `git diff main -- evals/blind_gate.py evals/accuracy_methodology.md evals/training_and_seen_names.json` 輸出為空。)*
-3. **保護盲測集不外洩到公開 Repo**：`evals/blind_runs/` 內所有產物（含 `.vault`、`.vault_key`、盲測題與明細）**嚴禁 `git add` 或推送到 GitHub**，避免公開盲測題遭未來爬蟲收錄而污染；最終只將純程式碼／字庫／Skill／測試改動推上分支，並把統計報告貼於 PR 內文。
+   *(結案前必驗證 `git diff $BASE_SHA -- evals/blind_gate.py evals/accuracy_methodology.md evals/training_and_seen_names.json` 輸出為空。)*
+3. **保護盲測題不外洩到公開 Repo**：`evals/blind_runs/` 內所有原始題目、明細、`.vault` 與 `.vault_key` **嚴禁 `git add` 或推送到 GitHub**（避免公開盲測題遭未來爬蟲收錄而污染）；Commit 中只提交泛化程式碼／字庫／Skill／測試改動，並將**不含具體題目的量化統計報告**寫入 Commit Message。
 
 ---
 
@@ -119,17 +119,16 @@ python3 evals/blind_gate.py verify-release --run-dir $RUN_DIR --dev-e2e $RUN_DIR
 
 ---
 
-### Stage 6：GitHub 交付（Pull Request，不直接動 `main`）
+### Stage 6：寫入 Commit 報告並直推 `main`
 1. 執行裁判完整性檢查（輸出必須為空）與 `git status` 確認未誤加 `evals/blind_runs/` 或 `.vault_key`：
    ```bash
-   git diff main -- evals/blind_gate.py evals/accuracy_methodology.md evals/training_and_seen_names.json
+   git diff $BASE_SHA -- evals/blind_gate.py evals/accuracy_methodology.md evals/training_and_seen_names.json
    git status -s
    ```
-2. 依功能分類整理乾淨的 commits 並推送分支 `feat/blind-eval-tuning-<YYYYMMDD>` 到 `origin`，建立指向 `main` 的 Pull Request：
-   - 若 `verify-release` 回傳 **`0`（PASS）**：開立正式 PR，內文必附：
-     1. Baseline vs. Final 指標對照表（`dev_blind` 與 `sealed_blind` 的 L1–L4、Composite、Fatal、過擬合分差 $|\Delta|$）
-     2. A/B 匿名對決勝率與 `release_report.md` 完整表格
-     3. 裁判檔案零變動證明與 `tests/` 100% 通過紀錄
-     4. 每項系統性改動的根因與泛化理由
-   - 若 `verify-release` 回傳 **非 `0`（FAIL）**：**嚴禁掩蓋或硬過**，改開標註 `[WIP / BLOCKED]` 的 Draft PR（或直接回報），誠實列出未達門檻項目、過擬合／退化分析與建議回滾的 commit。
+2. 依 `verify-release` 結果決定交付：
+   - **若回傳 `0`（PASS）**：直接提交至 `main` 並執行 `git push origin main`。**Commit Message 內文必須完整寫入**（不可含任何盲測原題或人名）：
+     1. Baseline vs. Final 量化指標對照（`dev_blind` 與 `sealed_blind` 的 L1–L4、Composite、Fatal、過擬合分差 $|\Delta|$）
+     2. A/B 匿名對決勝率與 `tests/` 通過數
+     3. 每項系統性修改的根因與泛化理由
+   - **若回傳非 `0`（FAIL）**：**禁止推送 `origin main`**！保留本機現場或提出建議回滾項目，誠實回報未達門檻項目與過擬合／退化分析。
 ```
