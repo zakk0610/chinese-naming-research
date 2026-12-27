@@ -688,28 +688,89 @@ function bindStoryForm() {
   document.getElementById("story-era").addEventListener("change", syncFictionAstroVisibility);
   syncFictionAstroVisibility();
 
-  document.querySelectorAll("[data-story-track]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const track = btn.dataset.storyTrack;
-      trackInput.value = track;
-      document.querySelectorAll("[data-story-track]").forEach((b) => b.classList.toggle("active", b === btn));
-      ficFields.classList.toggle("hidden", track !== "fiction");
-      realFields.classList.toggle("hidden", track !== "real");
-      if (track === "real") {
-        labelEl.textContent = "家庭期許、父母故事或想避開的字";
-        textEl.placeholder = "例：希望名字中性耐看、筆畫不要太複雜，長大後簽合約也穩重，避開近十年太常見的字。";
-      } else {
-        labelEl.textContent = "角色個性、出身背景與故事大綱";
-        textEl.placeholder = "例：南宋北地鏢局出身，表面是笑臉迎人的藥鋪掌櫃，其實為了十年前的滅門舊案暗中佈局，最後跟仇人同歸於盡。";
-      }
+  function setStoryTrack(track) {
+    trackInput.value = track;
+    document.querySelectorAll("[data-story-track]").forEach((b) => b.classList.toggle("active", b.dataset.storyTrack === track));
+    ficFields.classList.toggle("hidden", track !== "fiction");
+    realFields.classList.toggle("hidden", track !== "real");
+    if (track === "real") {
+      labelEl.textContent = "家庭期許、父母故事或想避開的字";
+      textEl.placeholder = "例：希望名字中性耐看、筆畫不要太複雜，長大後簽合約也穩重，避開近十年太常見的字。";
+    } else {
+      labelEl.textContent = "角色個性、出身背景與故事大綱";
+      textEl.placeholder = "例：南宋北地鏢局出身，表面是笑臉迎人的藥鋪掌櫃，其實為了十年前的滅門舊案暗中佈局，最後跟仇人同歸於盡。";
+    }
+  }
+
+  function setTier(tier) {
+    document.getElementById("story-tier").value = tier;
+    document.querySelectorAll("[data-tier]").forEach((b) => b.classList.toggle("active", b.dataset.tier === tier));
+  }
+
+  function setAlignments(values) {
+    const wanted = new Set(values);
+    document.querySelectorAll("#alignment-chips input").forEach((el) => {
+      el.checked = wanted.has(el.value);
     });
+  }
+
+  document.querySelectorAll("[data-story-track]").forEach((btn) => {
+    btn.addEventListener("click", () => setStoryTrack(btn.dataset.storyTrack));
   });
 
   // 階級四格按鈕
   document.querySelectorAll("[data-tier]").forEach((btn) => {
+    btn.addEventListener("click", () => setTier(btn.dataset.tier));
+  });
+
+  // 快速試用範例（自動填入設定並現場跑腳本驗收演示）
+  const storyPresets = {
+    wuxia_b: () => {
+      setStoryTrack("fiction");
+      document.getElementById("story-era").value = "宋遼金元／南宋武俠";
+      syncFictionAstroVisibility();
+      document.getElementById("story-fic-surname").value = "";
+      setTier("B");
+      document.getElementById("story-perspective").value = "both";
+      document.getElementById("story-fic-gender").value = "男、36 歲";
+      setAlignments(["good", "ironic", "bad"]);
+      document.getElementById("story-cast").value = "沈孤雲,顧清安";
+      textEl.value = "南宋北地鏢局出身，表面是笑臉迎人的藥鋪掌櫃，其實為了十年前的滅門舊案暗中佈局，最後跟仇人同歸於盡。";
+    },
+    humble_c: () => {
+      setStoryTrack("fiction");
+      document.getElementById("story-era").value = "宋遼金元／南宋武俠";
+      syncFictionAstroVisibility();
+      document.getElementById("story-fic-surname").value = "";
+      setTier("C");
+      document.getElementById("story-perspective").value = "both";
+      document.getElementById("story-fic-gender").value = "男、24 歲";
+      setAlignments(["humble", "tragic"]);
+      document.getElementById("story-cast").value = "沈孤雲,顧清安";
+      textEl.value = "災年被賣進大宅的粗使小廝，從小被主家隨口叫排行，逃荒落草後最恨別人再喊他原本的名字。";
+    },
+    real_baby: () => {
+      setStoryTrack("real");
+      document.getElementById("story-real-surname").value = "陳";
+      document.getElementById("story-real-gender").value = "中性";
+      document.getElementById("story-real-len").value = "雙名";
+      document.getElementById("story-birth-date").value = "2026-05-18";
+      document.getElementById("story-birth-time").value = "14:30";
+      document.getElementById("story-real-zodiac").value = "";
+      document.getElementById("story-real-astro").value = "";
+      document.getElementById("story-parents").value = "陳志明,林雅婷";
+      document.getElementById("story-gen-char").value = "";
+      textEl.value = "希望名字中性耐看、筆畫不要太複雜，長大後簽合約也穩重，避開近十年常撞名的字。";
+    },
+  };
+
+  document.querySelectorAll("[data-story-preset]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.getElementById("story-tier").value = btn.dataset.tier;
-      document.querySelectorAll("[data-tier]").forEach((b) => b.classList.toggle("active", b === btn));
+      const fn = storyPresets[btn.dataset.storyPreset];
+      if (fn) {
+        fn();
+        runGenerate(true);
+      }
     });
   });
 
