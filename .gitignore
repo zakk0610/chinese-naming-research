@@ -17,6 +17,8 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Local temporary eval outputs
+# Local temporary eval outputs & blind-run vaults/keys
 *.vault
+.vault_key
+evals/blind_runs/
 /tmp/
