@@ -85,6 +85,27 @@ class TestCalendarAndBaZi(unittest.TestCase):
                 back = cb.lunar_to_solar(lunar["lunar_year"], lunar["lunar_month"], lunar["lunar_day"], lunar["is_leap"])
                 self.assertEqual(back, d)
 
+    def test_vsop87_solar_term_precision_and_utc_reference(self) -> None:
+        """驗證 VSOP87D 二十四節氣精度（<= 1 分鐘）與非 120°E 經度交節前不被真太陽時偏移誤判月柱。"""
+        # 2000 與 2024 國際天文分至點標準（UTC+8）
+        refs = [
+            (2000, 0, dt.datetime(2000, 3, 20, 15, 35, tzinfo=dt.timezone(dt.timedelta(hours=8)))),
+            (2024, 0, dt.datetime(2024, 3, 20, 11, 6, tzinfo=dt.timezone(dt.timedelta(hours=8)))),
+            (2024, 90, dt.datetime(2024, 6, 21, 4, 51, tzinfo=dt.timezone(dt.timedelta(hours=8)))),
+            (2024, 180, dt.datetime(2024, 9, 22, 20, 44, tzinfo=dt.timezone(dt.timedelta(hours=8)))),
+            (2024, 270, dt.datetime(2024, 12, 21, 17, 20, tzinfo=dt.timezone(dt.timedelta(hours=8)))),
+        ]
+        for year, deg, expected_dt in refs:
+            actual_dt = cb.jd_ut_to_utc8(cb.find_solar_term_jd_ut(year, deg))
+            diff_sec = abs((actual_dt - expected_dt).total_seconds())
+            self.assertLessEqual(diff_sec, 60.0, f"{year} deg={deg} 誤差 {diff_sec:.1f}s 超過 60 秒")
+
+        # 2024 年立春約在 2024-02-04 16:27 UTC+8；於 16:22（交節前 5 分鐘）在東經 135°（真太陽時快 +60 分）
+        # 出生瞬間宇宙尚未立春，年柱仍須為癸卯、月柱仍須為乙丑
+        pre_lichun_east = cb.compute_chart(dt.date(2024, 2, 4), "16:22", lon=135.0)
+        self.assertEqual(pre_lichun_east["bazi"]["pillars"]["year"]["ganzhi"], "癸卯")
+        self.assertEqual(pre_lichun_east["bazi"]["pillars"]["month"]["ganzhi"], "乙丑")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -82,6 +82,67 @@ class TestNameEvaluator(unittest.TestCase):
         cliche = ne.evaluate_name("林", "梓涵", mode="real")
         self.assertTrue(len(cliche["cliche_alerts"]) > 0)
 
+    def test_oov_placeholder_and_wuge_incomplete(self) -> None:
+        """驗證遇字典未收錄字時，拼音與平仄以 ? 佔位且 --wuge 明確標示未完整計分。"""
+        res = ne.evaluate_name("陳", "𠀀遠", mode="real", include_wuge=True)
+        self.assertIn("?", res["phonetics_and_form"]["pinyin"])
+        self.assertEqual(len(res["phonetics_and_form"]["pingze"]), 3)
+        self.assertIn("?", res["phonetics_and_form"]["pingze"])
+        self.assertFalse(res["wuge"]["available"])
+        self.assertTrue(res["summary"]["wuge_incomplete"])
+        self.assertIn("不含五格", res["summary"]["verdict"])
+
+    def test_ironic_penalizes_explicit_bad_chars_and_ai_cliche(self) -> None:
+        """驗證偽君子反諷模式會對顯性煞字扣分，且創作模式能偵測常見 AI 套路名。"""
+        explicit_bad = ne.evaluate_name("羅", "血煞", mode="fiction", alignment="ironic")
+        self.assertLess(explicit_bad["fiction_evaluation"]["dramatic_fit_score"], 70)
+        self.assertTrue(any("反差扣分" in n for n in explicit_bad["fiction_evaluation"]["notes"]))
+
+        ai_cliche = ne.evaluate_name("蘇", "墨淵", mode="fiction", alignment="good")
+        self.assertTrue(len(ai_cliche["cliche_alerts"]) > 0)
+
+    def test_expanded_surname_and_trendy_detection(self) -> None:
+        """驗證擴充之台灣姓氏諧音（林/柯）與 2020s 爆款單字組合偵測。"""
+        lin_trap = ne.evaluate_name("林", "北安", mode="real")
+        self.assertTrue(len(lin_trap["phonetics_and_form"]["homophone_alerts"]) > 0)
+
+        ke_trap = ne.evaluate_name("柯", "以安", mode="real")
+        self.assertTrue(len(ke_trap["phonetics_and_form"]["homophone_alerts"]) > 0)
+
+        trendy_pair = ne.evaluate_name("江", "沐宸", mode="real")
+        self.assertTrue(len(trendy_pair["cliche_alerts"]) > 0)
+
+    def test_unihan_expanded_lexicon_coverage_and_aliases(self) -> None:
+        """驗證擴充後之 13,000+ 正體字庫覆蓋率與簡轉繁別名映射。"""
+        data = ne.load_data()
+        kx = data["kangxi"]
+        self.assertGreaterEqual(len(kx["chars"]), 13000)
+        for ch, expected_rad in (("瀲", "水"), ("顓", "頁"), ("頊", "頁"), ("韞", "韋"), ("纘", "糸")):
+            info = ne.lookup_char(ch, kx)
+            self.assertIsNotNone(info, f"應收錄正體字「{ch}」")
+            self.assertEqual(info["rad"], expected_rad)
+        # 簡體別名自動對應正體
+        simp = ne.lookup_char("泽", kx)
+        self.assertIsNotNone(simp)
+        self.assertEqual(simp["resolved"], "澤")
+
+    def test_radical_level_branch_linkage_and_compound_surname_split(self) -> None:
+        """驗證康熙強部首雙層地支聯動比對與複姓拆分（不誤把複姓第二字當名）。"""
+        # 釀(酉部)命中忌酉、駝(馬部)命中忌午
+        res_you = ne.evaluate_name("趙", "釀清", mode="real", avoid_branches=["酉"])
+        self.assertTrue(res_you["bazi_and_linkage"]["hard_reject_by_linkage"])
+        res_wu = ne.evaluate_name("趙", "駝山", mode="real", avoid_branches=["午"])
+        self.assertTrue(res_wu["bazi_and_linkage"]["hard_reject_by_linkage"])
+
+        # 父母為複姓「歐陽志遠」，候選名含「陽」不應誤觸父母名「志遠」家諱
+        res_compound = ne.evaluate_name("歐陽", "陽明", mode="real", parents="歐陽志遠,林淑芳")
+        self.assertTrue(res_compound["family_and_taboo"]["passed"])
+
+        # 同拼異調（書 shu1 vs 淑 shu2）僅列軟提醒，不誤判硬家諱
+        res_soft = ne.evaluate_name("周", "書安", mode="real", parents="周建華,陳淑芬")
+        self.assertTrue(res_soft["family_and_taboo"]["passed"])
+        self.assertTrue(len(res_soft["family_and_taboo"]["soft_phonetic_notes"]) > 0)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -201,21 +201,111 @@ def jd_ut_to_utc8(jd_ut: float) -> dt.datetime:
     return jd_to_gregorian_utc(jd_ut + 8.0 / 24.0).replace(tzinfo=dt.timezone(dt.timedelta(hours=8)))
 
 
+# VSOP87D 地球日心黃經週期項（Jean Meeus, Astronomical Algorithms, Appendix III；單位 1e-8 rad）
+EARTH_L0_TERMS = [
+    (175347046, 0.0, 0.0),
+    (3341656, 4.6692568, 6283.07585),
+    (34894, 4.6261, 12566.1517),
+    (3497, 2.7441, 5753.3849),
+    (3418, 2.8289, 3.5231),
+    (3136, 3.6277, 77713.7715),
+    (2676, 4.4181, 7860.4194),
+    (2343, 6.1352, 3930.2097),
+    (1324, 0.7425, 11506.7698),
+    (1273, 2.0371, 529.691),
+    (1199, 1.1096, 1577.3435),
+    (990, 5.233, 5884.927),
+    (902, 2.045, 26.298),
+    (857, 3.508, 398.149),
+    (780, 1.179, 5223.694),
+    (753, 2.533, 5507.553),
+    (505, 4.583, 18849.228),
+    (492, 4.205, 775.523),
+    (357, 2.92, 0.067),
+    (317, 5.849, 11790.629),
+    (284, 1.899, 796.298),
+    (271, 0.315, 10977.079),
+    (243, 0.345, 5486.778),
+    (206, 4.806, 2544.314),
+    (205, 1.869, 5573.143),
+    (202, 2.458, 6069.777),
+    (156, 0.833, 213.299),
+    (132, 3.411, 2942.463),
+    (126, 1.083, 20.775),
+    (115, 0.645, 0.98),
+]
+EARTH_L1_TERMS = [
+    (628331966747, 0.0, 0.0),
+    (206059, 2.678235, 6283.07585),
+    (4303, 2.6351, 12566.1517),
+    (425, 1.59, 3.523),
+    (119, 5.796, 26.298),
+    (109, 2.966, 1577.344),
+    (93, 2.59, 18849.23),
+    (72, 1.14, 529.69),
+    (68, 1.87, 398.15),
+    (67, 4.41, 5507.55),
+    (59, 2.89, 5223.69),
+    (56, 2.17, 155.42),
+    (45, 0.4, 796.3),
+    (36, 0.47, 775.52),
+    (29, 2.65, 7.11),
+]
+EARTH_L2_TERMS = [
+    (52919, 0.0, 0.0),
+    (8720, 1.0721, 6283.0758),
+    (309, 0.867, 12566.152),
+    (27, 0.05, 3.52),
+    (16, 5.19, 26.3),
+    (16, 3.68, 155.42),
+]
+EARTH_L3_TERMS = [
+    (289, 5.844, 6283.076),
+    (35, 0.0, 0.0),
+    (17, 5.49, 12566.15),
+]
+EARTH_L4_TERMS = [(114, 3.142, 0.0), (8, 4.13, 6283.08)]
+EARTH_L5_TERMS = [(1, 3.14, 0.0)]
+
+
 def solar_apparent_longitude(jde: float) -> float:
-    """Jean Meeus Ch. 25 太陽地心視黃經（度）。"""
-    t = (jde - 2451545.0) / 36525.0
-    l0 = norm_deg(280.46646 + 36000.76983 * t + 0.0003032 * t * t)
-    m = norm_deg(357.52911 + 35999.05029 * t - 0.0001537 * t * t)
-    m_rad = math.radians(m)
-    c = (
-        (1.914602 - 0.004817 * t - 0.000014 * t * t) * math.sin(m_rad)
-        + (0.019993 - 0.000101 * t) * math.sin(2 * m_rad)
-        + 0.000289 * math.sin(3 * m_rad)
-    )
-    true_lon = l0 + c
-    omega = math.radians(125.04 - 1934.136 * t)
-    apparent = true_lon - 0.00569 - 0.00478 * math.sin(omega)
-    return norm_deg(apparent)
+    """VSOP87D 高精度太陽地心視黃經（度；Meeus Ch.25 & Appendix III，含 FK5、章動與光行差）。"""
+    tau = (jde - 2451545.0) / 365250.0
+
+    def _sum_terms(terms: list[tuple[int, float, float]]) -> float:
+        return sum(a * math.cos(b + c * tau) for a, b, c in terms)
+
+    l_rad = (
+        _sum_terms(EARTH_L0_TERMS)
+        + _sum_terms(EARTH_L1_TERMS) * tau
+        + _sum_terms(EARTH_L2_TERMS) * (tau**2)
+        + _sum_terms(EARTH_L3_TERMS) * (tau**3)
+        + _sum_terms(EARTH_L4_TERMS) * (tau**4)
+        + _sum_terms(EARTH_L5_TERMS) * (tau**5)
+    ) / 1e8
+    theta = norm_deg(math.degrees(l_rad) + 180.0)
+
+    # FK5 系統修正（Meeus Ch.25）
+    t = tau * 10.0
+    d_theta = -0.09033 / 3600.0
+
+    # IAU 1980 黃經章動主項（Meeus Ch.22）
+    omega = math.radians(125.04452 - 1934.136261 * t)
+    l_sun = math.radians(280.4665 + 36000.7698 * t)
+    l_moon = math.radians(218.3165 + 481267.8813 * t)
+    d_psi = (
+        -17.20 * math.sin(omega)
+        - 1.32 * math.sin(2.0 * l_sun)
+        - 0.23 * math.sin(2.0 * l_moon)
+        + 0.21 * math.sin(2.0 * omega)
+    ) / 3600.0
+
+    # 週年光行差（-20.4898" / R）
+    m_rad = math.radians(357.52911 + 35999.05029 * t)
+    earth_r = 1.00014 - 0.01671 * math.cos(m_rad) - 0.00014 * math.cos(2.0 * m_rad)
+    aberr = (-20.4898 / earth_r) / 3600.0
+
+    return norm_deg(theta + d_theta + d_psi + aberr)
 
 
 def lunar_apparent_longitude(jde: float) -> float:
@@ -762,11 +852,12 @@ def compute_chart(
         true_dt, offset_min = clock_dt, 0.0
         eff_dt = clock_dt
 
-    # 轉 UTC 計算精確儒略日（UTC+8 減 8 小時）
-    utc_hour = eff_dt.hour + eff_dt.minute / 60.0 + eff_dt.second / 3600.0 - 8.0
-    jd_ut = gregorian_to_jd(eff_dt.year, eff_dt.month, eff_dt.day, utc_hour)
+    # 節氣交節為全球同時發生之天文時刻，須以標準鐘錶時刻（UTC+8 減 8 小時）計算絕對 jd_ut；
+    # 真太陽時 eff_dt 則專責決定當地日柱（含晚子時）與時柱。
+    utc_hour = clock_dt.hour + clock_dt.minute / 60.0 + clock_dt.second / 3600.0 - 8.0
+    jd_ut = gregorian_to_jd(clock_dt.year, clock_dt.month, clock_dt.day, utc_hour)
 
-    ym = get_year_month_pillars(jd_ut, eff_dt.year)
+    ym = get_year_month_pillars(jd_ut, clock_dt.year)
     y_stem, y_branch = ym["year_pillar"]
     m_stem, m_branch = ym["month_pillar"]
 
@@ -886,8 +977,10 @@ def format_markdown(res: dict[str, Any]) -> str:
         f"- **農曆**：{lunar['display']}",
     ]
     if inp["true_solar_time"]:
+        lon_val = float(inp["longitude"])
+        lon_label = f"東經 {lon_val}°" if lon_val >= 0 else f"西經 {abs(lon_val)}°"
         lines.append(
-            f"- **真太陽時**（東經 {inp['longitude']}°）：{inp['true_solar_time']}（偏移 {inp['true_solar_offset_min']:+.2f} 分鐘）"
+            f"- **真太陽時**（{lon_label}）：{inp['true_solar_time']}（偏移 {inp['true_solar_offset_min']:+.2f} 分鐘）"
         )
     if inp["late_zi_note"]:
         lines.append(f"- **子時提醒**：{inp['late_zi_note']}")

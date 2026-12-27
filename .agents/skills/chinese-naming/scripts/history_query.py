@@ -13,14 +13,27 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 DATA_PATH = SCRIPT_DIR.parent / "data" / "historical_figures_2000.json"
 
 
+DYNASTY_ALIASES = {
+    "先秦": "先秦", "春秋": "先秦", "戰國": "先秦", "春秋戰國": "先秦", "周": "先秦", "周代": "先秦",
+    "秦漢": "秦漢", "秦": "秦漢", "秦代": "秦漢", "漢": "秦漢", "漢代": "秦漢", "西漢": "秦漢", "東漢": "秦漢",
+    "魏晉南北朝": "魏晉南北朝", "魏晉": "魏晉南北朝", "南北朝": "魏晉南北朝", "三國": "魏晉南北朝", "六朝": "魏晉南北朝",
+    "隋唐五代": "隋唐五代", "隋": "隋唐五代", "隋唐": "隋唐五代", "唐": "隋唐五代", "唐代": "隋唐五代", "五代": "隋唐五代",
+    "宋遼金元": "宋遼金元", "宋": "宋遼金元", "宋代": "宋遼金元", "北宋": "宋遼金元", "南宋": "宋遼金元", "遼": "宋遼金元", "金": "宋遼金元", "元": "宋遼金元", "元代": "宋遼金元",
+    "明": "明", "明代": "明", "明朝": "明",
+    "清": "清", "清代": "清", "清朝": "清",
+    "近現代": "近現代", "民國": "近現代", "現代": "近現代", "當代": "近現代",
+}
+GENDER_ALIASES = {"M": "M", "m": "M", "男": "M", "男性": "M", "F": "F", "f": "F", "女": "F", "女性": "F"}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="檢索中華 3,000 年 2,000 位歷史人物命名資料庫")
-    parser.add_argument("--dynasty", help="篩選朝代（先秦/秦漢/魏晉南北朝/隋唐五代/宋遼金元/明/清/近現代）")
+    parser.add_argument("--dynasty", help="篩選朝代（先秦/秦漢/魏晉南北朝/隋唐五代/宋遼金元/明/清/近現代；支援口語別名如 唐代、明代）")
     parser.add_argument("--era", help="細分時期關鍵字（如 南宋、盛唐、三國、台灣）")
     parser.add_argument("--philosophy", help="主命名哲學（如 儒家德行、志向抱負、典籍引據）")
     parser.add_argument("--classic", help="典籍出處關鍵字（如 詩經、楚辭、論語、周易、莊子）")
     parser.add_argument("--relation", help="名與字關係（同義互訓/反義相對/連類延展/因果對應/典故拆分/排行字輩）")
-    parser.add_argument("--gender", choices=["M", "F"], help="性別篩選")
+    parser.add_argument("--gender", help="性別篩選（M/F 或 男/女）")
     parser.add_argument("--domain", help="領域篩選（如 文學藝術、政治軍事、思想哲學、科學技術）")
     parser.add_argument("--keyword", help="全文關鍵字（搜尋姓名、字、號、標籤、解析）")
     parser.add_argument("--name-length", type=int, help="名長度篩選（1=單名, 2=雙名）")
@@ -29,6 +42,12 @@ def main() -> int:
     parser.add_argument("--json", action="store_true", help="以 JSON 格式輸出")
     args = parser.parse_args()
 
+    norm_dynasty = DYNASTY_ALIASES.get(args.dynasty, args.dynasty) if args.dynasty else None
+    norm_gender = GENDER_ALIASES.get(args.gender) if args.gender else None
+    if args.gender and not norm_gender:
+        print(f"錯誤：不支援的性別值「{args.gender}」，請使用 M/F 或 男/女。", file=sys.stderr)
+        return 2
+
     if not DATA_PATH.exists():
         print(f"錯誤：找不到資料庫 {DATA_PATH}", file=sys.stderr)
         return 1
@@ -36,9 +55,9 @@ def main() -> int:
     records = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     matched = []
     for r in records:
-        if args.dynasty and r["dynasty"] != args.dynasty:
+        if norm_dynasty and r["dynasty"] != norm_dynasty:
             continue
-        if args.era and args.era not in (r.get("era_detail") or "") and args.era not in (r.get("explanation") or ""):
+        if args.era and args.era not in (r.get("era_detail") or ""):
             continue
         if args.philosophy and args.philosophy not in r["philosophy_primary"]:
             continue
@@ -46,7 +65,7 @@ def main() -> int:
             continue
         if args.relation and args.relation != r.get("name_courtesy_relation"):
             continue
-        if args.gender and r["gender"] != args.gender:
+        if norm_gender and r["gender"] != norm_gender:
             continue
         if args.domain and args.domain not in r["domain"]:
             continue

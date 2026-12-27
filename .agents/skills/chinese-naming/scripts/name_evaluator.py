@@ -20,6 +20,25 @@ DATA_DIR = SCRIPT_DIR.parent / "data"
 ELEMENT_GENERATES = {"木": "火", "火": "土", "土": "金", "金": "水", "水": "木"}
 ELEMENT_CONTROLS = {"木": "土", "土": "水", "水": "火", "火": "金", "金": "木"}
 
+# 常見中華複姓清單（供 --cast 與 --parents 正確拆分姓與名）
+COMPOUND_SURNAMES = {
+    "歐陽", "上官", "司馬", "司徒", "司空", "司寇", "諸葛", "夏侯", "獨孤", "皇甫",
+    "端木", "軒轅", "公孫", "長孫", "慕容", "宇文", "尉遲", "東方", "西門", "南宮",
+    "北堂", "令狐", "聞人", "赫連", "百里", "申屠", "太叔", "鮮于", "淳于", "單于",
+    "呼延", "拓跋", "鍾離", "澹臺", "公羊", "公冶", "宗政", "濮陽", "仲孫", "叔孫",
+    "季孫", "漆雕", "樂正", "宰父", "穀梁", "巫馬", "梁丘", "左丘", "東門", "西宮",
+    "閭丘", "万俟", "顓孫", "段干",
+}
+
+
+def split_full_name_given(full_name: str) -> str:
+    """從完整姓名拆分出「名」部分（支援常見複姓）。"""
+    s = full_name.strip()
+    if len(s) >= 3 and s[:2] in COMPOUND_SURNAMES:
+        return s[2:]
+    return s[1:] if len(s) >= 2 else s
+
+
 # 常見明顯偏旁五行強標識（供字庫補充判定用）
 STRONG_RADICAL_WX = {
     "水": "水", "雨": "水", "冫": "水",
@@ -215,23 +234,28 @@ def evaluate_phonetics_and_form(
     tones = [c["tone"] for c in char_infos if c]
     inits = [c["init"] for c in char_infos if c]
     fins = [c["fin"] for c in char_infos if c]
-    pinyins = [c["py"] for c in char_infos if c]
+    pinyins_aligned: list[str | None] = [c["py"] if c else None for c in char_infos]
+    pinyins = [p for p in pinyins_aligned if p is not None]
     strokes = [c["kx"] for c in char_infos if c]
+    has_missing = any(c is None for c in char_infos)
 
-    # 1. 平仄檢查（1/2 = 平, 3/4 = 仄）
-    pz = ["平" if t in (1, 2) else "仄" for t in tones]
+    # 1. 平仄檢查（1/2 = 平, 3/4 = 仄；未收錄字以 ? 佔位，避免三字名誤顯為兩字平仄）
+    pz_aligned = [("平" if c["tone"] in (1, 2) else "仄") if c else "?" for c in char_infos]
+    pz = [x for x in pz_aligned if x != "?"]
     tone_score = 4
-    if len(pz) >= 3 and len(set(pz)) == 1:
+    if has_missing:
+        warnings.append("含字典未收錄字元，拼音與平仄以「?」佔位，部分音韻連讀請人工覆核。")
+    if not has_missing and len(pz) >= 3 and len(set(pz)) == 1:
         warnings.append(f"全為「{''.join(pz)}」（三{pz[0]}），聲調缺乏起伏（若是武俠/反派刻意追求壓迫感則可例外）。")
         tone_score -= 2
-    elif len(tones) >= 2 and tones[-2] == tones[-1] == 3:
+    elif not has_missing and len(tones) >= 2 and tones[-2] == tones[-1] == 3:
         warnings.append("名兩字連用三聲（上聲連讀易變調拗口）。")
         tone_score -= 1
-    elif len(tones) >= 2 and tones[-2] == tones[-1] == 4:
+    elif not has_missing and len(tones) >= 2 and tones[-2] == tones[-1] == 4:
         warnings.append("名兩字連用去聲，語氣較急促硬朗（現實取名略顯剛硬，反派／武人則具威壓感）。")
         tone_score -= 1
-    else:
-        positives.append(f"平仄「{''.join(pz)}」錯落有致，唸來順口。")
+    elif pz:
+        positives.append(f"平仄「{''.join(pz_aligned)}」錯落有致，唸來順口。")
 
     # 2. 聲母與韻母撞車檢查（聲學防撞核心）
     init_score = 2
@@ -261,17 +285,20 @@ def evaluate_phonetics_and_form(
         if form_score == 4:
             positives.append("筆畫疏密適中，書寫視覺均衡。")
 
-    # 4. 國語／姓氏／台語諧音檢查
+    # 4. 國語／姓氏／台語諧音檢查（按實際位置對齊，避免缺字導致錯位誤判）
     homophone_alerts: list[str] = []
     # 4a. 姓氏專屬陷阱
     s_rule = taboo_data["surname_trap_rules"].get(surname_str)
-    if s_rule and len(pinyins) >= len(surname_str) + 1:
-        first_given_py = pinyins[len(surname_str)]
-        if first_given_py in s_rule["avoid_pinyin"]:
+    if s_rule and len(pinyins_aligned) >= len(surname_str) + 1:
+        first_given_py = pinyins_aligned[len(surname_str)]
+        if first_given_py and first_given_py in s_rule["avoid_pinyin"]:
             homophone_alerts.append(f"姓氏諧音雷區：{s_rule['note']}")
     # 4b. 連續兩字國語諧音黑名單
-    for i in range(len(pinyins) - 1):
-        pair = [pinyins[i], pinyins[i + 1]]
+    for i in range(len(pinyins_aligned) - 1):
+        py_a, py_b = pinyins_aligned[i], pinyins_aligned[i + 1]
+        if not py_a or not py_b:
+            continue
+        pair = [py_a, py_b]
         for trap in taboo_data["mandarin_homophone_traps"]:
             if trap["pinyin_seq"] == pair:
                 homophone_alerts.append(f"國語諧音警示（{full_chars[i]}{full_chars[i+1]}）：{trap['warning']}")
@@ -289,26 +316,30 @@ def evaluate_phonetics_and_form(
         if full_name == bad_fig:
             homophone_alerts.append(f"與歷史負面人物「{bad_fig}」完全同名，現實取名必避！")
 
-    # 6. 群體角色聲學防撞（--cast）
+    # 6. 群體角色聲學防撞（--cast；支援複姓與位置對齊）
     cast_collisions: list[str] = []
-    given_py_set = set(pinyins[len(surname_str):])
+    given_py_list = [p for p in pinyins_aligned[len(surname_str):] if p]
+    given_py_set = set(given_py_list)
+    last_given_py = pinyins_aligned[-1] if pinyins_aligned else None
     for other in cast_names:
         other = other.strip()
         if not other or other == full_name:
             continue
+        other_given = split_full_name_given(other)
         other_chars = list(other)
         # 檢查同字
         shared_chars = (set(given_str) & set(other_chars))
         if shared_chars:
             cast_collisions.append(f"與現有角色「{other}」撞字：{''.join(sorted(shared_chars))}")
-        # 檢查尾字同音或相同姓氏＋相似名音
-        o_infos = [lookup_char(c, kx_data) for c in other_chars]
-        o_pys = [x["py"] for x in o_infos if x]
-        if o_pys and pinyins:
-            if o_pys[-1] == pinyins[-1]:
-                cast_collisions.append(f"與現有角色「{other}」尾字同音（{pinyins[-1]}），對話中易混聽")
-            elif len(given_py_set & set(o_pys[1:])) > 0:
-                cast_collisions.append(f"與現有角色「{other}」名音重疊（{'/'.join(sorted(given_py_set & set(o_pys[1:])))}）")
+        # 檢查尾字同音或名音重疊（正確拆分複姓之名）
+        o_given_infos = [lookup_char(c, kx_data) for c in list(other_given)]
+        o_given_pys_aligned = [x["py"] if x else None for x in o_given_infos]
+        o_last_py = o_given_pys_aligned[-1] if o_given_pys_aligned else None
+        o_given_py_set = {p for p in o_given_pys_aligned if p}
+        if o_last_py and last_given_py and o_last_py == last_given_py:
+            cast_collisions.append(f"與現有角色「{other}」尾字同音（{last_given_py}），對話中易混聽")
+        elif given_py_set and o_given_py_set and (given_py_set & o_given_py_set):
+            cast_collisions.append(f"與現有角色「{other}」名音重疊（{'/'.join(sorted(given_py_set & o_given_py_set))}）")
 
     # 7. 嘴邊四句口語壓測（專供小說創作與生活實際朗讀）
     first_given = given_str[0] if given_str else ""
@@ -321,11 +352,12 @@ def evaluate_phonetics_and_form(
     ]
 
     return {
-        "pinyin": " ".join(pinyins) if pinyins else "（含未收錄字）",
+        "pinyin": " ".join(p if p else "?" for p in pinyins_aligned) if full_chars else "（含未收錄字）",
         "tones": tones,
-        "pingze": "".join(pz),
+        "pingze": "".join(pz_aligned),
         "initials": inits,
         "finals": fins,
+        "has_missing_chars": has_missing,
         "score": max(0, min(10, tone_score + init_score + form_score)),
         "max_score": 10,
         "positives": positives,
@@ -344,23 +376,38 @@ def evaluate_parents_and_family(
     generation_char: str | None,
     kx_data: dict[str, Any],
 ) -> dict[str, Any]:
-    """檢核直系長輩／父母避諱（同字、同音）與家族字輩固定條件。"""
+    """檢核直系長輩／父母避諱（同字與同音同調為硬性家諱，同拼異調列軟提醒）與家族字輩固定條件。"""
     taboo_hits: list[str] = []
+    hard_taboo_hits: list[str] = []
+    soft_phonetic_notes: list[str] = []
     gen_check = None
 
     if parents_str:
         parent_names = [p.strip() for p in parents_str.replace("、", ",").replace("，", ",").split(",") if p.strip()]
-        given_pys = {c["py"] for c in given_infos if c}
+        given_py_tones: dict[str, set[int]] = {}
+        for c in given_infos:
+            if c:
+                given_py_tones.setdefault(c["py"], set()).add(c["tone"])
         for pname in parent_names:
-            # 扣除姓氏僅看長輩之「名」（若只給單字則直接比對）
-            p_given = pname[1:] if len(pname) >= 2 else pname
+            # 扣除姓氏僅看長輩之「名」（支援複姓；若只給單字則直接比對）
+            p_given = split_full_name_given(pname)
             for ch in given_str:
                 if ch in p_given:
-                    taboo_hits.append(f"犯家諱（同字）：「{ch}」與長輩「{pname}」名中用字重複。")
+                    msg = f"【硬性家諱·同字】「{ch}」與長輩「{pname}」名中用字重複，現實取名必避。"
+                    taboo_hits.append(msg)
+                    hard_taboo_hits.append(msg)
             for pch in p_given:
+                if pch in given_str:
+                    continue  # 已於同字家諱通報，避免重複計次
                 pinfo = lookup_char(pch, kx_data)
-                if pinfo and pinfo["py"] in given_pys:
-                    taboo_hits.append(f"犯家諱（同音）：與長輩「{pname}」名中「{pch}({pinfo['py']})」同音，請確認家族是否在乎音諱。")
+                if pinfo and pinfo["py"] in given_py_tones:
+                    if pinfo["tone"] in given_py_tones[pinfo["py"]]:
+                        msg = f"【音諱警示·同音同調】與長輩「{pname}」名中「{pch}({pinfo['py']}{pinfo['tone']})」同音同調，建議避開。"
+                        taboo_hits.append(msg)
+                        hard_taboo_hits.append(msg)
+                    else:
+                        msg = f"【音諱提醒·同音異調】與長輩「{pname}」名中「{pch}({pinfo['py']}{pinfo['tone']})」同拼異調（非硬性家諱），請確認家族是否在乎音近。"
+                        soft_phonetic_notes.append(msg)
 
     if generation_char:
         if generation_char in given_str:
@@ -371,6 +418,8 @@ def evaluate_parents_and_family(
 
     return {
         "taboo_hits": taboo_hits,
+        "hard_taboo_hits": hard_taboo_hits,
+        "soft_phonetic_notes": soft_phonetic_notes,
         "generation_check": gen_check,
         "passed": len(taboo_hits) == 0 and (gen_check is None or gen_check["matched"]),
     }
@@ -415,21 +464,28 @@ def evaluate_bazi_and_linkage(
             wx_score = min(30, wx_score * 2)
         wx_score = min(30, wx_score)
 
-    # 命局地支合沖刑害聯動審查（15 分，命中必避地支直接標記高風險）
+    # 命局地支合沖刑害聯動審查（15 分，支援「康熙強部首＋靜態例字」雙層比對；命中必避地支直接標記高風險）
     branch_roots = zodiac_data["branch_root_chars"]
+    branch_radicals = zodiac_data.get("branch_strict_radicals", {})
     linkage_score = 15
     linkage_alerts: list[str] = []
     linkage_bonuses: list[str] = []
     hard_reject = False
 
-    for ch in given_chars:
+    for ch, info in zip(given_chars, given_infos):
+        rad = info["rad"] if info else ""
         for br in avoid_branches:
-            if ch in branch_roots.get(br, []):
+            hit_char = ch in branch_roots.get(br, [])
+            hit_rad = bool(rad and rad in branch_radicals.get(br, []))
+            if hit_char or hit_rad:
                 linkage_score = max(0, linkage_score - 10)
-                linkage_alerts.append(f"「{ch}」含必避地支「{br}」字根，恐引動原局忌神合局或沖刑日支（建議淘汰）")
+                via = f"部首「{rad}」" if (hit_rad and not hit_char) else "字根"
+                linkage_alerts.append(f"「{ch}」含必避地支「{br}」{via}，恐引動原局忌神合局或沖刑日支（建議淘汰）")
                 hard_reject = True
         for br in bonus_branches:
-            if ch in branch_roots.get(br, []):
+            hit_char = ch in branch_roots.get(br, [])
+            hit_rad = bool(rad and rad in branch_radicals.get(br, []))
+            if hit_char or hit_rad:
                 linkage_bonuses.append(f"「{ch}」含喜用聯動地支「{br}」字根，助原局喜神合化")
 
     # 生肖參考（僅供輔助，明示次於八字）
@@ -490,6 +546,11 @@ def evaluate_fiction_alignment(
         if hits:
             score += 16
             notes.append(f"含反派煞氣／冷峻字「{''.join(hits)}」，壓迫感與惡相辨識度強。")
+        melodrama_hits = [c for c in given_chars if c in lex.get("explicit_melodramatic_bad_chars", [])]
+        if melodrama_hits:
+            notes.append(
+                f"寫實提醒：含顯性玄幻／武俠煞字「{''.join(melodrama_hits)}」，適用於奇幻武俠強反派；若屬現代商戰或寫實懸疑題材，建議改用冷硬克制字彙以免臉譜化出戲。"
+            )
         if tones and tones[-1] == 4:
             score += 10
             notes.append("尾字為去聲（四聲），急喊或冷喝時具斬釘截鐵的威壓感。")
@@ -502,12 +563,16 @@ def evaluate_fiction_alignment(
 
     elif alignment == "ironic":
         hits = [c for c in given_chars if c in lex["ironic_hypocrite_chars"]]
+        bad_hits = [c for c in given_chars if c in lex["bad_villain_chars"]]
         if hits:
             score += 18
             notes.append(f"精準使用高德清名用字「{''.join(hits)}」，與角色陰險本性形成強烈「衣冠禽獸」反諷張力。")
         else:
             notes.append("未命中傳統高德詞彙，若欲強化偽君子反差，可改採仁、德、謙、君、正、群、清等字。")
-        if len(set(pz)) > 1:
+        if bad_hits:
+            score -= 15
+            notes.append(f"反差扣分：含顯性煞氣／冷峻字「{''.join(bad_hits)}」，過於直白而失去「衣冠禽獸」溫文禮教偽裝感。")
+        elif len(set(x for x in pz if x != "?")) > 1:
             score += 8
             notes.append("表面聲調溫潤和雅，極具欺騙性與禮教偽裝感。")
 
@@ -596,15 +661,23 @@ def evaluate_name(
     )
     family = evaluate_parents_and_family(surname, given, g_infos, parents, generation_char, kx_data)
 
-    # 爆款重名風險檢查（現實模式專用）
+    # 爆款重名風險（現實模式）與創作 AI 套路名風險（創作模式）
     trendy = taboo_data["trendy_overused"]
     cliche_alerts: list[str] = []
-    if given in trendy["top_cliche_pairs"]:
-        cliche_alerts.append(f"「{given}」屬於當代高重名爆款組合，現實取名重名率極高。")
+    if mode == "real":
+        if given in trendy["top_cliche_pairs"]:
+            cliche_alerts.append(f"「{given}」屬於當代高重名爆款組合，現實取名重名率極高。")
+        else:
+            overused_hits = [c for c in g_chars if c in set(trendy["male_chars"]) | set(trendy["female_chars"])]
+            if len(overused_hits) >= 2:
+                cliche_alerts.append(f"名兩字皆為 2010s–2020s 高頻爆款字（{'、'.join(overused_hits)}），時代標籤感較重。")
     else:
-        overused_hits = [c for c in g_chars if c in set(trendy["male_chars"]) | set(trendy["female_chars"])]
-        if len(overused_hits) >= 2:
-            cliche_alerts.append(f"名兩字皆為 2010s–2020s 高頻爆款字（{'、'.join(overused_hits)}），時代標籤感較重。")
+        fic_lex = taboo_data.get("fiction_alignment_lexicon", {})
+        full_name_str = surname + given
+        if full_name_str in fic_lex.get("fiction_ai_cliche_full_names", []):
+            cliche_alerts.append(f"「{full_name_str}」屬於常見 AI／網文高頻套路名，創作辨識度偏低，建議替換。")
+        elif given in fic_lex.get("fiction_ai_cliche_given_names", []):
+            cliche_alerts.append(f"名「{given}」屬於常見網文／AI 套路字組，建議改採更具時代與階層特色之用字。")
 
     wuge_res = compute_wuge(s_infos, g_infos, wuge_data, fav, unfav) if include_wuge else None
 
@@ -651,6 +724,7 @@ def evaluate_name(
             safety_score -= 4
         safety_score = max(0, safety_score)
 
+        wuge_incomplete = bool(include_wuge and (not wuge_res or not wuge_res.get("available")))
         if include_wuge and wuge_res and wuge_res.get("available"):
             # 八字30 + 聯動15 + 五格20 + 三才15 + 音韻字形10 + 避諱安全10 = 100
             total_score = (
@@ -673,10 +747,29 @@ def evaluate_name(
 
         total_score = max(0, min(100, total_score))
         grade = "S" if total_score >= 90 else "A" if total_score >= 80 else "B" if total_score >= 70 else "C" if total_score >= 60 else "D"
-        verdict = "淘汰建議（觸犯命局必避地支或嚴重家諱）" if (bazi_eval["hard_reject_by_linkage"] or family["taboo_hits"]) else f"評級 {grade}（{total_score}/100）"
-        result["summary"] = {"total_score": total_score, "grade": grade, "verdict": verdict, "wuge_enabled": include_wuge}
+        hard_taboos = family.get("hard_taboo_hits", family["taboo_hits"])
+        if bazi_eval["hard_reject_by_linkage"] or hard_taboos:
+            verdict = "淘汰建議（觸犯命局必避地支或嚴重家諱）"
+        else:
+            notes_suffix = []
+            if wuge_incomplete:
+                notes_suffix.append("不含五格：含未收錄字")
+            if family.get("soft_phonetic_notes"):
+                notes_suffix.append("含同音異調音近提醒")
+            suffix_str = f"（{'；'.join(notes_suffix)}）" if notes_suffix else ""
+            verdict = f"評級 {grade}（{total_score}/100）{suffix_str}"
+        result["summary"] = {
+            "total_score": total_score,
+            "grade": grade,
+            "verdict": verdict,
+            "wuge_enabled": include_wuge,
+            "wuge_incomplete": wuge_incomplete,
+        }
     else:
         fic = evaluate_fiction_alignment(g_chars, phonetics, wuge_res, alignment, taboo_data)
+        if cliche_alerts:
+            fic["dramatic_fit_score"] = max(0, fic["dramatic_fit_score"] - 18)
+            fic["notes"].append("AI／網文套路名扣分：建議跳脫高頻套路字組以強化角色獨特性。")
         result["fiction_evaluation"] = fic
         if wuge_res:
             result["wuge"] = wuge_res
@@ -753,6 +846,8 @@ def format_markdown(res: dict[str, Any]) -> str:
         lines.append(f"- 🚨 **群體防撞警訊**：{c}")
     for t in res["family_and_taboo"]["taboo_hits"]:
         lines.append(f"- 🚨 {t}")
+    for sn in res["family_and_taboo"].get("soft_phonetic_notes", []):
+        lines.append(f"- ℹ️ {sn}")
     if res["family_and_taboo"]["generation_check"]:
         lines.append(f"- 字輩檢核：{res['family_and_taboo']['generation_check']['detail']}")
     for cl in res["cliche_alerts"]:

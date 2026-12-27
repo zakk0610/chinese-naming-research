@@ -17,7 +17,7 @@ description: >-
 ## 一、四條不可違反的鐵律
 
 1. **確定性輸出即事實**：凡涉國曆／農曆換算、節氣邊界、真太陽時、八字四柱、地支合沖刑害、康熙五格、聲調平仄與群體防撞，**必須執行 `scripts/` 內 Python 腳本**，原樣採用結果，嚴禁憑記憶心算或竄改。
-2. **典籍三件套、反臆造**：凡宣稱出自《詩經》《楚辭》《周易》《論語》《莊子》等，必須核對 `references/classics_lexicon.md` 或 `scripts/history_query.py`，並列明「篇目＋原句＋語境」；未經核實者一律誠實標記「現代詞義組合，未強行掛典」。
+2. **典籍三件套、反臆造**：凡宣稱出自《詩經》《楚辭》《周易》《論語》《莊子》等，必須核對 `references/classics_lexicon.md` 或 `scripts/history_query.py`，並列明**「具體細部篇目／卦名＋精準原句＋語境」**（不可只籠統寫書名，亦不可混用鄰近篇目原句）；未經核實者一律誠實標記「現代詞義組合，未強行掛典」。
 3. **誠實揭短＋淘汰區與死因**：每組推薦名必同步列出「亮點」與「可商榷處」，且必附「淘汰區（2–3 個被剔除的候選與具體死因）」。不藏短板、不迎合、不硬湊高分。
 4. **理性文化語氣與隱私邊界**：使用「傳統觀點認為／傾向於／建議留意」等條件化語句，嚴禁恐嚇式宿命斷語；不索取身分證字號、詳細住址等無關個資。
 
@@ -58,6 +58,7 @@ python3 scripts/calendar_bazi.py --solar YYYY-MM-DD --time HH:MM --lon 121.56
 ```bash
 python3 scripts/name_evaluator.py --surname 姓 --given 名 --mode real --bazi-json /tmp/bazi_chart.json --parents "父名,母名" [--generation-char 字輩] [--wuge]
 ```
+- **跨方案用字多樣性與口語雙向覆檢**：精選 Top 5–6 方案之間，除姓氏與家族固定字輩外，單一用字原則上**不重複超過 2 次**（避免多組共用同一字或同音字湊數）；除依賴腳本諧音庫外，每組正選名皆須進行「姓＋名首字」與全名之國語／台語口語默唸覆檢，遇尷尬連讀立即移入淘汰區。
 
 ### Step 4：結構化交付（必含五區塊）
 1. **盤面與命名約束摘要**（農曆／節氣／八字四柱／喜忌神／**命局必避忌字根**／父母避諱）
@@ -89,6 +90,7 @@ python3 scripts/history_query.py --dynasty 宋遼金元 --limit 10 --stats
 ```bash
 python3 scripts/name_evaluator.py --surname 姓 --given 名 --mode fiction --alignment good|bad|ironic|tragic|humble --cast "已有角色1,已有角色2"
 ```
+- **跨候選去重與參數標示一致性**：精選候選間單一核心字不重複超過 2 次，**嚴禁僅更換姓氏湊數**；若正選區與淘汰區切換了 `--alignment` 參數，交付報告須明確標註該候選對應之 `--alignment` 模式，確保腳本評分可獨立重現驗證。
 
 ### Step 4：結構化交付
 1. **取名現場／階層定調**（說明 S/A/B/C 雅度檔位與為何符合該時代／階層）

@@ -46,6 +46,33 @@ class TestDatasetAndQuery(unittest.TestCase):
         self.assertEqual(len(payload["results"]), 5)
         self.assertIn("stats", payload)
 
+    def test_history_query_chinese_aliases(self) -> None:
+        """驗證 --dynasty 與 --gender 支援常見中文口語別名。"""
+        proc = subprocess.run(
+            [sys.executable, str(QUERY_SCRIPT), "--dynasty", "明代", "--gender", "女", "--limit", "5", "--json"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        payload = json.loads(proc.stdout)
+        self.assertGreater(payload["total_matched"], 0)
+        for item in payload["results"]:
+            self.assertEqual(item["dynasty"], "明")
+            self.assertEqual(item["gender"], "F")
+
+    def test_history_query_era_strictly_matches_era_detail(self) -> None:
+        """驗證 --era 僅比對 era_detail，不誤因 explanation 提及他朝而撈出跨朝人物。"""
+        proc = subprocess.run(
+            [sys.executable, str(QUERY_SCRIPT), "--dynasty", "宋遼金元", "--era", "宋", "--gender", "F", "--limit", "50", "--json"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        payload = json.loads(proc.stdout)
+        self.assertGreater(payload["total_matched"], 0)
+        for item in payload["results"]:
+            self.assertIn("宋", item.get("era_detail") or "")
+
 
 if __name__ == "__main__":
     unittest.main()
