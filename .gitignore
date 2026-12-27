@@ -22,3 +22,6 @@ Thumbs.db
 .vault_key
 evals/blind_runs/
 /tmp/
+
+# Static GitHub Pages build output
+_site/

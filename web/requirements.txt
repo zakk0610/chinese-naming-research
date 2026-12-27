@@ -1,0 +1,5 @@
+# 本專案預設以 Python 3 標準函式庫直接啟動，無需安裝任何第三方套件。
+# 若需於雲端容器改用 ASGI/FastAPI 執行（uvicorn web.app.fastapi_app:app），再安裝以下選配套件：
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
