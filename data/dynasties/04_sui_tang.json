@@ -1,0 +1,7248 @@
+[
+  {
+    "name": "楊堅",
+    "surname": "楊",
+    "given_name": "堅",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 541,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "佛教小名"
+    ],
+    "explanation": "隋文帝，名「堅」意為堅貞剛毅，小名「那羅延」（梵語金剛不壞神力），開創大隋結束三百年分裂，命名兼具中原剛毅與佛門護持。"
+  },
+  {
+    "name": "楊廣",
+    "surname": "楊",
+    "given_name": "廣",
+    "name_length": 1,
+    "courtesy_name": "阿摩",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 569,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "改名典故",
+      "佛教入名"
+    ],
+    "explanation": "隋煬帝，初名「英」，因術士言而改名「廣」（弘廣天下）；小字「阿摩」源於梵語音譯，反映隋代皇室佛文化熏染。"
+  },
+  {
+    "name": "楊素",
+    "surname": "楊",
+    "given_name": "素",
+    "name_length": 1,
+    "courtesy_name": "處道",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 544,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "單名",
+      "弘農楊氏"
+    ],
+    "explanation": "「素」為質樸純素，見《老子》「見素抱朴」；字「處道」，意為安處正道，名字尚道家清素而實為平陳名將與隋初權臣。"
+  },
+  {
+    "name": "高熲",
+    "surname": "高",
+    "given_name": "熲",
+    "name_length": 1,
+    "courtesy_name": "昭玄",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 541,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「熲」意為火光聰穎、光芒外露；字「昭玄」，寓昭明幽玄之理，佐隋文帝創開皇之治，為隋代第一名相。"
+  },
+  {
+    "name": "蘇威",
+    "surname": "蘇",
+    "given_name": "威",
+    "name_length": 1,
+    "courtesy_name": "無畏",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 542,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "佛教入名"
+    ],
+    "explanation": "蘇綽之子，「威」表威嚴剛正；字「無畏」，既訓威嚴無懼，亦暗合佛典「大無畏」義，歷仕周隋以清廉著名。"
+  },
+  {
+    "name": "牛弘",
+    "surname": "牛",
+    "given_name": "弘",
+    "name_length": 1,
+    "courtesy_name": "里仁",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 545,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「弘」取《論語》「士不可以不弘毅」；字「里仁」出自《論語·里仁》「里仁為美」，性情寬厚，主持隋代禮樂典籍大計。"
+  },
+  {
+    "name": "賀若弼",
+    "surname": "賀若",
+    "given_name": "弼",
+    "name_length": 1,
+    "courtesy_name": "輔伯",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 544,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "複姓",
+      "單名",
+      "排行入字",
+      "名字呼應"
+    ],
+    "explanation": "鮮卑賀若氏，名「弼」字「輔伯」，「輔」直訓「弼」（輔佐），「伯」表排行，率軍渡江滅陳，為隋初漢化武將典範。"
+  },
+  {
+    "name": "韓擒虎",
+    "surname": "韓",
+    "given_name": "擒虎",
+    "name_length": 2,
+    "courtesy_name": "子通",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 538,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "勇武入名"
+    ],
+    "explanation": "本名豹，因容貌魁岸有膽略改名「擒虎」，直顯驍勇無畏；字「子通」，寓意通達識略，攻克建康滅陳，民間敬為閻羅王化身。"
+  },
+  {
+    "name": "史萬歲",
+    "surname": "史",
+    "given_name": "萬歲",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 549,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "祈壽美名"
+    ],
+    "explanation": "「萬歲」本為古代通用之長壽吉語（隋唐尚未完全成為皇帝專稱），以祈福延年為名，乃隋代戰無不勝之名將。"
+  },
+  {
+    "name": "裴矩",
+    "surname": "裴",
+    "given_name": "矩",
+    "name_length": 1,
+    "courtesy_name": "弘大",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 547,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "河東裴氏"
+    ],
+    "explanation": "「矩」為規矩法度；字「弘大」，法度嚴明而器量弘大，招撫西域諸國並撰《西域圖記》，推動絲路通商外交。"
+  },
+  {
+    "name": "宇文愷",
+    "surname": "宇文",
+    "given_name": "愷",
+    "name_length": 1,
+    "courtesy_name": "安樂",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 555,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "複姓",
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "鮮卑宇文氏，名「愷」意為和樂喜悅；字「安樂」直訓「愷」，主持規劃隋大興城（唐長安）與洛陽城，為一代建築大師。"
+  },
+  {
+    "name": "李春",
+    "surname": "李",
+    "given_name": "春",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 560,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "時空記事"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "單名「春」寓意生機盎然，質樸自然，設計建造趙州安濟橋（世界現存最早敞肩石拱橋），名留中國建築史。"
+  },
+  {
+    "name": "巢元方",
+    "surname": "巢",
+    "given_name": "元方",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 550,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「元方」意為首善正道，亦暗合醫家「大醫精誠、方正濟世」之旨，奉詔主持撰成《諸病源候論》，開中醫病因證候學先河。"
+  },
+  {
+    "name": "劉焯",
+    "surname": "劉",
+    "given_name": "焯",
+    "name_length": 1,
+    "courtesy_name": "士元",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 544,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「焯」意為火光明亮灼耀；字「士元」，期許居士人首選，編訂《皇極曆》首創等間距二次內插法，為隋代天文數學大家。"
+  },
+  {
+    "name": "陸法言",
+    "surname": "陸",
+    "given_name": "法言",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 562,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《法言》",
+    "cultural_features": [
+      "雙名",
+      "以字行"
+    ],
+    "explanation": "本名陸慈，以字「法言」行世，取法漢儒揚雄《法言》典雅正言之義，撰成《切韻》奠定中古漢語音韻學基準。"
+  },
+  {
+    "name": "王通",
+    "surname": "王",
+    "given_name": "通",
+    "name_length": 1,
+    "courtesy_name": "仲淹",
+    "art_name": "文中子",
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 584,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名",
+      "排行入字",
+      "私諡稱號"
+    ],
+    "explanation": "「通」意為通達大道；字「仲淹」，「仲」為排行，「淹」為淹博深通，門人私諡「文中子」，講學河汾，澤被初唐名臣。"
+  },
+  {
+    "name": "薛道衡",
+    "surname": "薛",
+    "given_name": "道衡",
+    "name_length": 2,
+    "courtesy_name": "玄卿",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 540,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "河東薛氏"
+    ],
+    "explanation": "「道衡」意為以正道衡平萬物；字「玄卿」，兼含玄遠雅正之氣，工詩能文，「空梁落燕泥」名句冠絕隋代詩壇。"
+  },
+  {
+    "name": "盧思道",
+    "surname": "盧",
+    "given_name": "思道",
+    "name_length": 2,
+    "courtesy_name": "子行",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 535,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "因果對應",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "范陽盧氏"
+    ],
+    "explanation": "「思道」意為思慕正道；字「子行」，思道必貴於踐行，名與字構成知行因果呼應，以《從軍行》開唐代邊塞詩先聲。"
+  },
+  {
+    "name": "展子虔",
+    "surname": "展",
+    "given_name": "子虔",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 545,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「子虔」意為恭敬虔誠，展現隋代畫師謹嚴守禮之風，所繪《遊春圖》為現存最早青綠山水卷軸，被譽為「唐畫之祖」。"
+  },
+  {
+    "name": "李密",
+    "surname": "李",
+    "given_name": "密",
+    "name_length": 1,
+    "courtesy_name": "玄邃",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 582,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「密」為周密深沉；字「玄邃」，「邃」訓深遠，與「密」同義互訓，掛漢書牛角苦讀，起兵瓦崗成為隋末群雄焦點。"
+  },
+  {
+    "name": "李淵",
+    "surname": "李",
+    "given_name": "淵",
+    "name_length": 1,
+    "courtesy_name": "叔德",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 566,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "排行入字",
+      "關隴貴族"
+    ],
+    "explanation": "唐高祖，名「淵」承襲北朝關隴單名雅風，喻深邃如淵；字「叔德」，「叔」表排行，「德」寓美德，建立大唐帝國。"
+  },
+  {
+    "name": "李世民",
+    "surname": "李",
+    "given_name": "世民",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 598,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "濟世安民"
+    ],
+    "explanation": "唐太宗，取「濟世安民」之義命名「世民」，直指儒家經世理想，開創「貞觀之治」，亦開啟唐代雙名比例大幅回升之風氣。"
+  },
+  {
+    "name": "李建成",
+    "surname": "李",
+    "given_name": "建成",
+    "name_length": 2,
+    "courtesy_name": "毗沙門",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 589,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "雙名",
+      "佛教小字"
+    ],
+    "explanation": "唐高祖長子，「建成」意為建立大業、功業告成；小字「毗沙門」取佛教北方護法天王名，見證隋末唐初佛法深入皇族命名。"
+  },
+  {
+    "name": "李治",
+    "surname": "李",
+    "given_name": "治",
+    "name_length": 1,
+    "courtesy_name": "為善",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 628,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "因果對應",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "唐高宗，名「治」意為太平治世；字「為善」，行善政方能致天下大治，名字因果相承，在位期間唐朝版圖達極盛。"
+  },
+  {
+    "name": "長孫無忌",
+    "surname": "長孫",
+    "given_name": "無忌",
+    "name_length": 2,
+    "courtesy_name": "輔機",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 594,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "複姓",
+      "雙名",
+      "胡漢融合"
+    ],
+    "explanation": "「無忌」取戰國信陵君魏無忌或無所忌憚剛直之義；字「輔機」，寓意輔佐軍國樞機，為凌煙閣二十四功臣之首。"
+  },
+  {
+    "name": "房玄齡",
+    "surname": "房",
+    "given_name": "玄齡",
+    "name_length": 2,
+    "courtesy_name": "喬",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 579,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字互換說"
+    ],
+    "explanation": "「玄齡」寓意玄遠遐齡、清雅長壽；史載或名喬字玄齡、或名玄齡字喬，與杜如晦並稱「房謀杜斷」，共締貞觀盛世。"
+  },
+  {
+    "name": "杜如晦",
+    "surname": "杜",
+    "given_name": "如晦",
+    "name_length": 2,
+    "courtesy_name": "克明",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 585,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "反義相對",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "京兆杜氏"
+    ],
+    "explanation": "名「如晦」出自《詩經·風雨》「風雨如晦，雞鳴不已」；字「克明」，於晦暗中克盡清明，正反相成，為貞觀賢相。"
+  },
+  {
+    "name": "魏徵",
+    "surname": "魏",
+    "given_name": "徵",
+    "name_length": 1,
+    "courtesy_name": "玄成",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 580,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「徵」訓為明驗、召問與五音之一；字「玄成」，寓意於幽微處成就大業，以直言極諫垂範後世，被唐太宗譽為「人鏡」。"
+  },
+  {
+    "name": "虞世南",
+    "surname": "虞",
+    "given_name": "世南",
+    "name_length": 2,
+    "courtesy_name": "伯施",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 558,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "時空記事",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "排行入字"
+    ],
+    "explanation": "生於南朝陳，「世南」兼含家世江南與承世化南之意；字「伯施」，「伯」為排行，「施」為施德，為初唐楷書四大家之一。"
+  },
+  {
+    "name": "歐陽詢",
+    "surname": "歐陽",
+    "given_name": "詢",
+    "name_length": 1,
+    "courtesy_name": "信本",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 557,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "複姓",
+      "單名"
+    ],
+    "explanation": "「詢」意為虛心諮問；字「信本」，立身以誠信為本，勤學誠篤，楷書法度森嚴，人稱「歐體」。"
+  },
+  {
+    "name": "褚遂良",
+    "surname": "褚",
+    "given_name": "遂良",
+    "name_length": 2,
+    "courtesy_name": "登善",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 596,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「遂良」意為順遂良善；字「登善」，登進於至善之道，名與字同義呼應，工楷書《雁塔聖教序》，忠直顧命。"
+  },
+  {
+    "name": "薛稷",
+    "surname": "薛",
+    "given_name": "稷",
+    "name_length": 1,
+    "courtesy_name": "嗣通",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 649,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "單名",
+      "河東薛氏"
+    ],
+    "explanation": "「稷」為五穀之長與古聖臣后稷，象徵社稷重才；字「嗣通」，寓意承繼先業、通達明敏，工書善畫鶴，列初唐四大家。"
+  },
+  {
+    "name": "李靖",
+    "surname": "李",
+    "given_name": "靖",
+    "name_length": 1,
+    "courtesy_name": "藥師",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 571,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "單名",
+      "佛教入字"
+    ],
+    "explanation": "「靖」意為平定安靖天下；字「藥師」取佛教「藥師琉璃光如來」名號，以武平亂、以慈濟世，破東突厥與吐谷渾立不世奇功。"
+  },
+  {
+    "name": "李勣",
+    "surname": "李",
+    "given_name": "勣",
+    "name_length": 1,
+    "courtesy_name": "懋功",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 594,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "單名",
+      "賜姓避諱",
+      "名字呼應"
+    ],
+    "explanation": "本名徐世勣，唐高祖賜姓李，後避唐太宗諱省去「世」字為「李勣」；「勣」訓功績，字「懋功」直訓勉力建功。"
+  },
+  {
+    "name": "秦瓊",
+    "surname": "秦",
+    "given_name": "瓊",
+    "name_length": 1,
+    "courtesy_name": "叔寶",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 571,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名",
+      "排行入字",
+      "名字呼應"
+    ],
+    "explanation": "「瓊」為赤色美玉；字「叔寶」，「叔」表排行，「寶」與美玉「瓊」連類呼應，驍勇忠烈，後世尊為門神。"
+  },
+  {
+    "name": "尉遲恭",
+    "surname": "尉遲",
+    "given_name": "恭",
+    "name_length": 1,
+    "courtesy_name": "敬德",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 585,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "複姓",
+      "單名",
+      "名字呼應",
+      "胡漢融合"
+    ],
+    "explanation": "原出鮮卑尉遲氏，名「恭」字「敬德」，「恭」與「敬」同義互訓，以字「敬德」廣傳於世，為貞觀凌煙閣名將。"
+  },
+  {
+    "name": "程咬金",
+    "surname": "程",
+    "given_name": "咬金",
+    "name_length": 2,
+    "courtesy_name": "義貞",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 589,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "改名典故"
+    ],
+    "explanation": "原名「咬金」剛猛豪邁，歸唐後更名「知節」（明智守節），字「義貞」，從草莽豪傑轉化為儒雅忠臣，命名變遷具時代象徵。"
+  },
+  {
+    "name": "蘇定方",
+    "surname": "蘇",
+    "given_name": "定方",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 592,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "以字行"
+    ],
+    "explanation": "本名蘇烈，以字「定方」行世，意為平定四方，竟一生西滅西突厥、東平百濟、北破思結，實踐其字之雄渾預言。"
+  },
+  {
+    "name": "薛仁貴",
+    "surname": "薛",
+    "given_name": "仁貴",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 614,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "以字行"
+    ],
+    "explanation": "本名薛禮，以字「仁貴」著稱，「仁」取儒家仁德，「貴」寓顯貴榮耀，三箭定天山，為唐初傳奇戰神。"
+  },
+  {
+    "name": "馬周",
+    "surname": "馬",
+    "given_name": "周",
+    "name_length": 1,
+    "courtesy_name": "賓王",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 601,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "名「周」字「賓王」，典出《周易·觀卦》「利用賓于王」與周代賓王禮制，布衣上書獲唐太宗拔擢為相，名副其實。"
+  },
+  {
+    "name": "劉仁軌",
+    "surname": "劉",
+    "given_name": "仁軌",
+    "name_length": 2,
+    "courtesy_name": "正則",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 602,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「仁軌」意為仁德軌範；字「正則」，正直準則與「軌」互訓，白江口海戰大破倭軍，文武兼資。"
+  },
+  {
+    "name": "狄仁傑",
+    "surname": "狄",
+    "given_name": "仁傑",
+    "name_length": 2,
+    "courtesy_name": "懷英",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 630,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「仁傑」意為仁厚英傑；字「懷英」，胸懷英才美德，與名中「傑」字互訓，武周名相，力主還政李唐，桃李滿天下。"
+  },
+  {
+    "name": "婁師德",
+    "surname": "婁",
+    "given_name": "師德",
+    "name_length": 2,
+    "courtesy_name": "宗仁",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 630,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「師德」意為師法美德；字「宗仁」，宗尚仁愛，名字互映寬仁度量，以「唾面自乾」雅量與舉薦狄仁傑聞名。"
+  },
+  {
+    "name": "裴行儉",
+    "surname": "裴",
+    "given_name": "行儉",
+    "name_length": 2,
+    "courtesy_name": "守約",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 619,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "河東裴氏"
+    ],
+    "explanation": "「行儉」意為躬行節儉；字「守約」，堅守儉約，名字同義互訓，乃初唐文武全才，亦以識鑒「初唐四傑」著稱。"
+  },
+  {
+    "name": "王績",
+    "surname": "王",
+    "given_name": "績",
+    "name_length": 1,
+    "courtesy_name": "無功",
+    "art_name": "東皋子",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 589,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "反義相對",
+    "source_classic": "《莊子》",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "隱逸別號"
+    ],
+    "explanation": "王通之弟，「績」為功績，偏反其意自字「無功」，取《莊子》「至人無己，神人無功」；隱居東皋號「東皋子」，開唐代五律田園先聲。"
+  },
+  {
+    "name": "王勃",
+    "surname": "王",
+    "given_name": "勃",
+    "name_length": 1,
+    "courtesy_name": "子安",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 650,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《孟子》",
+    "cultural_features": [
+      "單名",
+      "初唐四傑"
+    ],
+    "explanation": "王通之孫，「勃」意為蓬勃興盛、氣勢勃發；字「子安」，寄望才氣蓬勃而歸於安泰，作《滕王閣序》冠絕千古。"
+  },
+  {
+    "name": "楊炯",
+    "surname": "楊",
+    "given_name": "炯",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 650,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "單名",
+      "初唐四傑"
+    ],
+    "explanation": "「炯」本義為光明顯亮，形容才思明朗清澈，位列初唐四傑，以「寧為百夫長，勝作一書生」抒發壯闊邊塞豪情。"
+  },
+  {
+    "name": "盧照鄰",
+    "surname": "盧",
+    "given_name": "照鄰",
+    "name_length": 2,
+    "courtesy_name": "昇之",
+    "art_name": "幽憂子",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 636,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "雙名",
+      "初唐四傑",
+      "隱逸別號"
+    ],
+    "explanation": "「照鄰」取《論語》「德不孤，必有鄰」並寓光輝照映鄉鄰；字「昇之」寓旭日初升，晚年染疾自號「幽憂子」，工七言歌行。"
+  },
+  {
+    "name": "駱賓王",
+    "surname": "駱",
+    "given_name": "賓王",
+    "name_length": 2,
+    "courtesy_name": "觀光",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 619,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "初唐四傑"
+    ],
+    "explanation": "名「賓王」字「觀光」，完整拆分《周易·觀卦》「觀國之光，利用賓于王」，為周易拆句命名之絕佳典範，七歲詠鵝即顯奇才。"
+  },
+  {
+    "name": "陳子昂",
+    "surname": "陳",
+    "given_name": "子昂",
+    "name_length": 2,
+    "courtesy_name": "伯玉",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 661,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "排行入字"
+    ],
+    "explanation": "「子昂」意為昂揚高舉、氣宇軒昂；字「伯玉」，「伯」為排行，「玉」喻君子美質，力倡漢魏風骨，開盛唐詩歌新紀元。"
+  },
+  {
+    "name": "沈佺期",
+    "surname": "沈",
+    "given_name": "佺期",
+    "name_length": 2,
+    "courtesy_name": "雲卿",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 656,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《列仙傳》",
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「佺」為古仙人偓佺，「佺期」寓期慕仙道高潔；字「雲卿」取卿雲瑞氣，與宋之問並稱「沈宋」，定型唐代近體律詩。"
+  },
+  {
+    "name": "宋之問",
+    "surname": "宋",
+    "given_name": "之問",
+    "name_length": 2,
+    "courtesy_name": "延清",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 656,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「之問」意為好學勤問、尋究義理；字「延清」，引致清雅文風，與沈佺期共為律詩定型功臣。"
+  },
+  {
+    "name": "賀知章",
+    "surname": "賀",
+    "given_name": "知章",
+    "name_length": 2,
+    "courtesy_name": "季真",
+    "art_name": "四明狂客",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 659,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "排行入字",
+      "隱逸別號"
+    ],
+    "explanation": "「知章」意為通曉典章文章；字「季真」，晚年歸越入道自號「四明狂客」，曠達嗜酒，賞識李白稱之為「謫仙人」。"
+  },
+  {
+    "name": "張若虛",
+    "surname": "張",
+    "given_name": "若虛",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 660,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「若虛」出自《老子》與《論語》「實若虛」，寓意大盈若虛、謙沖空靈，以《春江花月夜》一詩孤篇橫絕全唐。"
+  },
+  {
+    "name": "閻立本",
+    "surname": "閻",
+    "given_name": "立本",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 601,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「立本」出自《論語·學而》「君子務本，本立而道生」，與兄閻立德名相呼應，繪《步輦圖》《歷代帝王圖》冠絕初唐畫壇。"
+  },
+  {
+    "name": "孫過庭",
+    "surname": "孫",
+    "given_name": "過庭",
+    "name_length": 2,
+    "courtesy_name": "虔禮",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 646,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "名「過庭」字「虔禮」，典出《論語·季氏》孔鯉「趨而過庭」，孔子教以「不學禮，無以立」，著《書譜》為草書與書論雙絕。"
+  },
+  {
+    "name": "孫思邈",
+    "surname": "孫",
+    "given_name": "思邈",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 581,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "藥王"
+    ],
+    "explanation": "「思邈」意為神思高遠邈然，兼融道家超逸與濟世深思，著《千金要方》，首倡「大醫精誠」，後世尊為「藥王」。"
+  },
+  {
+    "name": "李淳風",
+    "surname": "李",
+    "given_name": "淳風",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 602,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「淳風」意為淳樸清風、化民成俗，精通天文、曆算與道學，製《麟德曆》並注釋《算經十書》，創定風力等級標準。"
+  },
+  {
+    "name": "劉知幾",
+    "surname": "劉",
+    "given_name": "知幾",
+    "name_length": 2,
+    "courtesy_name": "子玄",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 661,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「知幾」出自《周易·繫辭》「知幾其神乎」，意為洞察事物精微先兆；字「子玄」呼應深微，著《史通》開史學評論之宗。"
+  },
+  {
+    "name": "顏師古",
+    "surname": "顏",
+    "given_name": "師古",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 581,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "雙名",
+      "以字行",
+      "琅琊顏氏"
+    ],
+    "explanation": "顏之推之孫，本名顏籀，以字「師古」行世，意為師法古聖先賢典籍，奉詔考定《五經》文字並注《漢書》，為訓詁權威。"
+  },
+  {
+    "name": "孔穎達",
+    "surname": "孔",
+    "given_name": "穎達",
+    "name_length": 2,
+    "courtesy_name": "沖遠",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 574,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "孔子三十二代孫，「穎達」意為聰穎通達；字「沖遠」以謙沖致遠調和鋒芒，主持編纂《五經正義》統一唐代經學。"
+  },
+  {
+    "name": "陸德明",
+    "surname": "陸",
+    "given_name": "德明",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 550,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "雙名",
+      "以字行",
+      "吳郡陸氏"
+    ],
+    "explanation": "本名陸元朗，以字「德明」行世，取《大學》「明明德」之義，撰《經典釋文》保存六朝至唐初經史音義。"
+  },
+  {
+    "name": "釋玄奘",
+    "surname": "釋",
+    "given_name": "玄奘",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "三藏法師",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 602,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓陳，名禕，法名「玄奘」，「玄」為深奧佛理，「奘」訓盛大，西行天竺取經十九載，譯經七十五部，創唯識法相宗。"
+  },
+  {
+    "name": "釋慧能",
+    "surname": "釋",
+    "given_name": "慧能",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "六祖大師",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 638,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓盧，法名「慧能」（亦作惠能），寓意以般若智慧能作佛事、惠及眾生，開創南宗頓悟禪法，為禪宗六祖。"
+  },
+  {
+    "name": "釋神秀",
+    "surname": "釋",
+    "given_name": "神秀",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 606,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓李，法名「神秀」，意為神明秀異、清淨覺性，弘揚禪宗北宗漸悟法門，深得武則天與唐中宗尊崇。"
+  },
+  {
+    "name": "釋道宣",
+    "surname": "釋",
+    "given_name": "道宣",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "南山律師",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 596,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓錢，法名「道宣」，寓意宣揚佛道戒律，駐錫終南山著《四分律刪繁補闕行事鈔》，創立律宗南山宗。"
+  },
+  {
+    "name": "釋義淨",
+    "surname": "釋",
+    "given_name": "義淨",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 635,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓張，字文明，法名「義淨」，意為佛義清淨；循海路赴印求法二十五年，著《南海寄歸內法傳》，為中國三大譯經師之一。"
+  },
+  {
+    "name": "釋法藏",
+    "surname": "釋",
+    "given_name": "法藏",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "賢首大師",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 643,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名",
+      "胡漢融合"
+    ],
+    "explanation": "先祖康居人，俗姓康，法名「法藏」寓意蘊藏無盡佛法寶藏，實質創立華嚴宗思想體系，尊稱「賢首大師」。"
+  },
+  {
+    "name": "李隆基",
+    "surname": "李",
+    "given_name": "隆基",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 685,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "皇室字輩"
+    ],
+    "explanation": "唐玄宗，名「隆基」取「隆興帝業基址」之義，開創「開元盛世」，使大唐氣象攀上巔峰，然晚年歷經安史之亂。"
+  },
+  {
+    "name": "姚崇",
+    "surname": "姚",
+    "given_name": "崇",
+    "name_length": 1,
+    "courtesy_name": "元之",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 650,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "改名典故"
+    ],
+    "explanation": "本名元崇，為避開元年號忌諱改單名「崇」（崇高尊嚴），以字「元之」行；果斷幹練，被譽為「救時宰相」。"
+  },
+  {
+    "name": "宋璟",
+    "surname": "宋",
+    "given_name": "璟",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 663,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「璟」本義為玉之光彩，寓意品德純明耿介，與姚崇前後為相並稱「姚宋」，以守法剛正成就開元之治。"
+  },
+  {
+    "name": "張九齡",
+    "surname": "張",
+    "given_name": "九齡",
+    "name_length": 2,
+    "courtesy_name": "子壽",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 678,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "典出《禮記·文王世子》「古者謂年齡，齒亦齡也」與周文王夢帝與九齡故事；字「子壽」直訓「九齡」，開元最後一代賢相與名詩人。"
+  },
+  {
+    "name": "張說",
+    "surname": "張",
+    "given_name": "說",
+    "name_length": 1,
+    "courtesy_name": "道濟",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 667,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「說」慕商代賢相傅說，讀音悅；字「道濟」取《周易》「道濟天下」，封燕國公，與蘇頲並稱「燕許大手筆」。"
+  },
+  {
+    "name": "韓休",
+    "surname": "韓",
+    "given_name": "休",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 673,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「休」訓為美善吉慶，為人峭直敢諫，唐玄宗嘗歎「吾貌雖瘦，天下必肥」，與名中善美之旨相合。"
+  },
+  {
+    "name": "李林甫",
+    "surname": "李",
+    "given_name": "林甫",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 683,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族倫理",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "宗室出身"
+    ],
+    "explanation": "唐室宗親，小字哥奴，「林」喻群才薈萃，「甫」為古代男子美稱，任相十九年權傾朝野，成為盛唐由盛轉衰關鍵人物。"
+  },
+  {
+    "name": "郭子儀",
+    "surname": "郭",
+    "given_name": "子儀",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 697,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「子儀」意為君子儀範、威儀表率，出《詩經》「威儀抑抑」，平定安史之亂「再造王室」，權傾天下而朝不忌、功蓋一代而主不疑。"
+  },
+  {
+    "name": "李光弼",
+    "surname": "李",
+    "given_name": "光弼",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 708,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "胡漢融合"
+    ],
+    "explanation": "契丹名將之後，取漢名「光弼」，寓意光大輔弼唐室，與郭子儀齊名並稱「李郭」，治軍嚴明，為中興第一名將。"
+  },
+  {
+    "name": "高仙芝",
+    "surname": "高",
+    "given_name": "仙芝",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 702,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "胡漢融合"
+    ],
+    "explanation": "高句麗裔唐將，「仙芝」取道家仙草靈芝瑞象，體現盛唐番將高度浸潤中原道家審美，翻越帕米爾高原威震西域。"
+  },
+  {
+    "name": "哥舒翰",
+    "surname": "哥舒",
+    "given_name": "翰",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 699,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "複姓",
+      "單名",
+      "胡漢融合"
+    ],
+    "explanation": "突騎施部族貴族，以部為姓「哥舒」，取漢名「翰」（羽翰、良才），守隴右威震吐蕃，傳唱「北斗七星高，哥舒夜帶刀」。"
+  },
+  {
+    "name": "顏杲卿",
+    "surname": "顏",
+    "given_name": "杲卿",
+    "name_length": 2,
+    "courtesy_name": "昕",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 692,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "琅琊顏氏"
+    ],
+    "explanation": "「杲」為日出明亮貌（《詩經》「杲杲出日」），字「昕」亦為黎明曙光，名字互訓光明磊落，安史之亂起兵常山罵賊殉國。"
+  },
+  {
+    "name": "張巡",
+    "surname": "張",
+    "given_name": "巡",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 708,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「巡」有巡守疆土、撫循軍民之義，進士出身而精兵法，與許遠死守睢陽障蔽江淮，浩氣長存。"
+  },
+  {
+    "name": "許遠",
+    "surname": "許",
+    "given_name": "遠",
+    "name_length": 1,
+    "courtesy_name": "令威",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 709,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「遠」寓志慮深遠；字「令威」，美善威儀，睢陽之戰推賢讓能予張巡而共赴國難，忠烈並傳。"
+  },
+  {
+    "name": "安祿山",
+    "surname": "安",
+    "given_name": "祿山",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 703,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "胡語音譯",
+      "胡漢融合"
+    ],
+    "explanation": "粟特與突厥混血，本名軋犖山（胡語「光明」或「戰鬥」音譯），漢化改寫為「祿山」以諧福祿如山，發動安史之亂改變唐史走向。"
+  },
+  {
+    "name": "李白",
+    "surname": "李",
+    "given_name": "白",
+    "name_length": 1,
+    "courtesy_name": "太白",
+    "art_name": "青蓮居士",
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 701,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "時空記事",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字重複用字",
+      "星宿入名",
+      "居士別號"
+    ],
+    "explanation": "母夢長庚星（太白金星）入懷而生，故名「白」字「太白」，兼寓純白清逸；自號「青蓮居士」寄託佛道超脫，為盛唐詩仙。"
+  },
+  {
+    "name": "杜甫",
+    "surname": "杜",
+    "given_name": "甫",
+    "name_length": 1,
+    "courtesy_name": "子美",
+    "art_name": "少陵野老",
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 712,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "號以地名",
+      "京兆杜氏"
+    ],
+    "explanation": "「甫」本義為古代男子之美稱；字「子美」直訓「甫」，晚居長安少陵自號「少陵野老」，沉鬱頓挫，尊為詩聖。"
+  },
+  {
+    "name": "王維",
+    "surname": "王",
+    "given_name": "維",
+    "name_length": 1,
+    "courtesy_name": "摩詰",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 701,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "佛教入名",
+      "太原王氏"
+    ],
+    "explanation": "名「維」字「摩詰」，合讀即佛教大居士「維摩詰」（Vimalakīrti，意為淨名），乃中國歷史上最著名之佛典拆分命名，尊為詩佛。"
+  },
+  {
+    "name": "孟浩然",
+    "surname": "孟",
+    "given_name": "浩然",
+    "name_length": 2,
+    "courtesy_name": "浩然",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 689,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《孟子》",
+    "cultural_features": [
+      "雙名",
+      "名字相同",
+      "以字行"
+    ],
+    "explanation": "本名孟浩，字「浩然」以字行，出自《孟子》「吾善養吾浩然之氣」，布衣終身隱居鹿門山，為盛唐山水田園詩大家。"
+  },
+  {
+    "name": "王昌齡",
+    "surname": "王",
+    "given_name": "昌齡",
+    "name_length": 2,
+    "courtesy_name": "少伯",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 698,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "排行入字"
+    ],
+    "explanation": "「昌齡」意為昌盛長壽；字「少伯」，兼寓英年才俊與排行，工七言絕句，號稱「詩家夫子」與「七絕聖手」。"
+  },
+  {
+    "name": "王之渙",
+    "surname": "王",
+    "given_name": "之渙",
+    "name_length": 2,
+    "courtesy_name": "季凌",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 688,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "雙名",
+      "排行入字"
+    ],
+    "explanation": "「渙」出自《周易·渙卦》，意為文采渙然、風行水上；字「季凌」，「季」為排行，「凌」寓凌雲壯志，以《登鸛雀樓》名垂千古。"
+  },
+  {
+    "name": "高適",
+    "surname": "高",
+    "given_name": "適",
+    "name_length": 1,
+    "courtesy_name": "達夫",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 704,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「適」意為往達、自適；字「達夫」，「達」與「適」互訓，大器晚成封渤海侯，為唐代唯一封侯之邊塞大詩人。"
+  },
+  {
+    "name": "岑參",
+    "surname": "岑",
+    "given_name": "參",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 715,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "時空記事"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "星宿入名"
+    ],
+    "explanation": "「參」可指西方參星或參贊高聳，與姓氏「岑」（小而高之山）相映成峻拔奇峭意象，與高適並稱「高岑」。"
+  },
+  {
+    "name": "崔顥",
+    "surname": "崔",
+    "given_name": "顥",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 704,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「顥」本義為天空廣大明朗、白光浩瀚，見《楚辭》「天白顥顥」，賦《黃鶴樓》令李白擱筆歎服。"
+  },
+  {
+    "name": "儲光羲",
+    "surname": "儲",
+    "given_name": "光羲",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 706,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「光羲」意為光輝如羲和朝日、景仰伏羲淳風，詩風質樸清淡，為盛唐山水田園派名家。"
+  },
+  {
+    "name": "常建",
+    "surname": "常",
+    "given_name": "建",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 708,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「建」寓建樹功業，然仕途坎坷轉向山林禪悅，以「曲徑通幽處，禪房花木深」名句流芳詩壇。"
+  },
+  {
+    "name": "李頎",
+    "surname": "李",
+    "given_name": "頎",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 690,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「頎」訓為身材修長俊逸，出自《詩經·衛風》「碩人其頎」，善七言歌行與音樂邊塞詩，格調蒼涼雄渾。"
+  },
+  {
+    "name": "王翰",
+    "surname": "王",
+    "given_name": "翰",
+    "name_length": 1,
+    "courtesy_name": "子羽",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 687,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「翰」本指天雞赤羽，引申為文筆羽翼；字「子羽」直訓「翰」，名字工整互訓，以《涼州詞》「葡萄美酒夜光杯」傳唱千秋。"
+  },
+  {
+    "name": "劉長卿",
+    "surname": "劉",
+    "given_name": "長卿",
+    "name_length": 2,
+    "courtesy_name": "文房",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 726,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "慕西漢司馬相如（字長卿）而命名「長卿」；字「文房」，寓意雅擅文章書室清韻，工五言詩，自許「五言長城」。"
+  },
+  {
+    "name": "韋應物",
+    "surname": "韋",
+    "given_name": "應物",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 737,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "雙名",
+      "京兆韋氏"
+    ],
+    "explanation": "「應物」取《周易》與道家「虛心應物」「順應萬物」之哲思，年少任俠而中年折節讀書，詩風高雅閒淡，世稱「韋蘇州」。"
+  },
+  {
+    "name": "顏真卿",
+    "surname": "顏",
+    "given_name": "真卿",
+    "name_length": 2,
+    "courtesy_name": "清臣",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 709,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "琅琊顏氏"
+    ],
+    "explanation": "「真卿」寓意真誠正直之公卿；字「清臣」，清正忠直之臣，名字映照其剛正忠烈一生，書法雄渾開「顏體」，封魯郡公。"
+  },
+  {
+    "name": "張旭",
+    "surname": "張",
+    "given_name": "旭",
+    "name_length": 1,
+    "courtesy_name": "伯高",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 675,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名",
+      "排行入字"
+    ],
+    "explanation": "「旭」為旭日初升；字「伯高」，「伯」表排行，「高」寓日升氣高，嗜酒狂書，與懷素並稱「顛張醉素」，尊為「草聖」。"
+  },
+  {
+    "name": "吳道子",
+    "surname": "吳",
+    "given_name": "道子",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 680,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "以字行"
+    ],
+    "explanation": "本名吳道玄，後避唐玄宗諱改以「道子」行世，具濃厚道教文化色彩，畫風「吳帶當風」，被後世尊為「畫聖」。"
+  },
+  {
+    "name": "韓幹",
+    "surname": "韓",
+    "given_name": "幹",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 706,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「幹」為棟樑才幹，受王維資助學畫，以御廄真馬為師繪《照夜白圖》，為盛唐畫馬第一大家。"
+  },
+  {
+    "name": "張萱",
+    "surname": "張",
+    "given_name": "萱",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 713,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名",
+      "植物入名"
+    ],
+    "explanation": "「萱」為忘憂草（萱草），寓意怡情忘憂，工人物仕女畫，《搗練圖》《虢國夫人遊春圖》盡顯盛唐豐腴氣象。"
+  },
+  {
+    "name": "李思訓",
+    "surname": "李",
+    "given_name": "思訓",
+    "name_length": 2,
+    "courtesy_name": "建睍",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 651,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "宗室出身"
+    ],
+    "explanation": "唐室宗親，「思訓」意為思念古訓、恪守家訓；善金碧青綠山水，開創北宗山水畫風，人稱「大李將軍」。"
+  },
+  {
+    "name": "釋鑑真",
+    "surname": "釋",
+    "given_name": "鑑真",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 688,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓淳于，法名「鑑真」，寓意明鏡鑑照真如佛性；六次東渡終抵日本，傳授律宗、建築與醫藥，為中日文化交流先驅。"
+  },
+  {
+    "name": "釋一行",
+    "surname": "釋",
+    "given_name": "一行",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 683,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓張，名遂，法名「一行」取佛經「一行三昧」專一修證之義；實測子午線長度並創《大衍曆》，為世界級天文學家。"
+  },
+  {
+    "name": "釋懷素",
+    "surname": "釋",
+    "given_name": "懷素",
+    "name_length": 2,
+    "courtesy_name": "藏真",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 737,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "佛門法號",
+      "名字呼應"
+    ],
+    "explanation": "俗姓錢，法名「懷素」，字「藏真」，「懷」與「藏」、「素」與「真」工整互訓，蘊含返璞歸真之道釋美學，以狂草《自敘帖》名世。"
+  },
+  {
+    "name": "釋神會",
+    "surname": "釋",
+    "given_name": "神會",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 684,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓高，法名「神會」，意為心神領會佛理，於滑臺大會力辯頓漸，使六祖慧能南宗禪法成為中國禪宗正統。"
+  },
+  {
+    "name": "司馬承禎",
+    "surname": "司馬",
+    "given_name": "承禎",
+    "name_length": 2,
+    "courtesy_name": "子微",
+    "art_name": "白雲子",
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 647,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "道教經典",
+    "cultural_features": [
+      "複姓",
+      "雙名",
+      "道教人物",
+      "隱逸別號"
+    ],
+    "explanation": "「承禎」意為承接天道祥瑞；字「子微」寓精微玄道，號「白雲子」，為道教上清派十二代宗師，著《坐忘論》。"
+  },
+  {
+    "name": "王冰",
+    "surname": "王",
+    "given_name": "冰",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": "啟玄子",
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 710,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《莊子》",
+    "cultural_features": [
+      "單名",
+      "隱逸別號"
+    ],
+    "explanation": "「冰」喻冰雪清澈、志操潔白，自號「啟玄子」，耗時十二載整理注釋《黃帝內經素問》，功在醫門。"
+  },
+  {
+    "name": "陸羽",
+    "surname": "陸",
+    "given_name": "羽",
+    "name_length": 1,
+    "courtesy_name": "鴻漸",
+    "art_name": "桑苧翁",
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 733,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "隱逸別號",
+      "茶聖"
+    ],
+    "explanation": "棄嬰為智積禪師所收，卜《周易·漸卦》「鴻漸于陸，其羽可用為儀」，遂定姓「陸」、名「羽」、字「鴻漸」，著《茶經》尊為茶聖。"
+  },
+  {
+    "name": "李豫",
+    "surname": "李",
+    "given_name": "豫",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 726,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名",
+      "改名典故"
+    ],
+    "explanation": "唐代宗，初名俶，即位後改名「豫」，出自《周易·豫卦》「順以動，豫」，寓意國家和樂安舒，終結安史之亂。"
+  },
+  {
+    "name": "李适",
+    "surname": "李",
+    "given_name": "适",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 742,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "唐德宗，名「适」（讀音括，通南宮适之适），意為疾速敏行、克明俊德，在位推行兩稅法以挽唐室財政。"
+  },
+  {
+    "name": "李純",
+    "surname": "李",
+    "given_name": "純",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 778,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "唐憲宗，初名淳，即位改單名「純」，取《周易》「純粹精也」之義，勵精圖治削平藩鎮，開創「元和中興」。"
+  },
+  {
+    "name": "陸贄",
+    "surname": "陸",
+    "given_name": "贄",
+    "name_length": 1,
+    "courtesy_name": "敬輿",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 754,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "單名",
+      "吳郡陸氏"
+    ],
+    "explanation": "「贄」為古代相見敬獻之禮信；字「敬輿」，恭敬載德，直言敢諫，奏議駢散兼行，被稱「內相」。"
+  },
+  {
+    "name": "楊炎",
+    "surname": "楊",
+    "given_name": "炎",
+    "name_length": 1,
+    "courtesy_name": "公南",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 727,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "五行方位"
+    ],
+    "explanation": "「炎」屬火，古代五行南方屬火，故字「公南」，名與字以五行方位精妙呼應，主導兩稅法改革影響中國稅制千年。"
+  },
+  {
+    "name": "劉晏",
+    "surname": "劉",
+    "given_name": "晏",
+    "name_length": 1,
+    "courtesy_name": "士安",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 716,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「晏」意為安靜清平；字「士安」直訓「晏」，八歲獻頌稱神童，掌漕運鹽鐵理財有方，挽救戰後唐室經濟。"
+  },
+  {
+    "name": "杜佑",
+    "surname": "杜",
+    "given_name": "佑",
+    "name_length": 1,
+    "courtesy_name": "君卿",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 735,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名",
+      "京兆杜氏"
+    ],
+    "explanation": "「佑」為天助庇佑；字「君卿」，期許佐君為公卿，歷任宰相並費時三十六年撰成《通典》，開典制體通史先河。"
+  },
+  {
+    "name": "裴度",
+    "surname": "裴",
+    "given_name": "度",
+    "name_length": 1,
+    "courtesy_name": "中立",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 765,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《中庸》",
+    "cultural_features": [
+      "單名",
+      "河東裴氏"
+    ],
+    "explanation": "「度」為器度法度；字「中立」，取《中庸》「中立而不倚」，身繫國家安危三十年，督師平淮西立大功。"
+  },
+  {
+    "name": "李泌",
+    "surname": "李",
+    "given_name": "泌",
+    "name_length": 1,
+    "courtesy_name": "長源",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 722,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "因果對應",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「泌」為泉水湧流；字「長源」，泉湧不息必有長遠源頭，名字因果相映，以布衣白衣山人輔佐四朝，深通黃老謀略。"
+  },
+  {
+    "name": "李晟",
+    "surname": "李",
+    "given_name": "晟",
+    "name_length": 1,
+    "courtesy_name": "良器",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 727,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「晟」意為光明盛大；字「良器」，期許成為國家棟樑良器，涇原兵變中收復長安，功比郭子儀。"
+  },
+  {
+    "name": "李愬",
+    "surname": "李",
+    "given_name": "愬",
+    "name_length": 1,
+    "courtesy_name": "元直",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 773,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "李晟之子，「愬」有誠懇訴說、剛直自守之義；字「元直」，寓意至誠正直，雪夜奇襲蔡州生擒吳元濟，名垂兵史。"
+  },
+  {
+    "name": "馬燧",
+    "surname": "馬",
+    "given_name": "燧",
+    "name_length": 1,
+    "courtesy_name": "洵美",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 726,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「燧」為古代取火之具與烽燧，象徵光明警備；字「洵美」出自《詩經》「洵美且仁」，文武兼資平定河中藩鎮。"
+  },
+  {
+    "name": "韋皋",
+    "surname": "韋",
+    "given_name": "皋",
+    "name_length": 1,
+    "courtesy_name": "城武",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 745,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名",
+      "京兆韋氏"
+    ],
+    "explanation": "「皋」指水邊高地，見《詩經》「鶴鳴于九皋」；字「城武」，鎮守西川二十一年，聯南詔抗吐蕃，功業昭著。"
+  },
+  {
+    "name": "李德裕",
+    "surname": "李",
+    "given_name": "德裕",
+    "name_length": 2,
+    "courtesy_name": "文饒",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 787,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "趙郡李氏"
+    ],
+    "explanation": "「德裕」意為德行寬裕豐厚；字「文饒」，「饒」直訓「裕」，並顯文章豐饒，佐唐武宗致會昌中興，為牛李黨爭李黨領袖。"
+  },
+  {
+    "name": "牛僧孺",
+    "surname": "牛",
+    "given_name": "僧孺",
+    "name_length": 2,
+    "courtesy_name": "思黯",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 779,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "雙名",
+      "佛教入名"
+    ],
+    "explanation": "「僧孺」以佛門「僧」字與儒雅「孺」字並組，顯唐人崇佛兼重家教；字「思黯」，著志怪名作《玄怪錄》，為牛黨領袖。"
+  },
+  {
+    "name": "王叔文",
+    "surname": "王",
+    "given_name": "叔文",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 753,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族倫理",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "排行入名"
+    ],
+    "explanation": "「叔」表排行，「文」表文雅機智，善圍棋通政事，發起「永貞革新」，集結柳宗元、劉禹錫等改革銳士。"
+  },
+  {
+    "name": "韓愈",
+    "surname": "韓",
+    "given_name": "愈",
+    "name_length": 1,
+    "courtesy_name": "退之",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 768,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "反義相對",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "唐宋八大家"
+    ],
+    "explanation": "「愈」訓為勝過、進益，反其意自字「退之」，取《論語》「求也退，故進之」之謙抑警策，倡古文運動尊稱「文起八代之衰」。"
+  },
+  {
+    "name": "柳宗元",
+    "surname": "柳",
+    "given_name": "宗元",
+    "name_length": 2,
+    "courtesy_name": "子厚",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 773,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "雙名",
+      "河東柳氏",
+      "唐宋八大家"
+    ],
+    "explanation": "「宗元」意為尊奉大道本源；字「子厚」，「厚」取厚德載物，世稱柳河東、柳柳州，山水遊記《永州八記》千古絕唱。"
+  },
+  {
+    "name": "劉禹錫",
+    "surname": "劉",
+    "given_name": "禹錫",
+    "name_length": 2,
+    "courtesy_name": "夢得",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 772,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "典出《尚書·禹貢》「禹錫玄圭，告厥成功」與天賜神夢之說；字「夢得」呼應「錫」（賜予），剛毅豪邁，稱「詩豪」。"
+  },
+  {
+    "name": "白居易",
+    "surname": "白",
+    "given_name": "居易",
+    "name_length": 2,
+    "courtesy_name": "樂天",
+    "art_name": "香山居士",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 772,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《中庸》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "居士別號"
+    ],
+    "explanation": "名「居易」出《中庸》君子居平易以待天命之旨；字「樂天」出《周易》「樂天知命故不憂」，晚號「香山居士」，為新樂府運動領袖。"
+  },
+  {
+    "name": "元稹",
+    "surname": "元",
+    "given_name": "稹",
+    "name_length": 1,
+    "courtesy_name": "微之",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 779,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "胡漢融合"
+    ],
+    "explanation": "北魏鮮卑拓跋皇族後裔，「稹」本義為草木叢生細密；字「微之」以細微呼應「稹」，與白居易並稱「元白」，著《鶯鶯傳》。"
+  },
+  {
+    "name": "孟郊",
+    "surname": "孟",
+    "given_name": "郊",
+    "name_length": 1,
+    "courtesy_name": "東野",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 751,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「郊」為城外郊野；字「東野」，「野」直訓「郊」，名字質樸呼應，與賈島並稱「郊寒島瘦」，《遊子吟》感人至深。"
+  },
+  {
+    "name": "賈島",
+    "surname": "賈",
+    "given_name": "島",
+    "name_length": 1,
+    "courtesy_name": "浪仙",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 779,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "早年為僧法號無本，還俗名「島」，字「浪仙」，海中孤島配滄浪仙人，極具幽峭奇絕意境，以「推敲」苦吟聞名詩史。"
+  },
+  {
+    "name": "李賀",
+    "surname": "李",
+    "given_name": "賀",
+    "name_length": 1,
+    "courtesy_name": "長吉",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 790,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "宗室出身"
+    ],
+    "explanation": "「賀」為慶賀嘉禮；字「長吉」，長久吉祥與「賀」互訓，雖命運多舛二十七歲早逝，詩風奇詭瑰麗，尊稱「詩鬼」。"
+  },
+  {
+    "name": "張籍",
+    "surname": "張",
+    "given_name": "籍",
+    "name_length": 1,
+    "courtesy_name": "文昌",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 767,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「籍」指典籍書冊；字「文昌」，寓意文章昌盛、如文昌星朗照，善樂府詩，為韓愈、白居易所深重。"
+  },
+  {
+    "name": "王建",
+    "surname": "王",
+    "given_name": "建",
+    "name_length": 1,
+    "courtesy_name": "仲初",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 767,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "排行入字"
+    ],
+    "explanation": "「建」為建樹立業；字「仲初」，「仲」為排行，「初」為初始發端，與張籍並稱「張王樂府」，又以《宮詞》百首聞名。"
+  },
+  {
+    "name": "盧綸",
+    "surname": "盧",
+    "given_name": "綸",
+    "name_length": 1,
+    "courtesy_name": "允言",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 739,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "大曆十才子"
+    ],
+    "explanation": "「綸」出自《禮記·緇衣》「王言如絲，其出如綸」；字「允言」呼應誠信之言，列大曆十才子，以《塞下曲》雄奇豪邁。"
+  },
+  {
+    "name": "錢起",
+    "surname": "錢",
+    "given_name": "起",
+    "name_length": 1,
+    "courtesy_name": "仲文",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 722,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "排行入字",
+      "大曆十才子"
+    ],
+    "explanation": "「起」為崛起振起；字「仲文」，「仲」為排行，「文」為文才，列大曆十才子，以「曲終人不見，江上數峰青」膾炙人口。"
+  },
+  {
+    "name": "韓翃",
+    "surname": "韓",
+    "given_name": "翃",
+    "name_length": 1,
+    "courtesy_name": "君平",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 730,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "大曆十才子"
+    ],
+    "explanation": "「翃」本義為鳥飛翔之貌；字「君平」，寓和平雅正，以《寒食》「春城無處不飛花」獲唐德宗親點為駕部郎中。"
+  },
+  {
+    "name": "司空曙",
+    "surname": "司空",
+    "given_name": "曙",
+    "name_length": 1,
+    "courtesy_name": "文明",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 720,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "複姓",
+      "單名",
+      "名字呼應",
+      "大曆十才子"
+    ],
+    "explanation": "「曙」為黎明破曉；字「文明」，「明」直訓「曙」並兼文章光明，列大曆十才子，詩風清幽淒婉。"
+  },
+  {
+    "name": "李益",
+    "surname": "李",
+    "given_name": "益",
+    "name_length": 1,
+    "courtesy_name": "君虞",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 748,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名",
+      "大曆十才子"
+    ],
+    "explanation": "「益」取《周易·益卦》損上益下、日進有益之義；字「君虞」，善七絕邊塞詩，教坊爭相譜曲傳唱。"
+  },
+  {
+    "name": "盧仝",
+    "surname": "盧",
+    "given_name": "仝",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": "玉川子",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 795,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "單名",
+      "隱逸別號"
+    ],
+    "explanation": "「仝」為「同」之古字，寓天人合一、和同大道；自號「玉川子」，隱居少室山不仕，以《七碗茶歌》成為茶詩千古名篇。"
+  },
+  {
+    "name": "皇甫湜",
+    "surname": "皇甫",
+    "given_name": "湜",
+    "name_length": 1,
+    "courtesy_name": "持正",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 777,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "複姓",
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「湜」訓為水清見底，亦通端正；字「持正」，清正不阿與「湜」互訓，為韓愈門下奇崛古文大家。"
+  },
+  {
+    "name": "李翱",
+    "surname": "李",
+    "given_name": "翱",
+    "name_length": 1,
+    "courtesy_name": "習之",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 772,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「翱」為鳥振翼高飛；字「習之」，「習」本義為雛鳥數飛，名「翱」字「習」緊扣飛翔本義互訓，著《復性書》開宋明理學先聲。"
+  },
+  {
+    "name": "權德輿",
+    "surname": "權",
+    "given_name": "德輿",
+    "name_length": 2,
+    "courtesy_name": "載之",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 759,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「德輿」意為盛載美德之大車；字「載之」，「載」直訓「輿」之功用，名字嚴密呼應，為貞元元和間文壇領袖與宰相。"
+  },
+  {
+    "name": "張志和",
+    "surname": "張",
+    "given_name": "志和",
+    "name_length": 2,
+    "courtesy_name": "子同",
+    "art_name": "玄真子",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 732,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "雙名",
+      "賜名典故",
+      "隱逸別號"
+    ],
+    "explanation": "本名龜齡，唐肅宗賜名「志和」（志尚中和）；自號「玄真子」「煙波釣徒」，以《漁歌子》「青箬笠，綠蓑衣」享譽詞壇。"
+  },
+  {
+    "name": "顧況",
+    "surname": "顧",
+    "given_name": "況",
+    "name_length": 1,
+    "courtesy_name": "逋翁",
+    "art_name": "華陽真逸",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 725,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "隱逸別號"
+    ],
+    "explanation": "「況」有比擬、賜予之義；自字「逋翁」（逃逸避世老翁），晚隱茅山號「華陽真逸」，曾戲賞白居易「長安米貴，居大不易」。"
+  },
+  {
+    "name": "戴叔倫",
+    "surname": "戴",
+    "given_name": "叔倫",
+    "name_length": 2,
+    "courtesy_name": "幼公",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 732,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族倫理",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "排行入名"
+    ],
+    "explanation": "「叔」表排行，「倫」為倫理綱常；字「幼公」，呼應排行次序，為官清廉愛民，詩作多反映民生疾苦。"
+  },
+  {
+    "name": "柳公權",
+    "surname": "柳",
+    "given_name": "公權",
+    "name_length": 2,
+    "courtesy_name": "誠懸",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 778,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "河東柳氏"
+    ],
+    "explanation": "「公權」意為公正權衡；字「誠懸」，如明鏡誠懸、心正筆正，以「心正則筆正」筆諫唐穆宗，楷書骨力遒勁稱「柳體」。"
+  },
+  {
+    "name": "韓滉",
+    "surname": "韓",
+    "given_name": "滉",
+    "name_length": 1,
+    "courtesy_name": "太沖",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 723,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "韓休之子，「滉」指水深廣明朗貌；字「太沖」，取道家沖虛深廣意蘊，官至宰相且工畫牛，傳世《五牛圖》為現存最早紙本國畫。"
+  },
+  {
+    "name": "周昉",
+    "surname": "周",
+    "given_name": "昉",
+    "name_length": 1,
+    "courtesy_name": "仲朗",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 730,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "排行入字",
+      "名字呼應"
+    ],
+    "explanation": "「昉」本義為日初明；字「仲朗」，「仲」為排行，「朗」直訓「昉」，名字呼應，繪《簪花仕女圖》與「水月觀音」法相。"
+  },
+  {
+    "name": "張彥遠",
+    "surname": "張",
+    "given_name": "彥遠",
+    "name_length": 2,
+    "courtesy_name": "愛賓",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 815,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「彥遠」意為才德高遠；字「愛賓」，好客雅集，出身河東名門「三相張家」，撰《歷代名畫記》為中國第一部繪畫通史。"
+  },
+  {
+    "name": "釋皎然",
+    "surname": "釋",
+    "given_name": "皎然",
+    "name_length": 2,
+    "courtesy_name": "清晝",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 730,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "名字呼應",
+      "詩僧"
+    ],
+    "explanation": "謝靈運十世孫，法名「皎然」，意為明潔皎白；字「清晝」，清朗白晝與「皎然」互訓，著《詩式》並與陸羽為忘年交。"
+  },
+  {
+    "name": "釋寒山",
+    "surname": "釋",
+    "given_name": "寒山",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "寒山子",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 720,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "佛門法號",
+      "號以地名",
+      "詩僧"
+    ],
+    "explanation": "隱居浙江天台山寒巖，因地得號「寒山」，清寒孤峻而超然物外，其白話禪詩《寒山詩》流傳海內外。"
+  },
+  {
+    "name": "釋道一",
+    "surname": "釋",
+    "given_name": "道一",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "馬祖道一",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 709,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓馬，世稱「馬祖」，法名「道一」意為大道歸一、萬法不二，開創洪州宗，倡「平常心是道」，影響中唐以後禪林。"
+  },
+  {
+    "name": "釋懷海",
+    "surname": "釋",
+    "given_name": "懷海",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "百丈懷海",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 720,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓王，住洪州百丈山，法名「懷海」寓意胸懷如海涵納佛法，制定《百丈清規》，倡「一日不作，一日不食」。"
+  },
+  {
+    "name": "釋義玄",
+    "surname": "釋",
+    "given_name": "義玄",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "臨濟義玄",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 815,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "俗姓邢，法名「義玄」，意為佛義玄奧深邃，創立禪宗臨濟宗，以「當頭棒喝」機鋒聞名天下。"
+  },
+  {
+    "name": "李公佐",
+    "surname": "李",
+    "given_name": "公佐",
+    "name_length": 2,
+    "courtesy_name": "顓蒙",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 778,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「公佐」意為公正輔佐；字「顓蒙」，本指鴻蒙純樸、謙遜自牧，作《南柯太守傳》《謝小娥傳》，為唐代傳奇大家。"
+  },
+  {
+    "name": "蔣防",
+    "surname": "蔣",
+    "given_name": "防",
+    "name_length": 1,
+    "courtesy_name": "子徵",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 792,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「防」本指堤防、防微杜漸；字「子徵」，明驗審慎，撰傳奇名篇《霍小玉傳》，深刻描繪唐代社會情感。"
+  },
+  {
+    "name": "白行簡",
+    "surname": "白",
+    "given_name": "行簡",
+    "name_length": 2,
+    "courtesy_name": "知退",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 776,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "白居易之弟，「行簡」出自《論語》「居敬而行簡」；字「知退」，知止進退，撰《李娃傳》為唐傳奇藝術高峰。"
+  },
+  {
+    "name": "段成式",
+    "surname": "段",
+    "given_name": "成式",
+    "name_length": 2,
+    "courtesy_name": "柯古",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 803,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「成式」意為法式典範；字「柯古」，取《詩經》「伐柯伐柯，其則不遠」，以古為則，著百科全書式筆記《酉陽雜俎》。"
+  },
+  {
+    "name": "李忱",
+    "surname": "李",
+    "given_name": "忱",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 810,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "唐宣宗，初名怡，即位改單名「忱」（誠信赤忱），明察勤政、崇尚節儉，開創晚唐「大中之治」，史稱「小太宗」。"
+  },
+  {
+    "name": "杜牧",
+    "surname": "杜",
+    "given_name": "牧",
+    "name_length": 1,
+    "courtesy_name": "牧之",
+    "art_name": "樊川居士",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 803,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "單名",
+      "名字重複用字",
+      "號以地名",
+      "京兆杜氏"
+    ],
+    "explanation": "杜佑之孫，「牧」有牧民治世之抱負，字「牧之」，別墅在長安樊川故號「樊川」；與李商隱並稱「小李杜」，詩風俊爽風流。"
+  },
+  {
+    "name": "李商隱",
+    "surname": "李",
+    "given_name": "商隱",
+    "name_length": 2,
+    "courtesy_name": "義山",
+    "art_name": "玉谿生",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 813,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《史記》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "隱逸別號"
+    ],
+    "explanation": "名「商隱」字「義山」，典出商末伯夷、叔齊不食周粟隱居首陽山（義山）或商山四皓高潔之志，號「玉谿生」，無題詩獨步晚唐。"
+  },
+  {
+    "name": "溫庭筠",
+    "surname": "溫",
+    "given_name": "庭筠",
+    "name_length": 2,
+    "courtesy_name": "飛卿",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 812,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "改名典故"
+    ],
+    "explanation": "本名溫岐，字「飛卿」，改名「庭筠」（庭中竹青皮，喻清雅俊逸），才思敏捷「八叉手成八韻」，為「花間詞派」鼻祖。"
+  },
+  {
+    "name": "許渾",
+    "surname": "許",
+    "given_name": "渾",
+    "name_length": 1,
+    "courtesy_name": "用晦",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 791,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「渾」意為渾厚含蓄；字「用晦」，取《老子》和光同塵、韜光用晦之義，名字呼應，以《咸陽城東樓》「山雨欲來風滿樓」名世。"
+  },
+  {
+    "name": "趙嘏",
+    "surname": "趙",
+    "given_name": "嘏",
+    "name_length": 1,
+    "courtesy_name": "承祐",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 806,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「嘏」訓為大福，見《詩經》「天錫純嘏」；字「承祐」，承接天祐福澤，與「嘏」互訓，因「長笛一聲人倚樓」被稱「趙倚樓」。"
+  },
+  {
+    "name": "皮日休",
+    "surname": "皮",
+    "given_name": "日休",
+    "name_length": 2,
+    "courtesy_name": "襲美",
+    "art_name": "間氣布衣",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 834,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "隱逸別號"
+    ],
+    "explanation": "「日休」出自《尚書》「逸豫日休」，意為日進美善；字「襲美」，承襲美善與「日休」互訓，與陸龜蒙並稱「皮陸」，直批時弊。"
+  },
+  {
+    "name": "陸龜蒙",
+    "surname": "陸",
+    "given_name": "龜蒙",
+    "name_length": 2,
+    "courtesy_name": "魯望",
+    "art_name": "甫里先生",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 836,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "吳郡陸氏",
+      "隱逸別號"
+    ],
+    "explanation": "名「龜蒙」出自《詩經·魯頌》「奄有龜蒙」（龜山、蒙山乃魯國望山），故字「魯望」，號「甫里先生」，隱居吳淞清高自守。"
+  },
+  {
+    "name": "羅隱",
+    "surname": "羅",
+    "given_name": "隱",
+    "name_length": 1,
+    "courtesy_name": "昭諫",
+    "art_name": "江東生",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 833,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "反義相對",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "改名典故",
+      "隱逸別號"
+    ],
+    "explanation": "本名羅橫，十舉進士不第乃改名「隱」示歸隱憤世，字「昭諫」仍懷直諫明主之心，以辛辣散文《讒書》與詠史詩名震晚唐。"
+  },
+  {
+    "name": "司空圖",
+    "surname": "司空",
+    "given_name": "圖",
+    "name_length": 1,
+    "courtesy_name": "表聖",
+    "art_name": "知非子",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 837,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "複姓",
+      "單名",
+      "隱逸別號"
+    ],
+    "explanation": "「圖」為謀劃遠圖；字「表聖」，標舉聖賢之道，唐亡前隱居王官谷自號「知非子」「耐辱居士」，著《二十四詩品》倡「韻外之致」。"
+  },
+  {
+    "name": "聶夷中",
+    "surname": "聶",
+    "given_name": "夷中",
+    "name_length": 2,
+    "courtesy_name": "坦之",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 837,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「夷中」意為平和中正；字「坦之」，坦蕩平夷直訓「夷中」，雖仕途微末，以《詠田家》「醫得眼前瘡，剜卻心頭肉」震撼詩史。"
+  },
+  {
+    "name": "杜荀鶴",
+    "surname": "杜",
+    "given_name": "荀鶴",
+    "name_length": 2,
+    "courtesy_name": "彥之",
+    "art_name": "九華山人",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 846,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "號以地名"
+    ],
+    "explanation": "「鶴」為祥瑞高潔之鳥，「荀」為芳草名姓，自號「九華山人」，詩風通俗平易，以《山中寡婦》等寫實名篇流傳。"
+  },
+  {
+    "name": "韓偓",
+    "surname": "韓",
+    "given_name": "偓",
+    "name_length": 1,
+    "courtesy_name": "致光",
+    "art_name": "玉山樵人",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 842,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "隱逸別號"
+    ],
+    "explanation": "「偓」取仙人偓佺清高與謹嚴自守之義；字「致光」，小字冬郎，晚節不事朱溫南依閩王，自號「玉山樵人」，《香奩集》別具深情。"
+  },
+  {
+    "name": "鄭谷",
+    "surname": "鄭",
+    "given_name": "谷",
+    "name_length": 1,
+    "courtesy_name": "守愚",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 851,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「谷」取《老子》「曠兮其若谷」虛懷若谷之象；字「守愚」，大智若愚，以《鷓鴣詩》享譽時稱「鄭鷓鴣」，又以「一字師」著稱。"
+  },
+  {
+    "name": "秦韜玉",
+    "surname": "秦",
+    "given_name": "韜玉",
+    "name_length": 2,
+    "courtesy_name": "中明",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 845,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "因果對應",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「韜玉」意為蘊藏美玉光華；字「中明」，內含玉質故中心清明，以《貧女》「苦恨年年壓金線，為他人作嫁衣裳」傳誦千古。"
+  },
+  {
+    "name": "張祜",
+    "surname": "張",
+    "given_name": "祜",
+    "name_length": 1,
+    "courtesy_name": "承吉",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 785,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「祜」訓天降福祿；字「承吉」，承接吉祥福運，名字工整互訓，終身不仕遊歷名山，杜牧盛讚其《何滿子》絕句。"
+  },
+  {
+    "name": "釋貫休",
+    "surname": "釋",
+    "given_name": "貫休",
+    "name_length": 2,
+    "courtesy_name": "德隱",
+    "art_name": "禪月大師",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 832,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "詩僧",
+      "名號流傳"
+    ],
+    "explanation": "俗姓姜，法名「貫休」，意為貫通萬法而息妄歸休；字「德隱」，蜀主賜號「禪月大師」，詩畫雙絕，所繪《十六羅漢圖》古怪清奇。"
+  },
+  {
+    "name": "釋齊己",
+    "surname": "釋",
+    "given_name": "齊己",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "衡嶽沙門",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 863,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "詩僧"
+    ],
+    "explanation": "俗姓胡，名得生，法名「齊己」，意為物我齊平、克己修禪；著《風騷旨格》，以《早梅》「前村深雪裡，昨夜一枝開」為絕唱。"
+  },
+  {
+    "name": "呂巖",
+    "surname": "呂",
+    "given_name": "巖",
+    "name_length": 1,
+    "courtesy_name": "洞賓",
+    "art_name": "純陽子",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 796,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "道教經典",
+    "cultural_features": [
+      "單名",
+      "道教人物",
+      "名字呼應"
+    ],
+    "explanation": "道教全真派北五祖之一，名「巖」（山巖洞穴）字「洞賓」（巖洞仙賓），名字拆字意象相通，號「純陽子」，成為中國民間最具影響力之仙真。"
+  },
+  {
+    "name": "杜光庭",
+    "surname": "杜",
+    "given_name": "光庭",
+    "name_length": 2,
+    "courtesy_name": "聖賓",
+    "art_name": "東瀛子",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 850,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "道教經典",
+    "cultural_features": [
+      "雙名",
+      "道教人物",
+      "隱逸別號"
+    ],
+    "explanation": "「光庭」意為光耀黃庭道宮；字「聖賓」，自號「東瀛子」，整理道教齋醮科儀並撰傳奇《虯髯客傳》，為唐末五代道門泰斗。"
+  },
+  {
+    "name": "黃巢",
+    "surname": "黃",
+    "given_name": "巢",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 835,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "時空記事"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "單名「巢」本為鳥巢居所，出身鹽商世家，多次科舉不第後起兵反唐，以「待到秋來九月八，我花開後百花殺」菊花詩震撼後世。"
+  },
+  {
+    "name": "高駢",
+    "surname": "高",
+    "given_name": "駢",
+    "name_length": 1,
+    "courtesy_name": "千里",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 821,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「駢」本指兩馬並駕齊驅；字「千里」，駿馬並馳日行千里，名字連類生動，早年平交趾禦南詔，工《山亭夏日》清詩。"
+  },
+  {
+    "name": "鄭畋",
+    "surname": "鄭",
+    "given_name": "畋",
+    "name_length": 1,
+    "courtesy_name": "台文",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 825,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "滎陽鄭氏"
+    ],
+    "explanation": "「畋」本義為治田耕獵；字「台文」，取三台星象與文采，黃巢入長安時於鳳翔起兵勤王並寫就激昂檄文，力挽狂瀾。"
+  },
+  {
+    "name": "李克用",
+    "surname": "李",
+    "given_name": "克用",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 856,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "雙名",
+      "賜姓漢化",
+      "胡漢融合"
+    ],
+    "explanation": "沙陀部朱邪赤心之子，唐室賜姓李，名「克用」取《尚書》「克用常人」、能為國用之義，以鴉軍平黃巢，奠定後唐基業。"
+  },
+  {
+    "name": "令狐綯",
+    "surname": "令狐",
+    "given_name": "綯",
+    "name_length": 1,
+    "courtesy_name": "子直",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 795,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "複姓",
+      "單名"
+    ],
+    "explanation": "「綯」為絞索成繩，見《詩經》「宵爾索綯」，寓意治政綱紀縝密；字「子直」，輔政唐宣宗十年，與李商隱有深厚淵源。"
+  },
+  {
+    "name": "白敏中",
+    "surname": "白",
+    "given_name": "敏中",
+    "name_length": 2,
+    "courtesy_name": "用晦",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 792,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "白居易從弟，「敏中」意為聰敏守中；字「用晦」，韜光內斂，唐宣宗朝拜相執政，為人寬厚得體。"
+  },
+  {
+    "name": "溫彥博",
+    "surname": "溫",
+    "given_name": "彥博",
+    "name_length": 2,
+    "courtesy_name": "大臨",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 574,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "太原溫氏"
+    ],
+    "explanation": "「彥博」意為才俊博學，與兄溫大雅（彥弘）、弟溫大有（彥將）以「大」「彥」互為名字輩，為貞觀名臣、太原溫氏代表。"
+  },
+  {
+    "name": "岑文本",
+    "surname": "岑",
+    "given_name": "文本",
+    "name_length": 2,
+    "courtesy_name": "景仁",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 595,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「文本」意為以文教為本；字「景仁」，景仰仁德，貞觀朝主草詔誥文思泉湧，修《周書》名重史林。"
+  },
+  {
+    "name": "陳藏器",
+    "surname": "陳",
+    "given_name": "藏器",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 687,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「藏器」出自《周易·繫辭》「君子藏器於身，待時而動」，著《本草拾遺》補錄新藥數百種並首創中藥「十劑」分類法。"
+  },
+  {
+    "name": "來護兒",
+    "surname": "來",
+    "given_name": "護兒",
+    "name_length": 2,
+    "courtesy_name": "崇善",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 550,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族倫理",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "兒字尾",
+      "乳名行世"
+    ],
+    "explanation": "本以「護兒」乳名行世，寓意受神明與族親護持長大；字「崇善」，崇尚仁善，為隋代水軍名將，平陳征高句麗屢立戰功。"
+  },
+  {
+    "name": "李顯",
+    "surname": "李",
+    "given_name": "顯",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 656,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "改名典故"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "改名典故"
+    ],
+    "explanation": "唐中宗，初名「顯」（顯耀彰明），曾一度更名「哲」，復位後復名「顯」，歷經武周改朝與神龍政變，名字流轉見證政局波瀾。"
+  },
+  {
+    "name": "李旦",
+    "surname": "李",
+    "given_name": "旦",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 662,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "改名典故"
+    ],
+    "explanation": "唐睿宗，初名旭輪，後改單名「旦」（旭日初昇破曉），一生兩度登基、謙讓禪位於玄宗，開啟開元盛世序幕。"
+  },
+  {
+    "name": "侯君集",
+    "surname": "侯",
+    "given_name": "君集",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 595,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「君集」意為群賢薈萃輔佐明君，為凌煙閣二十四功臣之一，統兵滅高昌國使西域歸附大唐，惜晚年捲入太子謀反案。"
+  },
+  {
+    "name": "閻立德",
+    "surname": "閻",
+    "given_name": "立德",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 596,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《左傳》",
+    "cultural_features": [
+      "雙名",
+      "以字行"
+    ],
+    "explanation": "本名閻讓，以字「立德」行世，典出《左傳》三不朽「太上有立德」，與弟閻立本並工繪畫建築，主持營建翠微宮、玉華宮。"
+  },
+  {
+    "name": "劉希夷",
+    "surname": "劉",
+    "given_name": "希夷",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 651,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "雙名",
+      "以字行"
+    ],
+    "explanation": "本名劉庭芝，以字「希夷」行世，出典《老子》「聽之不聞名曰希，視之不見名曰夷」，以《代悲白頭翁》「年年歲歲花相似」名留詩史。"
+  },
+  {
+    "name": "釋窺基",
+    "surname": "釋",
+    "given_name": "窺基",
+    "name_length": 2,
+    "courtesy_name": "洪道",
+    "art_name": "慈恩大師",
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 632,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "名號流傳"
+    ],
+    "explanation": "尉遲恭之姪，俗名尉遲洪道，法名「窺基」（窺探佛法根基），為玄奘高足，助譯《成唯識論》並創立慈恩宗，世稱「百本疏主」。"
+  },
+  {
+    "name": "楊國忠",
+    "surname": "楊",
+    "given_name": "國忠",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 698,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "改名典故"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "賜名典故"
+    ],
+    "explanation": "本名楊釗，因楊貴妃得寵受唐玄宗親賜嘉名「國忠」（竭忠報國），卻專權誤國引發安史之亂，成為唐代帝王賜名之反諷案例。"
+  },
+  {
+    "name": "史思明",
+    "surname": "史",
+    "given_name": "思明",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 703,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "賜名漢化"
+    ],
+    "explanation": "突厥粟特裔，本名窣干，唐玄宗嘉其軍功賜漢名「思明」（思念明德），反映盛唐以儒家嘉字賜予番將之羈縻命名政策。"
+  },
+  {
+    "name": "封常清",
+    "surname": "封",
+    "given_name": "常清",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 700,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「常清」意為長保清廉清明，出身孤貧而精於文墨兵略，歷任安西、北庭節度使，安史之亂初起力戰洛陽，忠憤冤死。"
+  },
+  {
+    "name": "曹霸",
+    "surname": "曹",
+    "given_name": "霸",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 704,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "魏武帝曹操後裔，單名「霸」承先祖雄豪氣象，工肖像與鞍馬畫，杜甫《丹青引贈曹將軍霸》盛讚其「一洗萬古凡馬空」。"
+  },
+  {
+    "name": "渾瑊",
+    "surname": "渾",
+    "given_name": "瑊",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 736,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "胡漢融合"
+    ],
+    "explanation": "鐵勒渾部名將之後，取漢文美石「瑊」（似玉美石）為單名，奉天之難誓死護衛唐德宗，謙遜忠謹，為中唐中興柱石。"
+  },
+  {
+    "name": "戴嵩",
+    "surname": "戴",
+    "given_name": "嵩",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 745,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「嵩」指中嶽嵩山，寓雄厚穩重之氣，師承宰相韓滉專攻畫牛，《鬥牛圖》以「牧童笑尾」典故與極高寫實技藝聞名。"
+  },
+  {
+    "name": "吳融",
+    "surname": "吳",
+    "given_name": "融",
+    "name_length": 1,
+    "courtesy_name": "子華",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 850,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「融」為通達和融；字「子華」，寓意才華煥發，與韓偓同為昭宗翰林學士，文思敏捷，詩作清麗寄慨亡國之痛。"
+  },
+  {
+    "name": "曹松",
+    "surname": "曹",
+    "given_name": "松",
+    "name_length": 1,
+    "courtesy_name": "夢徵",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 828,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「松」取歲寒松柏貞操；字「夢徵」，典出《左傳》夢兆徵驗，七十餘歲登進士入「五老榜」，以「憑君莫話封侯事，一將功成萬骨枯」震撼千古。"
+  },
+  {
+    "name": "朱溫",
+    "surname": "朱",
+    "given_name": "溫",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後梁",
+    "birth_year": 852,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "改名典故"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "賜名典故"
+    ],
+    "explanation": "後梁太祖，初名「溫」（溫厚），歸唐後唐僖宗賜名「全忠」，代唐稱帝又改名「晃」（光明如日），三次改名折射亂世權力流變。"
+  },
+  {
+    "name": "李存勗",
+    "surname": "李",
+    "given_name": "存勗",
+    "name_length": 2,
+    "courtesy_name": "亞子",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後唐",
+    "birth_year": 885,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族倫理",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "雙名",
+      "字輩命名",
+      "胡漢融合"
+    ],
+    "explanation": "李克用之子、後唐莊宗，承沙陀李氏「存」字輩，「勗」意為勉力自強；小名「亞子」，滅後梁復唐號，亦工音律填詞。"
+  },
+  {
+    "name": "李嗣源",
+    "surname": "李",
+    "given_name": "嗣源",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後唐",
+    "birth_year": 867,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族倫理",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "養子賜名"
+    ],
+    "explanation": "本為沙陀將領邈佶烈，李克用收為養子賜名「嗣源」（承嗣本源），後即位為後唐明宗改名「亶」，在位愛民息兵為五代明君。"
+  },
+  {
+    "name": "石敬瑭",
+    "surname": "石",
+    "given_name": "敬瑭",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後晉",
+    "birth_year": 892,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "胡漢融合"
+    ],
+    "explanation": "沙陀貴族，漢名「敬瑭」取恭敬與美玉「瑭」字，然為建後晉割讓燕雲十六州予契丹，名字雅正而史評貶抑。"
+  },
+  {
+    "name": "劉知遠",
+    "surname": "劉",
+    "given_name": "知遠",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後漢",
+    "birth_year": 895,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "胡漢融合"
+    ],
+    "explanation": "沙陀人，名「知遠」意為見識高遠、明察遠略，乘契丹北撤建立後漢，稱帝後改單名「暠」（潔白光明）。"
+  },
+  {
+    "name": "郭威",
+    "surname": "郭",
+    "given_name": "威",
+    "name_length": 1,
+    "courtesy_name": "文仲",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後周",
+    "birth_year": 904,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "排行入字"
+    ],
+    "explanation": "後周太祖，「威」表威武剛毅；字「文仲」，「文」調和武氣，「仲」表排行，革除五代弊政，節儉愛民。"
+  },
+  {
+    "name": "柴榮",
+    "surname": "柴",
+    "given_name": "榮",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後周",
+    "birth_year": 921,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "後周世宗，郭威養子，單名「榮」意為欣欣向榮、興盛昌隆，被譽為「五代第一明君」，開疆拓土奠定北宋統一基礎。"
+  },
+  {
+    "name": "錢鏐",
+    "surname": "錢",
+    "given_name": "鏐",
+    "name_length": 1,
+    "courtesy_name": "具美",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·吳越",
+    "birth_year": 852,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《爾雅》",
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "吳越開國武肅王，「鏐」為純美黃金，見《爾雅》「黃金謂之璗，其美者謂之鏐」；字「具美」互訓完美，保境安民，修築海塘。"
+  },
+  {
+    "name": "錢弘俶",
+    "surname": "錢",
+    "given_name": "弘俶",
+    "name_length": 2,
+    "courtesy_name": "文德",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·吳越",
+    "birth_year": 929,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "避諱改名"
+    ],
+    "explanation": "錢鏐之孫，吳越末代國王，「弘俶」意為弘大善美，後避宋宣祖趙弘殷諱單名「俶」；字「文德」，納土歸宋免江南兵燹。"
+  },
+  {
+    "name": "楊行密",
+    "surname": "楊",
+    "given_name": "行密",
+    "name_length": 2,
+    "courtesy_name": "化源",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南吳",
+    "birth_year": 852,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "改名典故"
+    ],
+    "explanation": "本名行愍，後改名「行密」（行事縝密）；字「化源」，教化之源，創建南吳政權，使江淮戰後得以休養生息。"
+  },
+  {
+    "name": "徐溫",
+    "surname": "徐",
+    "given_name": "溫",
+    "name_length": 1,
+    "courtesy_name": "敦美",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南吳",
+    "birth_year": 862,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應"
+    ],
+    "explanation": "「溫」為溫和敦厚；字「敦美」，敦厚善美與「溫」互訓，輔政南吳、興修水利，為養子李昪建南唐奠定根基。"
+  },
+  {
+    "name": "李昪",
+    "surname": "李",
+    "given_name": "昪",
+    "name_length": 1,
+    "courtesy_name": "正倫",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 889,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "改名典故"
+    ],
+    "explanation": "南唐烈祖，早年為徐溫養子名徐知誥，即位後復姓李改名「昪」（日光清明喜樂）；字「正倫」，息兵養民，江淮富庶。"
+  },
+  {
+    "name": "李璟",
+    "surname": "李",
+    "given_name": "璟",
+    "name_length": 1,
+    "courtesy_name": "伯玉",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 916,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "排行入字",
+      "名字呼應"
+    ],
+    "explanation": "南唐中主，初名徐景通，後改單名「璟」（美玉光彩）；字「伯玉」，「伯」為長子，「玉」訓「璟」，工詞，以「細雨夢回雞塞遠」傳世。"
+  },
+  {
+    "name": "李煜",
+    "surname": "李",
+    "given_name": "煜",
+    "name_length": 1,
+    "courtesy_name": "重光",
+    "art_name": "蓮峰居士",
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 937,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "居士別號"
+    ],
+    "explanation": "南唐後主，初名從嘉，即位改單名「煜」（光耀照耀），字「重光」直訓「煜」且暗合雙瞳異相，號「蓮峰居士」，尊為「詞中之帝」。"
+  },
+  {
+    "name": "孟知祥",
+    "surname": "孟",
+    "given_name": "知祥",
+    "name_length": 2,
+    "courtesy_name": "保胤",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後蜀",
+    "birth_year": 874,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "後蜀高祖，「知祥」意為明曉吉祥徵兆；字「保胤」，寓意保祐後嗣延綿，入蜀自立，維繫蜀地安寧。"
+  },
+  {
+    "name": "孟昶",
+    "surname": "孟",
+    "given_name": "昶",
+    "name_length": 1,
+    "courtesy_name": "保元",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後蜀",
+    "birth_year": 919,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "後蜀後主，初名仁贊，即位改單名「昶」（白晝舒長、通暢），字「保元」，蜀中承平三十年，並寫下中國最早春聯「新年納餘慶」。"
+  },
+  {
+    "name": "馬殷",
+    "surname": "馬",
+    "given_name": "殷",
+    "name_length": 1,
+    "courtesy_name": "霸圖",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·馬楚",
+    "birth_year": 852,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "南楚武穆王，「殷」意為盛大富足；字「霸圖」，直抒建立霸業之宏圖，獎勵茶業商貿，使湖湘富甲一時。"
+  },
+  {
+    "name": "王審知",
+    "surname": "王",
+    "given_name": "審知",
+    "name_length": 2,
+    "courtesy_name": "信通",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·閩",
+    "birth_year": 862,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "開閩聖王"
+    ],
+    "explanation": "「審知」意為明察審慎；字「信通」，誠信通達，主政福建近三十年，輕徭薄賦、興學通商，被尊為「開閩聖王」。"
+  },
+  {
+    "name": "劉龑",
+    "surname": "劉",
+    "given_name": "龑",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南漢",
+    "birth_year": 889,
+    "gender": "M",
+    "domain": "皇室貴族",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名",
+      "自造新字"
+    ],
+    "explanation": "南漢高祖，初名巖，仿武則天自造新字「龑」（龍在天上，取《周易·乾卦》「飛龍在天」），為中國命名史上罕見自造帝王名。"
+  },
+  {
+    "name": "馮道",
+    "surname": "馮",
+    "given_name": "道",
+    "name_length": 1,
+    "courtesy_name": "可道",
+    "art_name": "長樂老",
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後周",
+    "birth_year": 882,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "隱逸別號"
+    ],
+    "explanation": "名「道」字「可道」，化用《老子》「道可道，非常道」；歷仕五朝十帝，自號「長樂老」，主持雕版印行《九經》功在文脈。"
+  },
+  {
+    "name": "桑維翰",
+    "surname": "桑",
+    "given_name": "維翰",
+    "name_length": 2,
+    "courtesy_name": "國僑",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後晉",
+    "birth_year": 898,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "名字呼應"
+    ],
+    "explanation": "「維翰」出自《詩經·大雅》「大邦維屏，大宗維翰」，喻國家棟樑；字「國僑」景慕春秋賢相鄭子產（公孫僑），鑄鐵硯苦讀登第。"
+  },
+  {
+    "name": "韓熙載",
+    "surname": "韓",
+    "given_name": "熙載",
+    "name_length": 2,
+    "courtesy_name": "叔言",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 902,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "雙名",
+      "排行入字"
+    ],
+    "explanation": "「熙載」出自《尚書·舜典》「有能奮庸熙帝之載」，意為光大功業；字「叔言」，南唐名士，因《韓熙載夜宴圖》名垂藝術史。"
+  },
+  {
+    "name": "馮延巳",
+    "surname": "馮",
+    "given_name": "延巳",
+    "name_length": 2,
+    "courtesy_name": "正中",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 903,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "一名延嗣，「延巳」寓延綿不絕、克己修身；字「正中」，官至南唐宰相，著《陽春集》，開北宋婉約詞風先河。"
+  },
+  {
+    "name": "韋莊",
+    "surname": "韋",
+    "given_name": "莊",
+    "name_length": 1,
+    "courtesy_name": "端己",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·前蜀",
+    "birth_year": 836,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "京兆韋氏"
+    ],
+    "explanation": "「莊」為端莊嚴正；字「端己」，端正己身與「莊」互訓，為「花間派」與溫庭筠齊名之詞大家，亦作長詩《秦婦吟》。"
+  },
+  {
+    "name": "歐陽炯",
+    "surname": "歐陽",
+    "given_name": "炯",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後蜀",
+    "birth_year": 896,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "複姓",
+      "單名"
+    ],
+    "explanation": "「炯」意為光明清朗，為後蜀宰相兼詞人，替趙崇祚《花間集》作序，總結晚唐五代詞學美學。"
+  },
+  {
+    "name": "孫光憲",
+    "surname": "孫",
+    "given_name": "光憲",
+    "name_length": 2,
+    "courtesy_name": "孟文",
+    "art_name": "葆光子",
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·荊南",
+    "birth_year": 901,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "排行入字",
+      "隱逸別號"
+    ],
+    "explanation": "「光憲」意為光大法度；字「孟文」，自號「葆光子」取《莊子》葆光之義，撰筆記《北夢瑣言》，詞風清拔開拓氣象。"
+  },
+  {
+    "name": "顧敻",
+    "surname": "顧",
+    "given_name": "敻",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·前蜀",
+    "birth_year": 890,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「敻」意為高遠深遠，歷仕前後蜀，為花間詞派代表作家之一，詞作真摯纏綿，別具自然韻致。"
+  },
+  {
+    "name": "鹿虔扆",
+    "surname": "鹿",
+    "given_name": "虔扆",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後蜀",
+    "birth_year": 900,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「虔」為恭敬虔誠，「扆」為天子御座後屏風，寓意忠誠拱衛王室，為花間詞人，一首《臨江仙》悲涼亡國感人肺腑。"
+  },
+  {
+    "name": "顧閎中",
+    "surname": "顧",
+    "given_name": "閎中",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 910,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「閎中」出自韓愈「閎其中而肆其外」，意為內涵宏大博深，為南唐畫院待詔，默記繪成傳世巨作《韓熙載夜宴圖》。"
+  },
+  {
+    "name": "董源",
+    "surname": "董",
+    "given_name": "源",
+    "name_length": 1,
+    "courtesy_name": "叔達",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 934,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "排行入字"
+    ],
+    "explanation": "「源」為江河本源；字「叔達」，「叔」為排行，「達」為通達流暢，創披麻皴畫江南平淡天真山水，尊為「南宗畫祖」。"
+  },
+  {
+    "name": "釋巨然",
+    "surname": "釋",
+    "given_name": "巨然",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 940,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "佛門法號",
+      "雙名"
+    ],
+    "explanation": "江寧開元寺僧，法名「巨然」意為宏大超然，師承董源並稱「董巨」，水墨山水煙嵐清潤，影響元明文人畫至深。"
+  },
+  {
+    "name": "荊浩",
+    "surname": "荊",
+    "given_name": "浩",
+    "name_length": 1,
+    "courtesy_name": "浩然",
+    "art_name": "洪谷子",
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後梁",
+    "birth_year": 850,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《孟子》",
+    "cultural_features": [
+      "單名",
+      "名字重複用字",
+      "號以地名"
+    ],
+    "explanation": "名「浩」字「浩然」，取浩大雄渾之氣，隱居太行山洪谷自號「洪谷子」，創北方全景山水畫風並著《筆法記》。"
+  },
+  {
+    "name": "關仝",
+    "surname": "關",
+    "given_name": "仝",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後梁",
+    "birth_year": 907,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「仝」同「同」，師承荊浩而青出於藍，筆簡氣壯，刻畫關陝秋山寒林，人稱「關家山水」。"
+  },
+  {
+    "name": "黃筌",
+    "surname": "黃",
+    "given_name": "筌",
+    "name_length": 1,
+    "courtesy_name": "要叔",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後蜀",
+    "birth_year": 903,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《莊子》",
+    "cultural_features": [
+      "單名",
+      "排行入字"
+    ],
+    "explanation": "「筌」為捕魚竹器，見《莊子》「得魚而忘筌」；字「要叔」，工宮廷富貴花鳥畫，創「黃家富貴」典範，傳世《寫生珍禽圖》。"
+  },
+  {
+    "name": "徐熙",
+    "surname": "徐",
+    "given_name": "熙",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 886,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "「熙」意為和樂光明，終身布衣不仕，創落墨水墨花鳥「徐熙野逸」，與「黃家富貴」並為中國花鳥畫兩大宗流。"
+  },
+  {
+    "name": "周文矩",
+    "surname": "周",
+    "given_name": "文矩",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 910,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名"
+    ],
+    "explanation": "「文矩」意為文章法度、藝道規矩，為南唐畫院人物仕女大家，創「戰筆描」，以《重屏會棋圖》名震畫史。"
+  },
+  {
+    "name": "楊凝式",
+    "surname": "楊",
+    "given_name": "凝式",
+    "name_length": 2,
+    "courtesy_name": "景度",
+    "art_name": "虛白",
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後周",
+    "birth_year": 873,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "儒家德行",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "隱逸別號"
+    ],
+    "explanation": "「凝式」意為凝聚法式；字「景度」寓宏大器度，自號「虛白」，佯狂避禍人稱「楊瘋子」，行草承唐啟宋，開尚意書風先聲。"
+  },
+  {
+    "name": "譚峭",
+    "surname": "譚",
+    "given_name": "峭",
+    "name_length": 1,
+    "courtesy_name": "景升",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 873,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "道教經典",
+    "cultural_features": [
+      "單名",
+      "道教人物"
+    ],
+    "explanation": "「峭」喻孤高峻峭之氣節；字「景升」，寓意景仰飛升之道，著哲學名作《化書》，深刻探討宇宙演化與社會批判。"
+  },
+  {
+    "name": "獨孤伽羅",
+    "surname": "獨孤",
+    "given_name": "伽羅",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 544,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "胡漢融合"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "複姓",
+      "雙名",
+      "佛教入名",
+      "胡漢融合"
+    ],
+    "explanation": "獨孤信七女、隋文帝文獻皇后；「伽羅」為梵語沈香木（Tagara）音譯，清香高潔，輔佐楊堅建隋，與帝並稱「二聖」。"
+  },
+  {
+    "name": "楊麗華",
+    "surname": "楊",
+    "given_name": "麗華",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "隋",
+    "birth_year": 561,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "弘農楊氏"
+    ],
+    "explanation": "隋文帝與獨孤伽羅長女，先為北周宣帝皇后、後封隋樂平公主；「麗華」意為明麗芳華，史稱其性情柔順、頗有節操。"
+  },
+  {
+    "name": "武曌",
+    "surname": "武",
+    "given_name": "曌",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 624,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "志向抱負",
+      "時空記事"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "自造新字",
+      "女帝命名"
+    ],
+    "explanation": "中國唯一正統女皇帝，稱帝前親造新字「曌」（日月當空普照大地）為名，徹底跳脫傳統女名柔順框架，為中華命名史上空前絕後之作。"
+  },
+  {
+    "name": "鄭觀音",
+    "surname": "鄭",
+    "given_name": "觀音",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 599,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛經",
+    "cultural_features": [
+      "雙名",
+      "佛教入名",
+      "滎陽鄭氏"
+    ],
+    "explanation": "唐太子李建成妃，墓誌確載其名；直取佛教「觀世音菩薩」聖號為閨名，見證隋末唐初觀音信仰深入滎陽鄭氏等頂級士族。"
+  },
+  {
+    "name": "韋珪",
+    "surname": "韋",
+    "given_name": "珪",
+    "name_length": 1,
+    "courtesy_name": "澤",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 597,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周禮》",
+    "cultural_features": [
+      "單名",
+      "京兆韋氏"
+    ],
+    "explanation": "唐太宗貴妃，京兆韋氏貴女，昭陵墓誌載名「珪」（禮玉美器）、字「澤」（恩澤溫潤），承襲北朝至初唐高門單名配字雅制。"
+  },
+  {
+    "name": "徐惠",
+    "surname": "徐",
+    "given_name": "惠",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 627,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "閨閣才女"
+    ],
+    "explanation": "唐太宗賢妃，五月能言、八歲能文；單名「惠」兼含仁惠與聰慧，上《諫太宗息兵罷役疏》切中時弊，為初唐宮廷女詩人典範。"
+  },
+  {
+    "name": "李麗質",
+    "surname": "李",
+    "given_name": "麗質",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 621,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "唐代公主"
+    ],
+    "explanation": "唐太宗與長孫皇后嫡長女長樂公主，墓誌載名「麗質」（天生麗質、品性美好），深得父母鍾愛，溫婉知禮。"
+  },
+  {
+    "name": "李明達",
+    "surname": "李",
+    "given_name": "明達",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 632,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "唐代公主"
+    ],
+    "explanation": "唐太宗愛女晉陽公主，小字兕子，史載「明達」寓聰明豁達，工飛白書能亂太宗真跡，惜十二歲早夭。"
+  },
+  {
+    "name": "武順",
+    "surname": "武",
+    "given_name": "順",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 623,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "儒家德行"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名"
+    ],
+    "explanation": "武則天之姊、封韓國夫人；單名「順」取《周易·坤卦》柔順和順之女德理想，反映初唐世家女名簡樸傳統。"
+  },
+  {
+    "name": "上官婉兒",
+    "surname": "上官",
+    "given_name": "婉兒",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 664,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "複姓",
+      "雙名",
+      "兒字尾",
+      "巾幗宰相"
+    ],
+    "explanation": "上官儀孫女，歷武則天、中宗朝掌內制詔命，封昭容；「婉」為溫婉文雅，「兒」帶唐代女子暱稱韻味，以評點詩文推動唐詩律化。"
+  },
+  {
+    "name": "李仙蕙",
+    "surname": "李",
+    "given_name": "仙蕙",
+    "name_length": 2,
+    "courtesy_name": "穠輝",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 684,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "名字呼應",
+      "唐代公主"
+    ],
+    "explanation": "唐中宗之女永泰公主，墓誌載名「仙蕙」（仙界蕙蘭）、字「穠輝」（花木繁盛光輝），名字雙美，盡顯盛唐前夕皇室華麗審美。"
+  },
+  {
+    "name": "李裹兒",
+    "surname": "李",
+    "given_name": "裹兒",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "初唐",
+    "birth_year": 684,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "時空記事",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "兒字尾",
+      "誕生記事"
+    ],
+    "explanation": "唐中宗與韋后幼女安樂公主，生於中宗貶謫房州途中，倉促間解衣裹之，遂名「裹兒」，為唐代以誕生特殊情境命名之生動實例。"
+  },
+  {
+    "name": "李持盈",
+    "surname": "李",
+    "given_name": "持盈",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "玉真公主",
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 692,
+    "gender": "F",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "典籍引據"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "雙名",
+      "道教人物",
+      "唐代公主"
+    ],
+    "explanation": "唐睿宗女玉真公主，入道修真，墓誌載名「持盈」，出典《老子》「持而盈之，不如其已」，禮賢下士，與李白、王維交誼深厚。"
+  },
+  {
+    "name": "楊玉環",
+    "surname": "楊",
+    "given_name": "玉環",
+    "name_length": 2,
+    "courtesy_name": "太真",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 719,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "道號入字",
+      "弘農楊氏"
+    ],
+    "explanation": "唐玄宗貴妃，「玉環」意為圓潤美玉佩環，寓意珍貴端麗；入道後獲號「太真」並以之為字，通曉音律善《霓裳羽衣舞》。"
+  },
+  {
+    "name": "楊玉瑤",
+    "surname": "楊",
+    "given_name": "玉瑤",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 715,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "玉字輩",
+      "弘農楊氏"
+    ],
+    "explanation": "楊貴妃三姊、虢國夫人；與妹玉環同承「玉」字輩，「瑤」為美玉，不施脂粉素面朝天，展現盛唐貴婦張揚自信之風采。"
+  },
+  {
+    "name": "公孫大娘",
+    "surname": "公孫",
+    "given_name": "大娘",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 685,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族倫理",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "複姓",
+      "雙名",
+      "排行稱謂"
+    ],
+    "explanation": "開元年間第一劍器舞名家，唐代民間與宮廷常以排行稱女性為「大娘」，其劍舞啟發張旭草書、吳道子畫筆與杜甫不朽詩篇。"
+  },
+  {
+    "name": "許永新",
+    "surname": "許",
+    "given_name": "永新",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 720,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "時空記事",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "地名入名"
+    ],
+    "explanation": "吉州永新縣（今江西永新）名歌女，以故鄉地名「永新」為藝名入宮，歌喉清亮響遏行雲，亦寓意歌藝歷久彌新。"
+  },
+  {
+    "name": "謝阿蠻",
+    "surname": "謝",
+    "given_name": "阿蠻",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 725,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "時空記事",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "阿字頭乳名"
+    ],
+    "explanation": "盛唐新豐梨園名舞者，善舞《凌波曲》；唐代盛行於單字前加「阿」作小名，「阿蠻」靈動嬌俏，見證盛唐民俗命名風情。"
+  },
+  {
+    "name": "沈珍珠",
+    "surname": "沈",
+    "given_name": "珍珠",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 726,
+    "gender": "F",
+    "domain": "皇室貴族",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "祥瑞吉兆"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "珍寶入名",
+      "吳興沈氏"
+    ],
+    "explanation": "唐代宗睿真皇后、德宗生母；以「珍珠」喻如掌上明珠般潔白珍貴，安史之亂失散民間，德宗即位後數十年遍尋不輟。"
+  },
+  {
+    "name": "李騰空",
+    "surname": "李",
+    "given_name": "騰空",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "盛唐",
+    "birth_year": 730,
+    "gender": "F",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "道教經典",
+    "cultural_features": [
+      "雙名",
+      "道教人物"
+    ],
+    "explanation": "宰相李林甫之女，棄榮華入廬山修道；「騰空」直指道教羽化飛升、超脫塵網之意，李白特賦《送內尋廬山女道士李騰空》讚其高潔。"
+  },
+  {
+    "name": "王韞秀",
+    "surname": "王",
+    "given_name": "韞秀",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 735,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "閨閣才女"
+    ],
+    "explanation": "名將王忠嗣之女、宰相元載之妻；「韞」為蘊藏美玉，「秀」為靈秀才華，甘隨元載寒微讀書並賦詩言志，豪邁識大體。"
+  },
+  {
+    "name": "宋若莘",
+    "surname": "宋",
+    "given_name": "若莘",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 768,
+    "gender": "F",
+    "domain": "思想哲學",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "若字輩",
+      "貝州宋氏"
+    ],
+    "explanation": "貝州宋氏五姊妹之首，同以「若」為字輩，「莘」取《詩經》眾多茂盛貌；誓不婚嫁以學問名世，著《女論語》，德宗召為宮廷學士。"
+  },
+  {
+    "name": "宋若昭",
+    "surname": "宋",
+    "given_name": "若昭",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 770,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "若字輩",
+      "貝州宋氏"
+    ],
+    "explanation": "宋若莘之妹，「若昭」寓意光明昭著，為姊著《女論語》作注，歷憲、穆、敬三朝任尚宮，封梁國夫人，以女學者位列高官。"
+  },
+  {
+    "name": "宋若倫",
+    "surname": "宋",
+    "given_name": "若倫",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 772,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "若字輩",
+      "貝州宋氏"
+    ],
+    "explanation": "貝州宋氏五姊妹之三，「若倫」重人倫法度，承家學工詩文，展現唐代書香門第為女兒整齊排輩命名的罕見例證。"
+  },
+  {
+    "name": "宋若憲",
+    "surname": "宋",
+    "given_name": "若憲",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 774,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "若字輩",
+      "貝州宋氏"
+    ],
+    "explanation": "貝州宋氏五姊妹之四，「若憲」意為效法典章法度，文辭清雅幹練，繼姊若昭之後代司宮籍。"
+  },
+  {
+    "name": "宋若荀",
+    "surname": "宋",
+    "given_name": "若荀",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 776,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "宗族倫理"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "若字輩",
+      "貝州宋氏"
+    ],
+    "explanation": "貝州宋氏五姊妹之五，「荀」為芳草名，承家族「若」字輩，與諸姊同召禁中拜學士，時人敬稱「宋氏五才女」。"
+  },
+  {
+    "name": "薛濤",
+    "surname": "薛",
+    "given_name": "濤",
+    "name_length": 1,
+    "courtesy_name": "洪度",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 768,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名字呼應",
+      "唐代四大女詩人"
+    ],
+    "explanation": "「濤」為江海大浪；字「洪度」，「洪」訓大水與「濤」互訓，氣象恢弘毫無脂粉氣，居成都浣花溪創「薛濤箋」，與元白唱和。"
+  },
+  {
+    "name": "李冶",
+    "surname": "李",
+    "given_name": "冶",
+    "name_length": 1,
+    "courtesy_name": "季蘭",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 730,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "道釋哲思"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "單名",
+      "排行入字",
+      "唐代四大女詩人"
+    ],
+    "explanation": "女道士詩人，又名李季蘭；「冶」有冶麗陶冶之意，字「季蘭」表排行並喻幽蘭清芬，以「至近至遠東西，至深至淺清溪」《八至》名世。"
+  },
+  {
+    "name": "鮑君徽",
+    "surname": "鮑",
+    "given_name": "君徽",
+    "name_length": 2,
+    "courtesy_name": "文姬",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 755,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "閨閣才女"
+    ],
+    "explanation": "「君徽」意為君子善美徽音；字「文姬」慕漢代蔡文姬文才，唐德宗召入宮與群臣聯句賦詩，為中唐宮廷讚譽之女詩人。"
+  },
+  {
+    "name": "劉采春",
+    "surname": "劉",
+    "given_name": "采春",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 785,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "季節入名"
+    ],
+    "explanation": "越州名伶女詩人，「采春」意為採擷春光芳菲，善唱《囉嗊曲》，歌聲婉轉令元稹為之傾倒。"
+  },
+  {
+    "name": "關盼盼",
+    "surname": "關",
+    "given_name": "盼盼",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 787,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "疊字名"
+    ],
+    "explanation": "徐州燕子樓才女，疊字名「盼盼」出自《詩經·衛風》「美目盼兮」，生動傳神，工歌舞詩詞，白居易為賦《燕子樓》三首。"
+  },
+  {
+    "name": "杜秋娘",
+    "surname": "杜",
+    "given_name": "秋娘",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 791,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "時空記事",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "季節入名",
+      "娘字尾"
+    ],
+    "explanation": "金陵女詩人，唐代女子多綴「娘」字，「秋娘」清雅韻致，以一曲《金縷衣》「勸君莫惜金縷衣，勸君惜取少年時」響徹千古。"
+  },
+  {
+    "name": "晁采",
+    "surname": "晁",
+    "given_name": "采",
+    "name_length": 1,
+    "courtesy_name": "試鶯",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 750,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "閨閣才女"
+    ],
+    "explanation": "大曆女詩人，「采」為文采神采；字「試鶯」取春鶯試啼之靈動詩意，作《子夜歌》十八首清新自然。"
+  },
+  {
+    "name": "程長文",
+    "surname": "程",
+    "given_name": "長文",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 770,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "才學文雅",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "閨閣才女"
+    ],
+    "explanation": "鄱陽女詩人，「長文」直喻長於文章才學，氣格不讓鬚眉，身陷冤獄作《獄中書情上使君》剛烈清亮，載入《全唐詩》。"
+  },
+  {
+    "name": "薛媛",
+    "surname": "薛",
+    "given_name": "媛",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 785,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "單名",
+      "閨閣才女"
+    ],
+    "explanation": "濠梁才女，南楚材妻；「媛」為古代淑女美稱（《詩經》「邦之媛也」），善詩畫，對鏡繪像題《寫真寄夫詩》感化遊子歸鄉。"
+  },
+  {
+    "name": "謝自然",
+    "surname": "謝",
+    "given_name": "自然",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 767,
+    "gender": "F",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《老子》",
+    "cultural_features": [
+      "雙名",
+      "道教人物"
+    ],
+    "explanation": "果州女道士，名「自然」直取《老子》「道法自然」核心哲思，修道清苦聞名蜀中，韓愈特作《謝自然詩》記其事。"
+  },
+  {
+    "name": "張紅紅",
+    "surname": "張",
+    "given_name": "紅紅",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": "記曲娘子",
+    "dynasty": "隋唐五代",
+    "era_detail": "中唐",
+    "birth_year": 755,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "疊字名"
+    ],
+    "explanation": "長安音樂奇才，疊字名「紅紅」展現唐代民間歌女明豔活潑命名風習，憑豆記譜過耳不忘，唐代宗召入宮尊稱「記曲娘子」。"
+  },
+  {
+    "name": "魚玄機",
+    "surname": "魚",
+    "given_name": "玄機",
+    "name_length": 2,
+    "courtesy_name": "幼微",
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 844,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "道教經典",
+    "cultural_features": [
+      "雙名",
+      "道教入名",
+      "唐代四大女詩人"
+    ],
+    "explanation": "長安女道士詩人，字「幼微」（又字蕙蘭），法名「玄機」意為宇宙玄奧機微，才情奔放，以「易求無價寶，難得有心郎」傳唱不衰。"
+  },
+  {
+    "name": "胡愔",
+    "surname": "胡",
+    "given_name": "愔",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": "見素子",
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 840,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《左傳》",
+    "cultural_features": [
+      "單名",
+      "女醫家",
+      "道教人物"
+    ],
+    "explanation": "女道士醫學家，「愔」意為安和靜默，號「見素子」取《老子》「見素抱朴」，著《黃庭內景五臟六腑補瀉圖》詳論臟腑養生。"
+  },
+  {
+    "name": "陳玉蘭",
+    "surname": "陳",
+    "given_name": "玉蘭",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 860,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "自然山水"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "植物入名",
+      "閨閣才女"
+    ],
+    "explanation": "晚唐詩人王駕之妻，「玉蘭」以高潔玉蘭花比喻女德清芬，作《寄夫》「夫戍邊關妾在吳，西風吹妾妾憂夫」情真意切。"
+  },
+  {
+    "name": "葛鴉兒",
+    "surname": "葛",
+    "given_name": "鴉兒",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 855,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "自然山水",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "雙名",
+      "兒字尾",
+      "鳥類入名"
+    ],
+    "explanation": "晚唐女詩人，以「鴉兒」質樸俚俗乳名行世，呈現晚唐庶民女性真實命名樣貌，《懷良人》「蓬鬢荊釵世所稀」真摯動人。"
+  },
+  {
+    "name": "張窈窕",
+    "surname": "張",
+    "given_name": "窈窕",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "晚唐",
+    "birth_year": 840,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "詩經入名",
+      "閨閣才女"
+    ],
+    "explanation": "客居蜀中之晚唐女詩人，名「窈窕」直出《詩經·關雎》「窈窕淑女」，寓意幽閒文靜，詩作清麗見於《全唐詩》。"
+  },
+  {
+    "name": "黃崇嘏",
+    "surname": "黃",
+    "given_name": "崇嘏",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·前蜀",
+    "birth_year": 885,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "祥瑞吉兆",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雙名",
+      "閨閣才女"
+    ],
+    "explanation": "臨邛才女，「崇嘏」意為崇高純福，取名端莊大方如男子，曾女扮男裝獻詩驚動邛州刺史周庠，後世傳為「女狀元」原型。"
+  },
+  {
+    "name": "周娥皇",
+    "surname": "周",
+    "given_name": "娥皇",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 936,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "典籍引據",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《史記》",
+    "cultural_features": [
+      "雙名",
+      "古聖賢女名"
+    ],
+    "explanation": "南唐後主李煜昭惠皇后（大周后），直慕堯女舜妃「娥皇」高貴賢淑之名，精通音律善彈琵琶，復原唐代《霓裳羽衣曲》殘譜。"
+  },
+  {
+    "name": "徐慧",
+    "surname": "徐",
+    "given_name": "慧",
+    "name_length": 1,
+    "courtesy_name": null,
+    "art_name": "花蕊夫人",
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·後蜀",
+    "birth_year": 940,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "女性美德與才情",
+      "才學文雅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": null,
+    "cultural_features": [
+      "單名",
+      "名號流傳",
+      "閨閣才女"
+    ],
+    "explanation": "後蜀孟昶貴妃，名「慧」寓聰慧靈秀，賜號「花蕊夫人」喻其貌若花蕊嬌美；著《宮詞》百首，以「十四萬人齊解甲，更無一個是男兒」慷慨名世。"
+  },
+  {
+    "name": "耿玉真",
+    "surname": "耿",
+    "given_name": "玉真",
+    "name_length": 2,
+    "courtesy_name": null,
+    "art_name": null,
+    "dynasty": "隋唐五代",
+    "era_detail": "五代·南唐",
+    "birth_year": 925,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "道釋哲思",
+      "女性美德與才情"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "道教經典",
+    "cultural_features": [
+      "雙名",
+      "道教入名",
+      "閨閣才女"
+    ],
+    "explanation": "盧陵才女，鳥爪仙人耿先生（《十國春秋》載名玉真），「玉真」兼具美玉之潔與道家修真之意，能詩善煉丹，受南唐元宗禮重。"
+  }
+]

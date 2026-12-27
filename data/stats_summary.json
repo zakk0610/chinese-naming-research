@@ -1,0 +1,2433 @@
+{
+  "total_figures": 2000,
+  "gender_distribution": {
+    "M": {
+      "count": 1657,
+      "pct": 82.85
+    },
+    "F": {
+      "count": 343,
+      "pct": 17.15
+    }
+  },
+  "domain_distribution": [
+    {
+      "domain": "文學藝術",
+      "count": 646,
+      "pct": 32.3
+    },
+    {
+      "domain": "政治軍事",
+      "count": 608,
+      "pct": 30.4
+    },
+    {
+      "domain": "皇室貴族",
+      "count": 244,
+      "pct": 12.2
+    },
+    {
+      "domain": "思想哲學",
+      "count": 229,
+      "pct": 11.45
+    },
+    {
+      "domain": "科學技術",
+      "count": 136,
+      "pct": 6.8
+    },
+    {
+      "domain": "商業外交",
+      "count": 73,
+      "pct": 3.65
+    },
+    {
+      "domain": "宗教隱逸",
+      "count": 64,
+      "pct": 3.2
+    }
+  ],
+  "name_length_distribution": {
+    "1": {
+      "count": 1039,
+      "pct": 51.95
+    },
+    "2": {
+      "count": 945,
+      "pct": 47.25
+    },
+    "3": {
+      "count": 11,
+      "pct": 0.55
+    },
+    "4": {
+      "count": 4,
+      "pct": 0.2
+    },
+    "5": {
+      "count": 1,
+      "pct": 0.05
+    }
+  },
+  "dynasty_overview": [
+    {
+      "dynasty": "先秦",
+      "count": 240,
+      "single_name_count": 201,
+      "single_name_pct": 83.75,
+      "double_name_count": 38,
+      "double_name_pct": 15.83,
+      "other_len_count": 1,
+      "female_count": 38,
+      "female_pct": 15.83,
+      "has_courtesy_pct": 24.17,
+      "has_art_name_pct": 0.83,
+      "zhi_ending_count": 0,
+      "top_philosophies": [
+        {
+          "name": "儒家德行",
+          "count": 55,
+          "pct": 22.92
+        },
+        {
+          "name": "志向抱負",
+          "count": 53,
+          "pct": 22.08
+        },
+        {
+          "name": "宗族倫理",
+          "count": 24,
+          "pct": 10.0
+        }
+      ]
+    },
+    {
+      "dynasty": "秦漢",
+      "count": 270,
+      "single_name_count": 227,
+      "single_name_pct": 84.07,
+      "double_name_count": 43,
+      "double_name_pct": 15.93,
+      "other_len_count": 0,
+      "female_count": 42,
+      "female_pct": 15.56,
+      "has_courtesy_pct": 55.56,
+      "has_art_name_pct": 0.37,
+      "zhi_ending_count": 3,
+      "top_philosophies": [
+        {
+          "name": "儒家德行",
+          "count": 69,
+          "pct": 25.56
+        },
+        {
+          "name": "志向抱負",
+          "count": 62,
+          "pct": 22.96
+        },
+        {
+          "name": "女性美德與才情",
+          "count": 28,
+          "pct": 10.37
+        }
+      ]
+    },
+    {
+      "dynasty": "魏晉南北朝",
+      "count": 230,
+      "single_name_count": 160,
+      "single_name_pct": 69.57,
+      "double_name_count": 70,
+      "double_name_pct": 30.43,
+      "other_len_count": 0,
+      "female_count": 36,
+      "female_pct": 15.65,
+      "has_courtesy_pct": 79.13,
+      "has_art_name_pct": 5.65,
+      "zhi_ending_count": 12,
+      "top_philosophies": [
+        {
+          "name": "儒家德行",
+          "count": 64,
+          "pct": 27.83
+        },
+        {
+          "name": "道釋哲思",
+          "count": 46,
+          "pct": 20.0
+        },
+        {
+          "name": "志向抱負",
+          "count": 31,
+          "pct": 13.48
+        }
+      ]
+    },
+    {
+      "dynasty": "隋唐五代",
+      "count": 290,
+      "single_name_count": 131,
+      "single_name_pct": 45.17,
+      "double_name_count": 159,
+      "double_name_pct": 54.83,
+      "other_len_count": 0,
+      "female_count": 46,
+      "female_pct": 15.86,
+      "has_courtesy_pct": 57.93,
+      "has_art_name_pct": 14.83,
+      "zhi_ending_count": 0,
+      "top_philosophies": [
+        {
+          "name": "儒家德行",
+          "count": 66,
+          "pct": 22.76
+        },
+        {
+          "name": "道釋哲思",
+          "count": 52,
+          "pct": 17.93
+        },
+        {
+          "name": "志向抱負",
+          "count": 35,
+          "pct": 12.07
+        }
+      ]
+    },
+    {
+      "dynasty": "宋遼金元",
+      "count": 300,
+      "single_name_count": 141,
+      "single_name_pct": 47.0,
+      "double_name_count": 150,
+      "double_name_pct": 50.0,
+      "other_len_count": 9,
+      "female_count": 44,
+      "female_pct": 14.67,
+      "has_courtesy_pct": 76.0,
+      "has_art_name_pct": 51.33,
+      "zhi_ending_count": 2,
+      "top_philosophies": [
+        {
+          "name": "典籍引據",
+          "count": 84,
+          "pct": 28.0
+        },
+        {
+          "name": "儒家德行",
+          "count": 62,
+          "pct": 20.67
+        },
+        {
+          "name": "道釋哲思",
+          "count": 28,
+          "pct": 9.33
+        }
+      ]
+    },
+    {
+      "dynasty": "明",
+      "count": 240,
+      "single_name_count": 98,
+      "single_name_pct": 40.83,
+      "double_name_count": 142,
+      "double_name_pct": 59.17,
+      "other_len_count": 0,
+      "female_count": 40,
+      "female_pct": 16.67,
+      "has_courtesy_pct": 82.08,
+      "has_art_name_pct": 62.08,
+      "zhi_ending_count": 1,
+      "top_philosophies": [
+        {
+          "name": "典籍引據",
+          "count": 63,
+          "pct": 26.25
+        },
+        {
+          "name": "儒家德行",
+          "count": 44,
+          "pct": 18.33
+        },
+        {
+          "name": "宗族倫理",
+          "count": 27,
+          "pct": 11.25
+        }
+      ]
+    },
+    {
+      "dynasty": "清",
+      "count": 230,
+      "single_name_count": 62,
+      "single_name_pct": 26.96,
+      "double_name_count": 162,
+      "double_name_pct": 70.43,
+      "other_len_count": 6,
+      "female_count": 42,
+      "female_pct": 18.26,
+      "has_courtesy_pct": 87.83,
+      "has_art_name_pct": 77.39,
+      "zhi_ending_count": 1,
+      "top_philosophies": [
+        {
+          "name": "典籍引據",
+          "count": 62,
+          "pct": 26.96
+        },
+        {
+          "name": "儒家德行",
+          "count": 32,
+          "pct": 13.91
+        },
+        {
+          "name": "志向抱負",
+          "count": 30,
+          "pct": 13.04
+        }
+      ]
+    },
+    {
+      "dynasty": "近現代",
+      "count": 200,
+      "single_name_count": 19,
+      "single_name_pct": 9.5,
+      "double_name_count": 181,
+      "double_name_pct": 90.5,
+      "other_len_count": 0,
+      "female_count": 55,
+      "female_pct": 27.5,
+      "has_courtesy_pct": 31.5,
+      "has_art_name_pct": 34.0,
+      "zhi_ending_count": 0,
+      "top_philosophies": [
+        {
+          "name": "典籍引據",
+          "count": 41,
+          "pct": 20.5
+        },
+        {
+          "name": "志向抱負",
+          "count": 30,
+          "pct": 15.0
+        },
+        {
+          "name": "自然山水",
+          "count": 27,
+          "pct": 13.5
+        }
+      ]
+    }
+  ],
+  "philosophy_overall": [
+    {
+      "philosophy": "儒家德行",
+      "count": 415,
+      "pct": 20.75
+    },
+    {
+      "philosophy": "典籍引據",
+      "count": 314,
+      "pct": 15.7
+    },
+    {
+      "philosophy": "志向抱負",
+      "count": 281,
+      "pct": 14.05
+    },
+    {
+      "philosophy": "道釋哲思",
+      "count": 178,
+      "pct": 8.9
+    },
+    {
+      "philosophy": "自然山水",
+      "count": 176,
+      "pct": 8.8
+    },
+    {
+      "philosophy": "女性美德與才情",
+      "count": 169,
+      "pct": 8.45
+    },
+    {
+      "philosophy": "宗族倫理",
+      "count": 140,
+      "pct": 7.0
+    },
+    {
+      "philosophy": "祥瑞吉兆",
+      "count": 138,
+      "pct": 6.9
+    },
+    {
+      "philosophy": "才學文雅",
+      "count": 129,
+      "pct": 6.45
+    },
+    {
+      "philosophy": "時空記事",
+      "count": 60,
+      "pct": 3.0
+    }
+  ],
+  "philosophy_by_dynasty": {
+    "先秦": {
+      "儒家德行": {
+        "count": 55,
+        "pct": 22.92
+      },
+      "志向抱負": {
+        "count": 53,
+        "pct": 22.08
+      },
+      "宗族倫理": {
+        "count": 24,
+        "pct": 10.0
+      },
+      "才學文雅": {
+        "count": 21,
+        "pct": 8.75
+      },
+      "女性美德與才情": {
+        "count": 20,
+        "pct": 8.33
+      },
+      "時空記事": {
+        "count": 18,
+        "pct": 7.5
+      },
+      "祥瑞吉兆": {
+        "count": 16,
+        "pct": 6.67
+      },
+      "自然山水": {
+        "count": 15,
+        "pct": 6.25
+      },
+      "道釋哲思": {
+        "count": 9,
+        "pct": 3.75
+      },
+      "典籍引據": {
+        "count": 9,
+        "pct": 3.75
+      }
+    },
+    "秦漢": {
+      "儒家德行": {
+        "count": 69,
+        "pct": 25.56
+      },
+      "志向抱負": {
+        "count": 62,
+        "pct": 22.96
+      },
+      "女性美德與才情": {
+        "count": 28,
+        "pct": 10.37
+      },
+      "祥瑞吉兆": {
+        "count": 22,
+        "pct": 8.15
+      },
+      "典籍引據": {
+        "count": 20,
+        "pct": 7.41
+      },
+      "才學文雅": {
+        "count": 20,
+        "pct": 7.41
+      },
+      "自然山水": {
+        "count": 17,
+        "pct": 6.3
+      },
+      "道釋哲思": {
+        "count": 14,
+        "pct": 5.19
+      },
+      "宗族倫理": {
+        "count": 12,
+        "pct": 4.44
+      },
+      "時空記事": {
+        "count": 6,
+        "pct": 2.22
+      }
+    },
+    "魏晉南北朝": {
+      "儒家德行": {
+        "count": 64,
+        "pct": 27.83
+      },
+      "道釋哲思": {
+        "count": 46,
+        "pct": 20.0
+      },
+      "志向抱負": {
+        "count": 31,
+        "pct": 13.48
+      },
+      "才學文雅": {
+        "count": 25,
+        "pct": 10.87
+      },
+      "女性美德與才情": {
+        "count": 21,
+        "pct": 9.13
+      },
+      "宗族倫理": {
+        "count": 16,
+        "pct": 6.96
+      },
+      "自然山水": {
+        "count": 11,
+        "pct": 4.78
+      },
+      "祥瑞吉兆": {
+        "count": 9,
+        "pct": 3.91
+      },
+      "典籍引據": {
+        "count": 7,
+        "pct": 3.04
+      }
+    },
+    "隋唐五代": {
+      "儒家德行": {
+        "count": 66,
+        "pct": 22.76
+      },
+      "道釋哲思": {
+        "count": 52,
+        "pct": 17.93
+      },
+      "志向抱負": {
+        "count": 35,
+        "pct": 12.07
+      },
+      "自然山水": {
+        "count": 34,
+        "pct": 11.72
+      },
+      "典籍引據": {
+        "count": 28,
+        "pct": 9.66
+      },
+      "女性美德與才情": {
+        "count": 23,
+        "pct": 7.93
+      },
+      "才學文雅": {
+        "count": 21,
+        "pct": 7.24
+      },
+      "祥瑞吉兆": {
+        "count": 18,
+        "pct": 6.21
+      },
+      "宗族倫理": {
+        "count": 7,
+        "pct": 2.41
+      },
+      "時空記事": {
+        "count": 6,
+        "pct": 2.07
+      }
+    },
+    "宋遼金元": {
+      "典籍引據": {
+        "count": 84,
+        "pct": 28.0
+      },
+      "儒家德行": {
+        "count": 62,
+        "pct": 20.67
+      },
+      "道釋哲思": {
+        "count": 28,
+        "pct": 9.33
+      },
+      "祥瑞吉兆": {
+        "count": 25,
+        "pct": 8.33
+      },
+      "自然山水": {
+        "count": 24,
+        "pct": 8.0
+      },
+      "志向抱負": {
+        "count": 23,
+        "pct": 7.67
+      },
+      "女性美德與才情": {
+        "count": 17,
+        "pct": 5.67
+      },
+      "宗族倫理": {
+        "count": 16,
+        "pct": 5.33
+      },
+      "才學文雅": {
+        "count": 13,
+        "pct": 4.33
+      },
+      "時空記事": {
+        "count": 8,
+        "pct": 2.67
+      }
+    },
+    "明": {
+      "典籍引據": {
+        "count": 63,
+        "pct": 26.25
+      },
+      "儒家德行": {
+        "count": 44,
+        "pct": 18.33
+      },
+      "宗族倫理": {
+        "count": 27,
+        "pct": 11.25
+      },
+      "祥瑞吉兆": {
+        "count": 24,
+        "pct": 10.0
+      },
+      "自然山水": {
+        "count": 23,
+        "pct": 9.58
+      },
+      "女性美德與才情": {
+        "count": 19,
+        "pct": 7.92
+      },
+      "志向抱負": {
+        "count": 17,
+        "pct": 7.08
+      },
+      "才學文雅": {
+        "count": 10,
+        "pct": 4.17
+      },
+      "道釋哲思": {
+        "count": 9,
+        "pct": 3.75
+      },
+      "時空記事": {
+        "count": 4,
+        "pct": 1.67
+      }
+    },
+    "清": {
+      "典籍引據": {
+        "count": 62,
+        "pct": 26.96
+      },
+      "儒家德行": {
+        "count": 32,
+        "pct": 13.91
+      },
+      "志向抱負": {
+        "count": 30,
+        "pct": 13.04
+      },
+      "自然山水": {
+        "count": 25,
+        "pct": 10.87
+      },
+      "宗族倫理": {
+        "count": 21,
+        "pct": 9.13
+      },
+      "女性美德與才情": {
+        "count": 20,
+        "pct": 8.7
+      },
+      "祥瑞吉兆": {
+        "count": 18,
+        "pct": 7.83
+      },
+      "道釋哲思": {
+        "count": 9,
+        "pct": 3.91
+      },
+      "才學文雅": {
+        "count": 9,
+        "pct": 3.91
+      },
+      "時空記事": {
+        "count": 4,
+        "pct": 1.74
+      }
+    },
+    "近現代": {
+      "典籍引據": {
+        "count": 41,
+        "pct": 20.5
+      },
+      "志向抱負": {
+        "count": 30,
+        "pct": 15.0
+      },
+      "自然山水": {
+        "count": 27,
+        "pct": 13.5
+      },
+      "儒家德行": {
+        "count": 23,
+        "pct": 11.5
+      },
+      "女性美德與才情": {
+        "count": 21,
+        "pct": 10.5
+      },
+      "宗族倫理": {
+        "count": 17,
+        "pct": 8.5
+      },
+      "時空記事": {
+        "count": 14,
+        "pct": 7.0
+      },
+      "道釋哲思": {
+        "count": 11,
+        "pct": 5.5
+      },
+      "才學文雅": {
+        "count": 10,
+        "pct": 5.0
+      },
+      "祥瑞吉兆": {
+        "count": 6,
+        "pct": 3.0
+      }
+    }
+  },
+  "name_courtesy_relation_all": [
+    {
+      "relation": "無字或不明",
+      "count": 765,
+      "pct": 38.25
+    },
+    {
+      "relation": "連類延展",
+      "count": 746,
+      "pct": 37.3
+    },
+    {
+      "relation": "同義互訓",
+      "count": 222,
+      "pct": 11.1
+    },
+    {
+      "relation": "典故拆分",
+      "count": 110,
+      "pct": 5.5
+    },
+    {
+      "relation": "排行字輩",
+      "count": 84,
+      "pct": 4.2
+    },
+    {
+      "relation": "因果對應",
+      "count": 38,
+      "pct": 1.9
+    },
+    {
+      "relation": "反義相對",
+      "count": 35,
+      "pct": 1.75
+    }
+  ],
+  "name_courtesy_relation_with_courtesy": {
+    "total_with_courtesy": 1248,
+    "pct_of_all": 62.4,
+    "breakdown": [
+      {
+        "relation": "連類延展",
+        "count": 746,
+        "pct": 59.78
+      },
+      {
+        "relation": "同義互訓",
+        "count": 222,
+        "pct": 17.79
+      },
+      {
+        "relation": "典故拆分",
+        "count": 110,
+        "pct": 8.81
+      },
+      {
+        "relation": "排行字輩",
+        "count": 84,
+        "pct": 6.73
+      },
+      {
+        "relation": "因果對應",
+        "count": 38,
+        "pct": 3.04
+      },
+      {
+        "relation": "反義相對",
+        "count": 35,
+        "pct": 2.8
+      },
+      {
+        "relation": "無字或不明",
+        "count": 13,
+        "pct": 1.04
+      }
+    ]
+  },
+  "source_classics_top25": [
+    {
+      "classic": "《詩經》",
+      "count": 244,
+      "pct": 12.2
+    },
+    {
+      "classic": "《尚書》",
+      "count": 139,
+      "pct": 6.95
+    },
+    {
+      "classic": "《論語》",
+      "count": 106,
+      "pct": 5.3
+    },
+    {
+      "classic": "《易經》",
+      "count": 75,
+      "pct": 3.75
+    },
+    {
+      "classic": "《周易》",
+      "count": 69,
+      "pct": 3.45
+    },
+    {
+      "classic": "《禮記》",
+      "count": 68,
+      "pct": 3.4
+    },
+    {
+      "classic": "《說文解字》",
+      "count": 53,
+      "pct": 2.65
+    },
+    {
+      "classic": "《孟子》",
+      "count": 38,
+      "pct": 1.9
+    },
+    {
+      "classic": "佛經",
+      "count": 38,
+      "pct": 1.9
+    },
+    {
+      "classic": "《楚辭》",
+      "count": 36,
+      "pct": 1.8
+    },
+    {
+      "classic": "民俗吉語",
+      "count": 30,
+      "pct": 1.5
+    },
+    {
+      "classic": "《中庸》",
+      "count": 29,
+      "pct": 1.45
+    },
+    {
+      "classic": "《老子》",
+      "count": 23,
+      "pct": 1.15
+    },
+    {
+      "classic": "《莊子》",
+      "count": 19,
+      "pct": 0.95
+    },
+    {
+      "classic": "家譜字輩",
+      "count": 19,
+      "pct": 0.95
+    },
+    {
+      "classic": "《史記》",
+      "count": 18,
+      "pct": 0.9
+    },
+    {
+      "classic": "《左傳》",
+      "count": 16,
+      "pct": 0.8
+    },
+    {
+      "classic": "《道德經》",
+      "count": 15,
+      "pct": 0.75
+    },
+    {
+      "classic": "唐宋詩詞",
+      "count": 14,
+      "pct": 0.7
+    },
+    {
+      "classic": "佛教典籍",
+      "count": 12,
+      "pct": 0.6
+    },
+    {
+      "classic": "現代新義",
+      "count": 11,
+      "pct": 0.55
+    },
+    {
+      "classic": "《孝經》",
+      "count": 9,
+      "pct": 0.45
+    },
+    {
+      "classic": "《周禮》",
+      "count": 8,
+      "pct": 0.4
+    },
+    {
+      "classic": "道教經典",
+      "count": 8,
+      "pct": 0.4
+    },
+    {
+      "classic": "《大學》",
+      "count": 8,
+      "pct": 0.4
+    }
+  ],
+  "cultural_features_top25": [
+    {
+      "feature": "單名",
+      "count": 718,
+      "pct": 35.9
+    },
+    {
+      "feature": "雙名",
+      "count": 300,
+      "pct": 15.0
+    },
+    {
+      "feature": "文人雅號",
+      "count": 232,
+      "pct": 11.6
+    },
+    {
+      "feature": "雙字",
+      "count": 184,
+      "pct": 9.2
+    },
+    {
+      "feature": "名字呼應",
+      "count": 156,
+      "pct": 7.8
+    },
+    {
+      "feature": "名與字呼應",
+      "count": 99,
+      "pct": 4.95
+    },
+    {
+      "feature": "複姓",
+      "count": 79,
+      "pct": 3.95
+    },
+    {
+      "feature": "排行入字",
+      "count": 67,
+      "pct": 3.35
+    },
+    {
+      "feature": "典籍拆字名與字",
+      "count": 56,
+      "pct": 2.8
+    },
+    {
+      "feature": "同義互訓典範",
+      "count": 52,
+      "pct": 2.6
+    },
+    {
+      "feature": "單名雅緻",
+      "count": 52,
+      "pct": 2.6
+    },
+    {
+      "feature": "台灣歷史人物",
+      "count": 43,
+      "pct": 2.15
+    },
+    {
+      "feature": "理學命名",
+      "count": 42,
+      "pct": 2.1
+    },
+    {
+      "feature": "女性有字",
+      "count": 32,
+      "pct": 1.6
+    },
+    {
+      "feature": "佛門法號",
+      "count": 26,
+      "pct": 1.3
+    },
+    {
+      "feature": "胡漢融合",
+      "count": 26,
+      "pct": 1.3
+    },
+    {
+      "feature": "五行偏旁",
+      "count": 26,
+      "pct": 1.3
+    },
+    {
+      "feature": "美玉意象",
+      "count": 25,
+      "pct": 1.25
+    },
+    {
+      "feature": "閨閣才女",
+      "count": 24,
+      "pct": 1.2
+    },
+    {
+      "feature": "隱逸別號",
+      "count": 23,
+      "pct": 1.15
+    },
+    {
+      "feature": "醫學家命名",
+      "count": 23,
+      "pct": 1.15
+    },
+    {
+      "feature": "伯仲叔季排行",
+      "count": 22,
+      "pct": 1.1
+    },
+    {
+      "feature": "典出經籍",
+      "count": 22,
+      "pct": 1.1
+    },
+    {
+      "feature": "改名明志",
+      "count": 22,
+      "pct": 1.1
+    },
+    {
+      "feature": "經學取名",
+      "count": 21,
+      "pct": 1.05
+    }
+  ],
+  "philosophy_tags_top25": [
+    {
+      "tag": "儒家德行",
+      "count": 420
+    },
+    {
+      "tag": "志向抱負",
+      "count": 318
+    },
+    {
+      "tag": "宗族倫理",
+      "count": 221
+    },
+    {
+      "tag": "才學文雅",
+      "count": 202
+    },
+    {
+      "tag": "自然山水",
+      "count": 175
+    },
+    {
+      "tag": "道釋哲思",
+      "count": 172
+    },
+    {
+      "tag": "女性美德與才情",
+      "count": 143
+    },
+    {
+      "tag": "典籍引據",
+      "count": 138
+    },
+    {
+      "tag": "祥瑞吉兆",
+      "count": 116
+    },
+    {
+      "tag": "時空記事",
+      "count": 54
+    },
+    {
+      "tag": "胡漢融合",
+      "count": 31
+    },
+    {
+      "tag": "同義互訓",
+      "count": 26
+    },
+    {
+      "tag": "二十字輩",
+      "count": 15
+    },
+    {
+      "tag": "文人雅號",
+      "count": 13
+    },
+    {
+      "tag": "皇室字輩",
+      "count": 12
+    },
+    {
+      "tag": "帝王單名",
+      "count": 10
+    },
+    {
+      "tag": "宗族字輩",
+      "count": 10
+    },
+    {
+      "tag": "反義相對",
+      "count": 8
+    },
+    {
+      "tag": "因果對應",
+      "count": 7
+    },
+    {
+      "tag": "秦淮八豔",
+      "count": 7
+    },
+    {
+      "tag": "木旁排行",
+      "count": 6
+    },
+    {
+      "tag": "兄弟字輩",
+      "count": 6
+    },
+    {
+      "tag": "江西詩派",
+      "count": 6
+    },
+    {
+      "tag": "排行字輩",
+      "count": 5
+    },
+    {
+      "tag": "易經哲學",
+      "count": 5
+    }
+  ],
+  "top_surnames_25": [
+    {
+      "surname": "李",
+      "count": 101
+    },
+    {
+      "surname": "王",
+      "count": 89
+    },
+    {
+      "surname": "劉",
+      "count": 78
+    },
+    {
+      "surname": "張",
+      "count": 69
+    },
+    {
+      "surname": "陳",
+      "count": 53
+    },
+    {
+      "surname": "趙",
+      "count": 42
+    },
+    {
+      "surname": "楊",
+      "count": 39
+    },
+    {
+      "surname": "朱",
+      "count": 39
+    },
+    {
+      "surname": "釋",
+      "count": 34
+    },
+    {
+      "surname": "吳",
+      "count": 33
+    },
+    {
+      "surname": "姬",
+      "count": 25
+    },
+    {
+      "surname": "徐",
+      "count": 25
+    },
+    {
+      "surname": "黃",
+      "count": 24
+    },
+    {
+      "surname": "林",
+      "count": 22
+    },
+    {
+      "surname": "周",
+      "count": 21
+    },
+    {
+      "surname": "孫",
+      "count": 20
+    },
+    {
+      "surname": "高",
+      "count": 20
+    },
+    {
+      "surname": "愛新覺羅",
+      "count": 20
+    },
+    {
+      "surname": "鄭",
+      "count": 19
+    },
+    {
+      "surname": "馬",
+      "count": 19
+    },
+    {
+      "surname": "陸",
+      "count": 19
+    },
+    {
+      "surname": "謝",
+      "count": 19
+    },
+    {
+      "surname": "沈",
+      "count": 19
+    },
+    {
+      "surname": "曹",
+      "count": 18
+    },
+    {
+      "surname": "韓",
+      "count": 18
+    }
+  ],
+  "top_given_chars_50": [
+    {
+      "char": "道",
+      "count": 28
+    },
+    {
+      "char": "之",
+      "count": 27
+    },
+    {
+      "char": "光",
+      "count": 25
+    },
+    {
+      "char": "文",
+      "count": 25
+    },
+    {
+      "char": "德",
+      "count": 23
+    },
+    {
+      "char": "子",
+      "count": 19
+    },
+    {
+      "char": "玉",
+      "count": 19
+    },
+    {
+      "char": "元",
+      "count": 18
+    },
+    {
+      "char": "君",
+      "count": 15
+    },
+    {
+      "char": "明",
+      "count": 14
+    },
+    {
+      "char": "成",
+      "count": 14
+    },
+    {
+      "char": "中",
+      "count": 14
+    },
+    {
+      "char": "華",
+      "count": 13
+    },
+    {
+      "char": "英",
+      "count": 13
+    },
+    {
+      "char": "大",
+      "count": 13
+    },
+    {
+      "char": "若",
+      "count": 12
+    },
+    {
+      "char": "國",
+      "count": 12
+    },
+    {
+      "char": "秀",
+      "count": 12
+    },
+    {
+      "char": "仁",
+      "count": 12
+    },
+    {
+      "char": "姜",
+      "count": 11
+    },
+    {
+      "char": "姬",
+      "count": 11
+    },
+    {
+      "char": "叔",
+      "count": 11
+    },
+    {
+      "char": "安",
+      "count": 11
+    },
+    {
+      "char": "雲",
+      "count": 11
+    },
+    {
+      "char": "世",
+      "count": 11
+    },
+    {
+      "char": "宗",
+      "count": 11
+    },
+    {
+      "char": "昭",
+      "count": 10
+    },
+    {
+      "char": "昌",
+      "count": 10
+    },
+    {
+      "char": "行",
+      "count": 10
+    },
+    {
+      "char": "儀",
+      "count": 10
+    },
+    {
+      "char": "平",
+      "count": 10
+    },
+    {
+      "char": "和",
+      "count": 10
+    },
+    {
+      "char": "蘭",
+      "count": 10
+    },
+    {
+      "char": "春",
+      "count": 9
+    },
+    {
+      "char": "清",
+      "count": 9
+    },
+    {
+      "char": "憲",
+      "count": 9
+    },
+    {
+      "char": "龍",
+      "count": 9
+    },
+    {
+      "char": "信",
+      "count": 9
+    },
+    {
+      "char": "兒",
+      "count": 9
+    },
+    {
+      "char": "玄",
+      "count": 9
+    },
+    {
+      "char": "維",
+      "count": 9
+    },
+    {
+      "char": "思",
+      "count": 9
+    },
+    {
+      "char": "師",
+      "count": 8
+    },
+    {
+      "char": "卿",
+      "count": 8
+    },
+    {
+      "char": "良",
+      "count": 8
+    },
+    {
+      "char": "弘",
+      "count": 8
+    },
+    {
+      "char": "遠",
+      "count": 8
+    },
+    {
+      "char": "端",
+      "count": 8
+    },
+    {
+      "char": "不",
+      "count": 7
+    },
+    {
+      "char": "勝",
+      "count": 7
+    }
+  ],
+  "top_male_given_chars_30": [
+    {
+      "char": "之",
+      "count": 26
+    },
+    {
+      "char": "光",
+      "count": 22
+    },
+    {
+      "char": "道",
+      "count": 22
+    },
+    {
+      "char": "文",
+      "count": 20
+    },
+    {
+      "char": "德",
+      "count": 19
+    },
+    {
+      "char": "元",
+      "count": 17
+    },
+    {
+      "char": "子",
+      "count": 14
+    },
+    {
+      "char": "中",
+      "count": 14
+    },
+    {
+      "char": "明",
+      "count": 13
+    },
+    {
+      "char": "成",
+      "count": 13
+    },
+    {
+      "char": "國",
+      "count": 12
+    },
+    {
+      "char": "仁",
+      "count": 12
+    },
+    {
+      "char": "大",
+      "count": 12
+    },
+    {
+      "char": "安",
+      "count": 11
+    },
+    {
+      "char": "昌",
+      "count": 10
+    },
+    {
+      "char": "叔",
+      "count": 10
+    },
+    {
+      "char": "行",
+      "count": 10
+    },
+    {
+      "char": "世",
+      "count": 10
+    },
+    {
+      "char": "宗",
+      "count": 10
+    },
+    {
+      "char": "龍",
+      "count": 9
+    },
+    {
+      "char": "思",
+      "count": 9
+    },
+    {
+      "char": "和",
+      "count": 9
+    },
+    {
+      "char": "信",
+      "count": 8
+    },
+    {
+      "char": "弘",
+      "count": 8
+    },
+    {
+      "char": "玄",
+      "count": 8
+    },
+    {
+      "char": "秀",
+      "count": 8
+    },
+    {
+      "char": "維",
+      "count": 8
+    },
+    {
+      "char": "遠",
+      "count": 8
+    },
+    {
+      "char": "憲",
+      "count": 7
+    },
+    {
+      "char": "玉",
+      "count": 7
+    }
+  ],
+  "top_female_given_chars_30": [
+    {
+      "char": "君",
+      "count": 12
+    },
+    {
+      "char": "玉",
+      "count": 12
+    },
+    {
+      "char": "姜",
+      "count": 11
+    },
+    {
+      "char": "姬",
+      "count": 11
+    },
+    {
+      "char": "華",
+      "count": 9
+    },
+    {
+      "char": "兒",
+      "count": 8
+    },
+    {
+      "char": "英",
+      "count": 8
+    },
+    {
+      "char": "蘭",
+      "count": 7
+    },
+    {
+      "char": "若",
+      "count": 7
+    },
+    {
+      "char": "清",
+      "count": 6
+    },
+    {
+      "char": "淑",
+      "count": 6
+    },
+    {
+      "char": "道",
+      "count": 6
+    },
+    {
+      "char": "儀",
+      "count": 6
+    },
+    {
+      "char": "子",
+      "count": 5
+    },
+    {
+      "char": "文",
+      "count": 5
+    },
+    {
+      "char": "平",
+      "count": 5
+    },
+    {
+      "char": "媛",
+      "count": 5
+    },
+    {
+      "char": "麗",
+      "count": 5
+    },
+    {
+      "char": "娥",
+      "count": 5
+    },
+    {
+      "char": "徽",
+      "count": 5
+    },
+    {
+      "char": "珠",
+      "count": 5
+    },
+    {
+      "char": "娘",
+      "count": 5
+    },
+    {
+      "char": "德",
+      "count": 4
+    },
+    {
+      "char": "昭",
+      "count": 4
+    },
+    {
+      "char": "妙",
+      "count": 4
+    },
+    {
+      "char": "秀",
+      "count": 4
+    },
+    {
+      "char": "令",
+      "count": 4
+    },
+    {
+      "char": "紅",
+      "count": 4
+    },
+    {
+      "char": "真",
+      "count": 4
+    },
+    {
+      "char": "雲",
+      "count": 4
+    }
+  ],
+  "top_courtesy_chars_30": [
+    {
+      "char": "子",
+      "count": 145
+    },
+    {
+      "char": "伯",
+      "count": 68
+    },
+    {
+      "char": "仲",
+      "count": 63
+    },
+    {
+      "char": "叔",
+      "count": 48
+    },
+    {
+      "char": "文",
+      "count": 44
+    },
+    {
+      "char": "元",
+      "count": 43
+    },
+    {
+      "char": "卿",
+      "count": 38
+    },
+    {
+      "char": "之",
+      "count": 37
+    },
+    {
+      "char": "公",
+      "count": 34
+    },
+    {
+      "char": "明",
+      "count": 30
+    },
+    {
+      "char": "德",
+      "count": 28
+    },
+    {
+      "char": "君",
+      "count": 25
+    },
+    {
+      "char": "季",
+      "count": 24
+    },
+    {
+      "char": "甫",
+      "count": 24
+    },
+    {
+      "char": "長",
+      "count": 22
+    },
+    {
+      "char": "夫",
+      "count": 18
+    },
+    {
+      "char": "安",
+      "count": 17
+    },
+    {
+      "char": "仁",
+      "count": 16
+    },
+    {
+      "char": "少",
+      "count": 15
+    },
+    {
+      "char": "士",
+      "count": 15
+    },
+    {
+      "char": "道",
+      "count": 15
+    },
+    {
+      "char": "平",
+      "count": 14
+    },
+    {
+      "char": "真",
+      "count": 13
+    },
+    {
+      "char": "幼",
+      "count": 12
+    },
+    {
+      "char": "景",
+      "count": 12
+    },
+    {
+      "char": "玄",
+      "count": 12
+    },
+    {
+      "char": "直",
+      "count": 12
+    },
+    {
+      "char": "正",
+      "count": 12
+    },
+    {
+      "char": "中",
+      "count": 12
+    },
+    {
+      "char": "敬",
+      "count": 11
+    }
+  ],
+  "top_given_chars_by_dynasty": {
+    "先秦": [
+      {
+        "char": "姜",
+        "count": 11
+      },
+      {
+        "char": "姬",
+        "count": 5
+      },
+      {
+        "char": "子",
+        "count": 5
+      },
+      {
+        "char": "不",
+        "count": 4
+      },
+      {
+        "char": "齊",
+        "count": 3
+      },
+      {
+        "char": "嬴",
+        "count": 3
+      },
+      {
+        "char": "施",
+        "count": 3
+      },
+      {
+        "char": "叔",
+        "count": 3
+      },
+      {
+        "char": "忌",
+        "count": 3
+      },
+      {
+        "char": "己",
+        "count": 2
+      },
+      {
+        "char": "伯",
+        "count": 2
+      },
+      {
+        "char": "旦",
+        "count": 2
+      }
+    ],
+    "秦漢": [
+      {
+        "char": "君",
+        "count": 6
+      },
+      {
+        "char": "陵",
+        "count": 4
+      },
+      {
+        "char": "武",
+        "count": 4
+      },
+      {
+        "char": "安",
+        "count": 4
+      },
+      {
+        "char": "嬰",
+        "count": 4
+      },
+      {
+        "char": "國",
+        "count": 4
+      },
+      {
+        "char": "信",
+        "count": 3
+      },
+      {
+        "char": "勝",
+        "count": 3
+      },
+      {
+        "char": "廣",
+        "count": 3
+      },
+      {
+        "char": "姬",
+        "count": 3
+      },
+      {
+        "char": "子",
+        "count": 3
+      },
+      {
+        "char": "平",
+        "count": 3
+      }
+    ],
+    "魏晉南北朝": [
+      {
+        "char": "之",
+        "count": 13
+      },
+      {
+        "char": "道",
+        "count": 7
+      },
+      {
+        "char": "昭",
+        "count": 5
+      },
+      {
+        "char": "華",
+        "count": 5
+      },
+      {
+        "char": "徽",
+        "count": 4
+      },
+      {
+        "char": "令",
+        "count": 4
+      },
+      {
+        "char": "淵",
+        "count": 3
+      },
+      {
+        "char": "秀",
+        "count": 3
+      },
+      {
+        "char": "法",
+        "count": 3
+      },
+      {
+        "char": "光",
+        "count": 3
+      },
+      {
+        "char": "英",
+        "count": 3
+      },
+      {
+        "char": "沖",
+        "count": 2
+      }
+    ],
+    "隋唐五代": [
+      {
+        "char": "道",
+        "count": 6
+      },
+      {
+        "char": "若",
+        "count": 6
+      },
+      {
+        "char": "德",
+        "count": 5
+      },
+      {
+        "char": "知",
+        "count": 5
+      },
+      {
+        "char": "玉",
+        "count": 5
+      },
+      {
+        "char": "思",
+        "count": 4
+      },
+      {
+        "char": "子",
+        "count": 4
+      },
+      {
+        "char": "玄",
+        "count": 4
+      },
+      {
+        "char": "行",
+        "count": 4
+      },
+      {
+        "char": "光",
+        "count": 4
+      },
+      {
+        "char": "然",
+        "count": 4
+      },
+      {
+        "char": "文",
+        "count": 4
+      }
+    ],
+    "宋遼金元": [
+      {
+        "char": "道",
+        "count": 8
+      },
+      {
+        "char": "光",
+        "count": 4
+      },
+      {
+        "char": "公",
+        "count": 4
+      },
+      {
+        "char": "仁",
+        "count": 4
+      },
+      {
+        "char": "大",
+        "count": 4
+      },
+      {
+        "char": "師",
+        "count": 4
+      },
+      {
+        "char": "元",
+        "count": 4
+      },
+      {
+        "char": "端",
+        "count": 4
+      },
+      {
+        "char": "孟",
+        "count": 4
+      },
+      {
+        "char": "文",
+        "count": 4
+      },
+      {
+        "char": "清",
+        "count": 4
+      },
+      {
+        "char": "安",
+        "count": 3
+      }
+    ],
+    "明": [
+      {
+        "char": "元",
+        "count": 5
+      },
+      {
+        "char": "龍",
+        "count": 5
+      },
+      {
+        "char": "道",
+        "count": 5
+      },
+      {
+        "char": "英",
+        "count": 4
+      },
+      {
+        "char": "廷",
+        "count": 4
+      },
+      {
+        "char": "宗",
+        "count": 4
+      },
+      {
+        "char": "光",
+        "count": 4
+      },
+      {
+        "char": "中",
+        "count": 4
+      },
+      {
+        "char": "允",
+        "count": 3
+      },
+      {
+        "char": "由",
+        "count": 3
+      },
+      {
+        "char": "和",
+        "count": 3
+      },
+      {
+        "char": "玉",
+        "count": 3
+      }
+    ],
+    "清": [
+      {
+        "char": "文",
+        "count": 6
+      },
+      {
+        "char": "福",
+        "count": 4
+      },
+      {
+        "char": "奕",
+        "count": 4
+      },
+      {
+        "char": "世",
+        "count": 4
+      },
+      {
+        "char": "同",
+        "count": 4
+      },
+      {
+        "char": "錫",
+        "count": 4
+      },
+      {
+        "char": "爾",
+        "count": 3
+      },
+      {
+        "char": "永",
+        "count": 3
+      },
+      {
+        "char": "寧",
+        "count": 3
+      },
+      {
+        "char": "載",
+        "count": 3
+      },
+      {
+        "char": "珠",
+        "count": 3
+      },
+      {
+        "char": "德",
+        "count": 3
+      }
+    ],
+    "近現代": [
+      {
+        "char": "文",
+        "count": 7
+      },
+      {
+        "char": "德",
+        "count": 6
+      },
+      {
+        "char": "大",
+        "count": 4
+      },
+      {
+        "char": "君",
+        "count": 4
+      },
+      {
+        "char": "慶",
+        "count": 4
+      },
+      {
+        "char": "中",
+        "count": 4
+      },
+      {
+        "char": "玉",
+        "count": 4
+      },
+      {
+        "char": "振",
+        "count": 4
+      },
+      {
+        "char": "平",
+        "count": 4
+      },
+      {
+        "char": "國",
+        "count": 3
+      },
+      {
+        "char": "蘭",
+        "count": 3
+      },
+      {
+        "char": "海",
+        "count": 3
+      }
+    ]
+  },
+  "female_analysis": {
+    "total": 343,
+    "pct_of_all": 17.15,
+    "single_name_pct": 33.53,
+    "double_name_pct": 64.72,
+    "has_courtesy_pct": 29.15,
+    "has_art_name_pct": 20.7,
+    "philosophies": [
+      {
+        "philosophy": "女性美德與才情",
+        "count": 169,
+        "pct": 49.27
+      },
+      {
+        "philosophy": "道釋哲思",
+        "count": 33,
+        "pct": 9.62
+      },
+      {
+        "philosophy": "宗族倫理",
+        "count": 27,
+        "pct": 7.87
+      },
+      {
+        "philosophy": "典籍引據",
+        "count": 27,
+        "pct": 7.87
+      },
+      {
+        "philosophy": "自然山水",
+        "count": 27,
+        "pct": 7.87
+      },
+      {
+        "philosophy": "志向抱負",
+        "count": 15,
+        "pct": 4.37
+      },
+      {
+        "philosophy": "儒家德行",
+        "count": 14,
+        "pct": 4.08
+      },
+      {
+        "philosophy": "祥瑞吉兆",
+        "count": 14,
+        "pct": 4.08
+      },
+      {
+        "philosophy": "時空記事",
+        "count": 12,
+        "pct": 3.5
+      },
+      {
+        "philosophy": "才學文雅",
+        "count": 5,
+        "pct": 1.46
+      }
+    ],
+    "domains": [
+      {
+        "domain": "文學藝術",
+        "count": 167,
+        "pct": 48.69
+      },
+      {
+        "domain": "皇室貴族",
+        "count": 94,
+        "pct": 27.41
+      },
+      {
+        "domain": "政治軍事",
+        "count": 39,
+        "pct": 11.37
+      },
+      {
+        "domain": "科學技術",
+        "count": 16,
+        "pct": 4.66
+      },
+      {
+        "domain": "商業外交",
+        "count": 10,
+        "pct": 2.92
+      },
+      {
+        "domain": "思想哲學",
+        "count": 9,
+        "pct": 2.62
+      },
+      {
+        "domain": "宗教隱逸",
+        "count": 8,
+        "pct": 2.33
+      }
+    ],
+    "top_chars": [
+      {
+        "char": "君",
+        "count": 12
+      },
+      {
+        "char": "玉",
+        "count": 12
+      },
+      {
+        "char": "姜",
+        "count": 11
+      },
+      {
+        "char": "姬",
+        "count": 11
+      },
+      {
+        "char": "華",
+        "count": 9
+      },
+      {
+        "char": "兒",
+        "count": 8
+      },
+      {
+        "char": "英",
+        "count": 8
+      },
+      {
+        "char": "蘭",
+        "count": 7
+      },
+      {
+        "char": "若",
+        "count": 7
+      },
+      {
+        "char": "清",
+        "count": 6
+      },
+      {
+        "char": "淑",
+        "count": 6
+      },
+      {
+        "char": "道",
+        "count": 6
+      },
+      {
+        "char": "儀",
+        "count": 6
+      },
+      {
+        "char": "子",
+        "count": 5
+      },
+      {
+        "char": "文",
+        "count": 5
+      },
+      {
+        "char": "平",
+        "count": 5
+      },
+      {
+        "char": "媛",
+        "count": 5
+      },
+      {
+        "char": "麗",
+        "count": 5
+      },
+      {
+        "char": "娥",
+        "count": 5
+      },
+      {
+        "char": "徽",
+        "count": 5
+      },
+      {
+        "char": "珠",
+        "count": 5
+      },
+      {
+        "char": "娘",
+        "count": 5
+      },
+      {
+        "char": "德",
+        "count": 4
+      },
+      {
+        "char": "昭",
+        "count": 4
+      },
+      {
+        "char": "妙",
+        "count": 4
+      },
+      {
+        "char": "秀",
+        "count": 4
+      },
+      {
+        "char": "令",
+        "count": 4
+      },
+      {
+        "char": "紅",
+        "count": 4
+      },
+      {
+        "char": "真",
+        "count": 4
+      },
+      {
+        "char": "雲",
+        "count": 4
+      }
+    ]
+  }
+}

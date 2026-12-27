@@ -1,0 +1,5002 @@
+[
+  {
+    "name": "蔡元培",
+    "surname": "蔡",
+    "given_name": "元培",
+    "name_length": 2,
+    "courtesy_name": "鶴卿",
+    "art_name": "子民",
+    "dynasty": "近現代",
+    "era_detail": "民國初年",
+    "birth_year": 1868,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "培植元氣",
+      "北大之父"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《中庸》",
+    "cultural_features": [
+      "近代教育宗師",
+      "號見民主志"
+    ],
+    "explanation": "名「元培」取涵養元善、栽培人才之旨；字「鶴卿」寓清高雅正；號「子民」取《詩經》「子惠思我」與國民一分子之義，主持北京大學倡「思想自由、兼容並包」。"
+  },
+  {
+    "name": "胡適",
+    "surname": "胡",
+    "given_name": "適",
+    "name_length": 1,
+    "courtesy_name": "適之",
+    "art_name": "藏暉",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1891,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "物競天擇適者生存",
+      "新文化運動領袖"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《天演論》",
+    "cultural_features": [
+      "改名明志",
+      "中西思想交會"
+    ],
+    "explanation": "原名嗣穈，學名洪騂；少年讀嚴復譯《天演論》「物競天擇，適者生存」，遂欣然改名「適」、字「適之」，堪稱近代知識分子以西學新知取代傳統字輩命名的里程碑。"
+  },
+  {
+    "name": "王國維",
+    "surname": "王",
+    "given_name": "國維",
+    "name_length": 2,
+    "courtesy_name": "靜安",
+    "art_name": "觀堂",
+    "dynasty": "近現代",
+    "era_detail": "民國初年",
+    "birth_year": 1877,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "四維國本",
+      "甲骨與詞學大師"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《管子》",
+    "cultural_features": [
+      "清華國學四大導師",
+      "《人間詞話》"
+    ],
+    "explanation": "名「國維」出自《管子》「禮義廉恥，國之四維」；字「靜安」化用《大學》「靜而後能安」，展現沉靜治學的學者氣象；號「觀堂」取《周易·觀卦》洞察古今之義。"
+  },
+  {
+    "name": "陳獨秀",
+    "surname": "陳",
+    "given_name": "獨秀",
+    "name_length": 2,
+    "courtesy_name": "仲甫",
+    "art_name": "實庵",
+    "dynasty": "近現代",
+    "era_detail": "民國初年",
+    "birth_year": 1879,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "故鄉山名",
+      "《新青年》創辦人"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": "地理山川",
+    "cultural_features": [
+      "以地為名",
+      "新文化旗手"
+    ],
+    "explanation": "原名慶同，字「仲甫」誌次子排行；後取家鄉安徽懷寧「獨秀山」改名「獨秀」，既有故土山川之情，亦彰顯其卓然獨立、破舊立新的思想鋒芒。"
+  },
+  {
+    "name": "李大釗",
+    "surname": "李",
+    "given_name": "大釗",
+    "name_length": 2,
+    "courtesy_name": "守常",
+    "art_name": "龜年",
+    "dynasty": "近現代",
+    "era_detail": "民國初年",
+    "birth_year": 1889,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "勉勵大志",
+      "守正持常"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "五四思想領袖",
+      "名與字呼應"
+    ],
+    "explanation": "名「大釗」之「釗」意為勉勵、遠見；字「守常」取堅守正道常理之志，展現近代知識分子外勇於革新、內守持信念的精神風骨。"
+  },
+  {
+    "name": "梁漱溟",
+    "surname": "梁",
+    "given_name": "漱溟",
+    "name_length": 2,
+    "courtesy_name": "壽銘",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1893,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "漱石枕流",
+      "最後一位儒家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《世說新語》",
+    "cultural_features": [
+      "新儒家開山",
+      "改名明志"
+    ],
+    "explanation": "原名煥鼎，字「壽銘」；青年後改名「漱溟」，化用「漱石枕流」與北溟滄海意象，寄寓滌盪塵慮、胸懷宇宙的哲人情致。"
+  },
+  {
+    "name": "熊十力",
+    "surname": "熊",
+    "given_name": "十力",
+    "name_length": 2,
+    "courtesy_name": "子真",
+    "art_name": "漆園老人",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1885,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "如來十力",
+      "新唯識論宗師"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "佛學轉新儒家",
+      "改名明志"
+    ],
+    "explanation": "原名繼智，字「子真」；鑽研佛家唯識與儒學後改名「十力」，出自佛典「如來十力」（十種無礙智慧力），晚號「漆園老人」則見其融通莊周哲思。"
+  },
+  {
+    "name": "馮友蘭",
+    "surname": "馮",
+    "given_name": "友蘭",
+    "name_length": 2,
+    "courtesy_name": "芝生",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1895,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "芝蘭為友",
+      "《中國哲學史》作者"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《孔子家語》",
+    "cultural_features": [
+      "名與字呼應",
+      "新理學創始人"
+    ],
+    "explanation": "名「友蘭」與字「芝生」出自「芝蘭生於幽谷，不以無人而不芳」及「與善人居，如入芝蘭之室」，名與字互映君子清芬高潔之交。"
+  },
+  {
+    "name": "錢穆",
+    "surname": "錢",
+    "given_name": "穆",
+    "name_length": 1,
+    "courtesy_name": "賓四",
+    "art_name": "素書樓主人",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1895,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "四門穆穆",
+      "《國史大綱》作者"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "單名雅緻",
+      "名與字呼應"
+    ],
+    "explanation": "原名恩鑅，後改名「穆」、字「賓四」，直出《尚書·舜典》「賓于四門，四門穆穆」，以典雅經句展現畢生守護中華史學道統的溫潤莊重。"
+  },
+  {
+    "name": "陳寅恪",
+    "surname": "陳",
+    "given_name": "寅恪",
+    "name_length": 2,
+    "courtesy_name": "鶴壽",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1890,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "寅年恭敬",
+      "義寧陳氏史學大家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "干支紀年命名",
+      "獨立之精神自由之思想"
+    ],
+    "explanation": "生於庚寅年（1890），父陳三立取干支「寅」配《尚書》「夙夜惟寅」「恪謹天命」命為「寅恪」，兼含寅年紀生與恭敬嚴謹雙義，字「鶴壽」祝其安康。"
+  },
+  {
+    "name": "傅斯年",
+    "surname": "傅",
+    "given_name": "斯年",
+    "name_length": 2,
+    "courtesy_name": "孟真",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1896,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "於萬斯年",
+      "中研院史語所創辦人"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "台大前校長",
+      "典出經籍"
+    ],
+    "explanation": "名「斯年」出自《詩經·大雅·下武》「於萬斯年，受天之祜」，寓綿延永年；字「孟真」標長子排行並寄望求真務實，正合其「上窮碧落下黃泉，動手動腳找東西」的實證史學精神。"
+  },
+  {
+    "name": "顧頡剛",
+    "surname": "顧",
+    "given_name": "頡剛",
+    "name_length": 2,
+    "courtesy_name": "銘堅",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1893,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "剛毅銘堅",
+      "古史辨派創始人"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "疑古史學宗師",
+      "名與字呼應"
+    ],
+    "explanation": "原名誦坤，因景仰古代造字倉頡並勉勵性格剛強而改名「頡剛」，字「銘堅」以堅毅互訓「剛」字，提出「層累地造成的中國古史」說震動學界。"
+  },
+  {
+    "name": "陶行知",
+    "surname": "陶",
+    "given_name": "行知",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1891,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "知行合一改名",
+      "平民教育之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《傳習錄》",
+    "cultural_features": [
+      "改名明志",
+      "教育哲學命名"
+    ],
+    "explanation": "原名文濬，早年服膺王陽明學說改名「知行」；後深悟實踐乃知識之源，毅然顛倒二字改名「行知」，提出「行是知之始，知是行之成」，以姓名本身宣示其教育哲學。"
+  },
+  {
+    "name": "晏陽初",
+    "surname": "晏",
+    "given_name": "陽初",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1890,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "初陽曙光",
+      "國際平民教育之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "改名以字行",
+      "鄉村建設先驅"
+    ],
+    "explanation": "原名興復，以字「陽初」行世，意為清晨初升朝陽，象徵以識字與鄉村建設為億萬平民帶來啟蒙曙光。"
+  },
+  {
+    "name": "梅貽琦",
+    "surname": "梅",
+    "given_name": "貽琦",
+    "name_length": 2,
+    "courtesy_name": "月涵",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1889,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "貽美玉德",
+      "清華永遠的校長"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "字輩命名",
+      "大師之謂也"
+    ],
+    "explanation": "天津梅氏「貽」字輩，名「貽琦」寓留遺美玉般品德；字「月涵」如明月涵水、溫潤沉靜，主持北京與新竹清華大學，以「寡言厚德」名垂教育史。"
+  },
+  {
+    "name": "張伯苓",
+    "surname": "張",
+    "given_name": "伯苓",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1876,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "長子排行",
+      "南開大學創辦人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "以字行世",
+      "近代體育與教育先驅"
+    ],
+    "explanation": "原名壽春，以字「伯苓」行世。「伯」示長子排行，「苓」出自《詩經·邶風·簡兮》「山有榛，隰有苓」，以草木清芳喻桃李芬芳。"
+  },
+  {
+    "name": "牟宗三",
+    "surname": "牟",
+    "given_name": "宗三",
+    "name_length": 2,
+    "courtesy_name": "離中",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1909,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "宗法三才",
+      "當代新儒家巨擘"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "港台新儒家",
+      "名與字呼應"
+    ],
+    "explanation": "名「宗三」本於儒家「天地人三才」與貫通三統之道；字「離中」出自《周易·離卦》中爻明亮之象，正映照其會通康德哲學與宋明心學的澄明思辨。"
+  },
+  {
+    "name": "唐君毅",
+    "surname": "唐",
+    "given_name": "君毅",
+    "name_length": 2,
+    "courtesy_name": "毅伯",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1909,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "君子弘毅",
+      "當代新儒家代表"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "港台新儒家",
+      "名與字呼應"
+    ],
+    "explanation": "名「君毅」取《論語》「士不可以不弘毅，任重而道遠」之君子剛毅品格；字「毅伯」承「毅」字並標長子排行，一生為中華文化花果飄零奔走呼號。"
+  },
+  {
+    "name": "徐復觀",
+    "surname": "徐",
+    "given_name": "復觀",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1903,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "周易復觀二卦",
+      "當代新儒家代表"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "師長賜名",
+      "改名明志"
+    ],
+    "explanation": "原名秉常，字佛觀；問學於熊十力後，熊氏為改名「復觀」，取《周易·復卦》與《老子》「萬物並作，吾以觀復」，勉其返歸儒家本源、省察歷史文化。"
+  },
+  {
+    "name": "殷海光",
+    "surname": "殷",
+    "given_name": "海光",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1919,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "滄海之光",
+      "台灣自由主義先驅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "改名明志",
+      "台大哲學系名師"
+    ],
+    "explanation": "原名福生，青年後改名「海光」，取海面波光遼闊光明之意，象徵在威權時代以邏輯實證與自由人權思潮點亮台灣思想界。"
+  },
+  {
+    "name": "余英時",
+    "surname": "余",
+    "given_name": "英時",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1930,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "當世英才",
+      "克魯格人文獎得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《孟子》",
+    "cultural_features": [
+      "現代史學宗師",
+      "中研院院士"
+    ],
+    "explanation": "名「英時」寓「一代英才、應時而出」，兼含孟子「得天下英才而教育之」之旨，橫跨中美港台學界，開啟思想史與士人階層研究新局。"
+  },
+  {
+    "name": "許倬雲",
+    "surname": "許",
+    "given_name": "倬雲",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1930,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "倬彼雲漢",
+      "大歷史史學大家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "典出經籍",
+      "中研院院士"
+    ],
+    "explanation": "名「倬雲」直出《詩經·大雅·棫樸》「倬彼雲漢，為章于天」，形容天河星雲高遠明麗，正合其貫通東西方文明史的宏大史學視野。"
+  },
+  {
+    "name": "趙元任",
+    "surname": "趙",
+    "given_name": "元任",
+    "name_length": 2,
+    "courtesy_name": "宣仲",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1892,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "承擔大任",
+      "中國現代語言學之父"
+    ],
+    "name_courtesy_relation": "排行字輩",
+    "source_classic": "《孟子》",
+    "cultural_features": [
+      "清華國學四大導師",
+      "跨界音韻音樂"
+    ],
+    "explanation": "名「元任」寄望承擔天下首要重任，亦從宗族「元」字輩；字「宣仲」示排行次子且通達宣揚，精通三十餘種方言與外語，並譜寫名曲《教我如何不想他》。"
+  },
+  {
+    "name": "費孝通",
+    "surname": "費",
+    "given_name": "孝通",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1910,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "孝悌通達",
+      "中國社會學人類學奠基人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《孝經》",
+    "cultural_features": [
+      "《鄉土中國》作者",
+      "田野調查先驅"
+    ],
+    "explanation": "名「孝通」出自《孝經》「孝悌之至，通於神明」，寄託以仁孝之心貫通人情社會，其《江村經濟》《鄉土中國》深入剖析華人社會差序格局。"
+  },
+  {
+    "name": "周樹人",
+    "surname": "周",
+    "given_name": "樹人",
+    "name_length": 2,
+    "courtesy_name": "豫才",
+    "art_name": "魯迅",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1881,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "百年樹人",
+      "現代文學奠基人"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《管子》",
+    "cultural_features": [
+      "筆名行世",
+      "改名明志"
+    ],
+    "explanation": "原名樟壽，字「豫才」（豫樟成才）；南京求學改名「樹人」，化用《管子》「百年之計，莫如樹人」，寓意改造國民靈魂；筆名「魯迅」取母姓「魯」配敏捷之「迅」，成為現代文壇巨擘。"
+  },
+  {
+    "name": "周作人",
+    "surname": "周",
+    "given_name": "作人",
+    "name_length": 2,
+    "courtesy_name": "啟明",
+    "art_name": "知堂",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1885,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "壽考作人",
+      "現代散文大家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "兄弟呼應命名",
+      "《詩經》典出"
+    ],
+    "explanation": "周樹人之弟，名「作人」與兄「樹人」並出《詩經·大雅·棫樸》「周王壽考，遐不作人」及作育人材之意；字「啟明」取啟明星破曉之明，號「知堂」見其平淡沖和的文風。"
+  },
+  {
+    "name": "徐志摩",
+    "surname": "徐",
+    "given_name": "志摩",
+    "name_length": 2,
+    "courtesy_name": "槱森",
+    "art_name": "雲中鶴",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1897,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "高僧摩頂",
+      "新月派詩人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "時空記事改名",
+      "浪漫派詩宗"
+    ],
+    "explanation": "原名章垿，字槱森；傳幼時有高僧「志摩」為其摩頂並預言必成大器，赴美留學前遂由父取名「志摩」（亦暗合佛典維摩詰），筆名「雲中鶴」飄逸靈動。"
+  },
+  {
+    "name": "林語堂",
+    "surname": "林",
+    "given_name": "語堂",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1895,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "語驚四座",
+      "幽默文學大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "改名明志",
+      "中西文化橋梁"
+    ],
+    "explanation": "原名和樂，學名玉堂，後改「語堂」，既諧玉堂金馬雅音，又寄託以妙語文章登大雅之堂、向英語世界譯介東方生活美學之志，著《吾國與吾民》《京華煙雲》。"
+  },
+  {
+    "name": "聞一多",
+    "surname": "聞",
+    "given_name": "一多",
+    "name_length": 2,
+    "courtesy_name": "友三",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1899,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "博聞強識",
+      "新格律詩倡導者"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "改名明志",
+      "詩人兼古文字家"
+    ],
+    "explanation": "原名家驊，字「友三」取《論語》「益者三友」；後巧用姓氏「聞」與「一多」相連（《論語》「多聞闕疑」「聞一知十」），並取《莊子》「以一御多」哲思，深富巧趣。"
+  },
+  {
+    "name": "朱自清",
+    "surname": "朱",
+    "given_name": "自清",
+    "name_length": 2,
+    "courtesy_name": "佩弦",
+    "art_name": "秋實",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1898,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "廉潔自清",
+      "現代散文名家"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "改名明志",
+      "自警取字"
+    ],
+    "explanation": "原名自華，考入北大改名「自清」，取《楚辭·卜居》「寧廉潔正直以自清乎」以勵清貧自守；字「佩弦」典出《韓非子》「董安于之性緩，故佩弦以自急」，用弓弦提醒自己勤奮不懈。"
+  },
+  {
+    "name": "戴望舒",
+    "surname": "戴",
+    "given_name": "望舒",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "夢鷗",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1905,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "楚辭月神望舒",
+      "雨巷現代派詩宗"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "典出經籍",
+      "《雨巷》作者"
+    ],
+    "explanation": "原名朝寀、學名夢鷗；創作新詩時取《楚辭·離騷》「前望舒使先驅兮」中神話駕月之神「望舒」為筆名並行世，清冷幽微，憑《雨巷》成為現代派象徵詩代表。"
+  },
+  {
+    "name": "沈從文",
+    "surname": "沈",
+    "given_name": "從文",
+    "name_length": 2,
+    "courtesy_name": "崇文",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1902,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "棄武從文",
+      "《邊城》作者"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "改名明志",
+      "湘西文學大師"
+    ],
+    "explanation": "原名岳煥，少年從軍行伍後毅然北上北京投身寫作，遂改名「從文」，直抒「棄武從文、專志文學」的人生抉擇，以純淨文字寫就《邊城》傳世。"
+  },
+  {
+    "name": "錢鍾書",
+    "surname": "錢",
+    "given_name": "鍾書",
+    "name_length": 2,
+    "courtesy_name": "默存",
+    "art_name": "槐聚",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1910,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "抓周鍾書",
+      "《圍城》《管錐編》作者"
+    ],
+    "name_courtesy_relation": "反義相對",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "反義自警取字",
+      "博學鴻儒"
+    ],
+    "explanation": "原名仰先，周歲抓周獨抓一書，遂改名「鍾書」（鍾情書卷）；父見其幼年好言善辯，特取《周易·繫辭》「默而成之，不言而信，存乎德行」命字「默存」，戒其慎言守默。"
+  },
+  {
+    "name": "舒慶春",
+    "surname": "舒",
+    "given_name": "慶春",
+    "name_length": 2,
+    "courtesy_name": "舍予",
+    "art_name": "老舍",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1899,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "立春紀生",
+      "拆姓取字"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "滿洲正紅旗",
+      "筆名行世"
+    ],
+    "explanation": "生於農曆臘月二十三立春前夕，故名「慶春」；又將姓氏「舒」拆解為「舍」「予」二字作表字，寓意「捨棄小我、無私奉獻」，並由此衍生不朽筆名「老舍」。"
+  },
+  {
+    "name": "李堯棠",
+    "surname": "李",
+    "given_name": "堯棠",
+    "name_length": 2,
+    "courtesy_name": "芾甘",
+    "art_name": "巴金",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1904,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "詩經蔽芾甘棠",
+      "《家》三部曲作者"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "名與字呼應",
+      "筆名行世"
+    ],
+    "explanation": "名「堯棠」與字「芾甘」巧拆《詩經·召南·甘棠》「蔽芾甘棠，勿翦勿伐」，寄寓仁愛遺澤；留法寫作時各取巴枯寧與克魯泡特金首尾字合為筆名「巴金」。"
+  },
+  {
+    "name": "沈德鴻",
+    "surname": "沈",
+    "given_name": "德鴻",
+    "name_length": 2,
+    "courtesy_name": "雁冰",
+    "art_name": "茅盾",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1896,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "鴻雁踏冰",
+      "現代寫實小說大師"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "名與字呼應",
+      "筆名行世"
+    ],
+    "explanation": "名「德鴻」以鴻雁高飛喻品德宏遠；字「雁冰」承「鴻」字延伸為秋雁履冰之清峻意象；撰寫《幻滅》時以「矛盾」自剖時代困頓，編輯為避顯眼加草頭遂成「茅盾」。"
+  },
+  {
+    "name": "萬家寶",
+    "surname": "萬",
+    "given_name": "家寶",
+    "name_length": 2,
+    "courtesy_name": "小石",
+    "art_name": "曹禺",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1910,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "萬家珍寶",
+      "現代話劇之父"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "拆字筆名",
+      "《雷雨》作者"
+    ],
+    "explanation": "名「家寶」為家族珍愛寄託；發表話劇處女作《雷雨》時，將繁體姓氏「萬」拆解為草頭「曹」與下部「禺」，巧構筆名「曹禺」，成為現代拆字筆名經典。"
+  },
+  {
+    "name": "郭沫若",
+    "surname": "郭",
+    "given_name": "沫若",
+    "name_length": 2,
+    "courtesy_name": "鼎堂",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1892,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "故鄉二水",
+      "詩人與古文字學家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《史記》",
+    "cultural_features": [
+      "以地為名",
+      "《女神》作者"
+    ],
+    "explanation": "原名開貞，字「鼎堂」；留學日本創作時取家鄉四川樂山大渡河（古名沫水）與青衣江（古名若水）合為「沫若」，深寄思鄉之情，後以筆名行世。"
+  },
+  {
+    "name": "梁實秋",
+    "surname": "梁",
+    "given_name": "實秋",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "秋郎",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1903,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "春華秋實",
+      "莎翁全集譯者"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《三國志》",
+    "cultural_features": [
+      "以字行世",
+      "《雅舍小品》"
+    ],
+    "explanation": "原名治華，字「實秋」並以字行，名「華」與字「實秋」巧合「春華秋實」，寓意青年綻放才華、壯歲結出學問碩果，耗時三十七年獨力譯完莎士比亞全集。"
+  },
+  {
+    "name": "豐子愷",
+    "surname": "豐",
+    "given_name": "子愷",
+    "name_length": 2,
+    "courtesy_name": "仁",
+    "art_name": "緣緣堂主人",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1898,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "和樂仁慈",
+      "漫畫與護生大家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《左傳》",
+    "cultural_features": [
+      "李叔同弟子",
+      "佛心雅號"
+    ],
+    "explanation": "原名潤，字仁，師從李叔同後賜號「子愷」（愷意和樂慈祥）並以之行世；居室「緣緣堂」取佛家因緣隨順之義，其漫畫與散文充滿慈悲童心。"
+  },
+  {
+    "name": "傅雷",
+    "surname": "傅",
+    "given_name": "雷",
+    "name_length": 1,
+    "courtesy_name": "怒安",
+    "art_name": "怒庵",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1908,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "震雷怒鳴",
+      "《傅雷家書》與譯宗"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "單名剛烈",
+      "名與字呼應"
+    ],
+    "explanation": "名「雷」如疾雷震空，剛直不屈；字「怒安」、號「怒庵」既承雷霆震怒之氣勢，又以「安」字自勉平息躁怒、安頓身心，恰如其耿介深情的藝術家性格。"
+  },
+  {
+    "name": "查良鏞",
+    "surname": "查",
+    "given_name": "良鏞",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "金庸",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1924,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "海寧查氏字輩",
+      "拆字筆名金庸"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "字輩命名",
+      "武俠小說泰斗"
+    ],
+    "explanation": "浙江海寧書香望族「良」字輩，「鏞」為古代大型編鐘，出自《尚書·益稷》「笙鏞以間」，喻宏聲遠播；撰寫武俠小說時將「鏞」字一分為二作筆名「金庸」，風靡全球華人。"
+  },
+  {
+    "name": "熊耀華",
+    "surname": "熊",
+    "given_name": "耀華",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "古龍",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1938,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "光耀中華",
+      "新派武俠奇才"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "筆名行世",
+      "台灣武俠名家"
+    ],
+    "explanation": "本名「耀華」取光耀中華之傳統期許；創作武俠小說取筆名「古龍」，既帶蒼茫古意又含神龍見首不見尾的奇崛靈動，開創散文化推理武俠新格。"
+  },
+  {
+    "name": "陳文統",
+    "surname": "陳",
+    "given_name": "文統",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "梁羽生",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1924,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "文章道統",
+      "新派武俠開山"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "筆名行世",
+      "詩詞武俠大家"
+    ],
+    "explanation": "本名「文統」寄望承續文脈道統；創辦新派武俠先河，取筆名「梁羽生」乃仰慕晚清民國文壇前輩梁啟超與武俠名家白羽，彰顯文史根基。"
+  },
+  {
+    "name": "倪匡",
+    "surname": "倪",
+    "given_name": "匡",
+    "name_length": 1,
+    "courtesy_name": "亦明",
+    "art_name": "衛斯理",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1935,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "匡正扶危",
+      "華文科幻小說宗師"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "單名雅緻",
+      "筆名衛斯理"
+    ],
+    "explanation": "原名倪聰，赴港後改單名「匡」，取《論語》「一匡天下」之扶正剛毅，字「亦明」取光明通透；科幻筆名「衛斯理」由路過香港「衛斯理村」靈感而得。"
+  },
+  {
+    "name": "余光中",
+    "surname": "余",
+    "given_name": "光中",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1928,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "光耀中華",
+      "鄉愁詩壇巨擘"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "重陽節生人",
+      "台灣現代詩大家"
+    ],
+    "explanation": "生於重陽節，父為其名「光中」，意為「光大中華、發揚中正文化」。其《鄉愁》與散文融古典格律於現代漢語，成為兩岸三地共同的文學記憶。"
+  },
+  {
+    "name": "白先勇",
+    "surname": "白",
+    "given_name": "先勇",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1937,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "奮勇爭先",
+      "《臺北人》作者與崑曲推手"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "將門之後",
+      "台灣現代文學大師"
+    ],
+    "explanation": "名將白崇禧之子，承父輩尚武期許而名「先勇」，取「奮勇當先」之氣魄；其本人則以溫潤細膩的文學筆觸與青春版《牡丹亭》寫下文化勇氣。"
+  },
+  {
+    "name": "黃春明",
+    "surname": "黃",
+    "given_name": "春明",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1935,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "春光明媚",
+      "台灣鄉土文學大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "唐宋詩詞",
+    "cultural_features": [
+      "台灣宜蘭作家",
+      "《兒子的大玩偶》"
+    ],
+    "explanation": "名「春明」繪春日晴明、大地回暖之景，樸實親切，正如其《看海的日子》《鑼》等鄉土小說中對台灣底層小人物飽含溫暖與尊嚴的關懷。"
+  },
+  {
+    "name": "王靖獻",
+    "surname": "王",
+    "given_name": "靖獻",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "葉珊、楊牧",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1940,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "尚書自靖自獻",
+      "台灣現代詩大家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "筆名行世",
+      "花蓮詩人"
+    ],
+    "explanation": "花蓮人，本名「靖獻」出自《尚書·微子》「自靖，人自獻于先王」，典雅莊重；早年筆名「葉珊」柔美抒情，三十二歲改筆名「楊牧」，轉向冷靜厚重的史詩格局。"
+  },
+  {
+    "name": "王慶麟",
+    "surname": "王",
+    "given_name": "慶麟",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "瘂弦",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1932,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "喜慶麒麟",
+      "《深淵》詩人與副刊推手"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "筆名行世",
+      "創世紀詩社三巨頭"
+    ],
+    "explanation": "本名「慶麟」寄託麒麟呈祥之吉願；筆名「瘂弦」取「喑啞的琴弦」，隱喻在沉默壓抑的時代仍振動靈魂深處的詩意，主持《聯合報》副刊提攜無數台灣作家。"
+  },
+  {
+    "name": "管謨業",
+    "surname": "管",
+    "given_name": "謨業",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "莫言",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1955,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "嘉謨大業",
+      "諾貝爾文學獎得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "拆字筆名",
+      "魔幻寫實文學"
+    ],
+    "explanation": "本名「謨業」出自《尚書》嘉謨弘業之意；因兒時好直言常招麻煩，父母告誡少說話，寫作時遂拆「謨」字為「莫言」作筆名，反成震動世界文壇的說書人。"
+  },
+  {
+    "name": "高行健",
+    "surname": "高",
+    "given_name": "行健",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1940,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "天行健自強不息",
+      "首位華人諾貝爾文學獎"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "典出經籍",
+      "《靈山》作者"
+    ],
+    "explanation": "名「行健」直出《周易·乾卦》「天行健，君子以自強不息」，寄望剛健前行、永不停步，正契合其跨越戲劇、水墨與長篇小說《靈山》的獨立創作之路。"
+  },
+  {
+    "name": "賴和",
+    "surname": "賴",
+    "given_name": "和",
+    "name_length": 1,
+    "courtesy_name": "懶雲",
+    "art_name": "甫三",
+    "dynasty": "近現代",
+    "era_detail": "日治台灣",
+    "birth_year": 1894,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "和平仁厚",
+      "台灣新文學之父"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "醫者文學家"
+    ],
+    "explanation": "彰化醫師兼作家，原名賴河，後改「和」，取溫和仁厚與和諧公義之願；筆名「懶雲」出自故鄉雲霧飄渺與謙抑自嘲，卻為殖民地底層人民奔走呼號不遺餘力。"
+  },
+  {
+    "name": "楊逵",
+    "surname": "楊",
+    "given_name": "逵",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "伊東亮",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1906,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "四通八達",
+      "《送報伕》與東海花園"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《爾雅》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "改名明志"
+    ],
+    "explanation": "本名楊貴，台南新化人；因景仰《水滸傳》豪俠李逵反抗強權之氣節，且「逵」有四通八達大道之意，遂改以「楊逵」行世，成為台灣壓不扁的玫瑰代表。"
+  },
+  {
+    "name": "鍾理和",
+    "surname": "鍾",
+    "given_name": "理和",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "江流",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1915,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "明理和順",
+      "倒在血泊裡的筆耕者"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "客家文學先驅"
+    ],
+    "explanation": "高雄美濃客家人，名「理和」取明理敦和之客家耕讀家風；筆名「江流」寓生命與文學如大江東流不息，以《笠山農場》奠定台灣鄉土寫實文學里程碑。"
+  },
+  {
+    "name": "鍾肇政",
+    "surname": "鍾",
+    "given_name": "肇政",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "九龍",
+    "dynasty": "近現代",
+    "era_detail": "戰後—當代台灣",
+    "birth_year": 1925,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "開創政教",
+      "台灣大河小說之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "《濁流三部曲》"
+    ],
+    "explanation": "桃園龍潭客家人，名「肇政」寓開啟善政、開創氣象；以筆耕不輟寫就《台灣人三部曲》，開創台灣大河小說傳統並發起《文友通訊》凝聚本土作家。"
+  },
+  {
+    "name": "吳濁流",
+    "surname": "吳",
+    "given_name": "濁流",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "饒平客",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1900,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "濁世清心",
+      "《亞細亞的孤兒》作者"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "以號行世"
+    ],
+    "explanation": "新竹新埔人，本名建田，號「濁流」並以號行，化用「濁浪滔滔而心不移」之反諷與堅毅，創辦《台灣文藝》與吳濁流文學獎，成為台灣文壇的「鐵血詩人」。"
+  },
+  {
+    "name": "葉石濤",
+    "surname": "葉",
+    "given_name": "石濤",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "葉顯國",
+    "dynasty": "近現代",
+    "era_detail": "戰後—當代台灣",
+    "birth_year": 1925,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "石濤松風",
+      "《台灣文學史綱》作者"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "藝文慕賢",
+    "cultural_features": [
+      "台灣歷史人物",
+      "台灣文學史先驅"
+    ],
+    "explanation": "台南府城作家，名「石濤」與清初大畫家石濤同名，兼具岩石堅貞與松濤波瀾之藝術氣韻，畢生建構台灣文學史論述，留下「沒有土地，哪有文學」名言。"
+  },
+  {
+    "name": "陳澄波",
+    "surname": "陳",
+    "given_name": "澄波",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1895,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "澄澈碧波",
+      "台灣油畫先驅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "唐宋詩詞",
+    "cultural_features": [
+      "台灣歷史人物",
+      "首位入選帝展台灣油畫家"
+    ],
+    "explanation": "嘉義人，名「澄波」繪清澈水波映照天光之景，與其油畫中飽滿流動的色彩筆觸相映成趣；一生熱愛鄉土繪畫，卻於二二八事件蒙難，留下永恆藝術遺產。"
+  },
+  {
+    "name": "黃土水",
+    "surname": "黃",
+    "given_name": "土水",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治台灣",
+    "birth_year": 1895,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "五行命名",
+      "台灣現代雕塑之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "五行民俗",
+    "cultural_features": [
+      "台灣歷史人物",
+      "《甘露水》《水牛群像》"
+    ],
+    "explanation": "台北艋舺人，傳統台灣民間依生辰五行取樸實名「土水」，竟奇巧預示其一生以泥土與大理石塑造台灣風土之美，成為首位入選日本帝展的台灣雕塑天才。"
+  },
+  {
+    "name": "李梅樹",
+    "surname": "李",
+    "given_name": "梅樹",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1902,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "寒梅喬木",
+      "三峽祖師廟重建藝術家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台灣歷史人物",
+      "台展西畫大家"
+    ],
+    "explanation": "新北三峽人，名「梅樹」樸厚堅貞，如老梅傲霜紮根鄉土；不僅以寫實油畫聞名，更耗費三十餘載主持重建三峽清水祖師廟，成就「東方藝術殿堂」。"
+  },
+  {
+    "name": "郭雪湖",
+    "surname": "郭",
+    "given_name": "雪湖",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—當代台灣",
+    "birth_year": 1908,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "雪映清湖",
+      "臺展三少年與膠彩大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "藝文改名",
+    "cultural_features": [
+      "台灣歷史人物",
+      "《南街殷賑》"
+    ],
+    "explanation": "台北大稻埕人，原名金火；拜入鄉原古統門下改藝名「雪湖」並行世，取白雪澄湖清麗畫境，與林玉山、陳進並稱「臺展三少年」，以《南街殷賑》定格繁華台北。"
+  },
+  {
+    "name": "林玉山",
+    "surname": "林",
+    "given_name": "玉山",
+    "name_length": 2,
+    "courtesy_name": "立軒",
+    "art_name": "諸羅山人",
+    "dynasty": "近現代",
+    "era_detail": "日治—當代台灣",
+    "birth_year": 1907,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "台灣玉山",
+      "臺展三少年與膠彩國畫家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "地理山川",
+    "cultural_features": [
+      "台灣歷史人物",
+      "《蓮池》國寶畫家"
+    ],
+    "explanation": "嘉義人，原名英貴，號「雲樵子」「諸羅山人」；後以台灣第一高峰「玉山」為名行世，展現濃烈台灣山水認同，其《蓮池》成為台灣首件被指定為國寶的近現代畫作。"
+  },
+  {
+    "name": "廖繼春",
+    "surname": "廖",
+    "given_name": "繼春",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1902,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "延續春意",
+      "台灣色彩魔術師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台灣歷史人物",
+      "《有香蕉樹的院子》"
+    ],
+    "explanation": "台中豐原人，名「繼春」寓春光常繼、生機盎然，恰似其畫作中奔放明亮的粉紅、湛藍與鮮綠，被譽為台灣現代繪畫的色彩大師。"
+  },
+  {
+    "name": "鄧雨賢",
+    "surname": "鄧",
+    "given_name": "雨賢",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "唐崎夜雨",
+    "dynasty": "近現代",
+    "era_detail": "日治台灣",
+    "birth_year": 1906,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "春雨潤賢",
+      "台灣歌謠之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台灣歷史人物",
+      "《望春風》《雨夜花》"
+    ],
+    "explanation": "桃園龍潭客家人，名「雨賢」融合甘雨潤澤與儒雅賢德，筆名「唐崎夜雨」更添詩意；譜寫《望春風》《雨夜花》《月夜愁》《四季紅》「四月望雨」，永留台灣人心中。"
+  },
+  {
+    "name": "江文也",
+    "surname": "江",
+    "given_name": "文也",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—當代",
+    "birth_year": 1910,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "文質彬彬",
+      "首位獲奧運音樂獎華人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "《台灣舞曲》作曲家"
+    ],
+    "explanation": "新北三芝人，原名文彬，赴日習樂後改名「文也」，以簡練文言助詞「也」收束，別具古典雅韻，憑管弦樂《台灣舞曲》獲 1936 年柏林奧運藝術競賽獎項。"
+  },
+  {
+    "name": "蔣渭水",
+    "surname": "蔣",
+    "given_name": "渭水",
+    "name_length": 2,
+    "courtesy_name": "雪谷",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治台灣",
+    "birth_year": 1890,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "姜太公渭水",
+      "台灣文化協會創辦人"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《史記》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "台灣新文化運動之父"
+    ],
+    "explanation": "宜蘭人，名「渭水」典出姜尚垂釣渭水、待時興邦，寄寓深遠濟世之志；字「雪谷」喻高潔清寒，以醫師身分開出「臨床講義」診治台灣社會，號稱「台灣孫中山」。"
+  },
+  {
+    "name": "杜聰明",
+    "surname": "杜",
+    "given_name": "聰明",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1893,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "聰慧明達",
+      "台灣首位醫學博士"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "蛇毒與鴉片研究先驅"
+    ],
+    "explanation": "新北三芝人，名「聰明」直白質樸，寄託農家子弟穎悟上進之願；其果以卓越天資與苦學成為台灣首位醫學博士，創辦高雄醫學院並享譽國際藥理學界。"
+  },
+  {
+    "name": "林茂生",
+    "surname": "林",
+    "given_name": "茂生",
+    "name_length": 2,
+    "courtesy_name": "維屏",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1887,
+    "gender": "M",
+    "domain": "思想哲學",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "豐茂生機",
+      "台灣首位哲學博士"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "哥倫比亞大學博士"
+    ],
+    "explanation": "台南人，名「茂生」取草木繁茂、生生不息，字「維屏」出自《詩經》「大邦維屏」；師從杜威獲哲學博士，畢生奉獻台灣教育與《民報》，為二二八事件受難學者。"
+  },
+  {
+    "name": "吳三連",
+    "surname": "吳",
+    "given_name": "三連",
+    "name_length": 2,
+    "courtesy_name": "江雨",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1899,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "排行記事",
+      "首任民選台北市長"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台灣歷史人物",
+      "台南幫與報業領袖"
+    ],
+    "explanation": "台南學甲人，因排行與家世取名「三連」，寓連綿接續、三元及第之吉意；字「江雨」清雅有文士氣，橫跨報業、實業與台灣戰後地方自治史。"
+  },
+  {
+    "name": "錢學森",
+    "surname": "錢",
+    "given_name": "學森",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1911,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "學海成森",
+      "航太與系統科學大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "吳越錢氏後裔",
+      "工程控制論奠基人"
+    ],
+    "explanation": "杭州吳越王錢鏐後裔，名「學森」寄望學問如森林繁茂深廣、根基穩固，在空氣動力學、噴射推進與工程控制論領域貢獻卓著。"
+  },
+  {
+    "name": "楊振寧",
+    "surname": "楊",
+    "given_name": "振寧",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1922,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "安徽懷寧",
+      "諾貝爾物理學獎得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "地理山川",
+    "cultural_features": [
+      "以地為名",
+      "楊-米爾斯規範場論"
+    ],
+    "explanation": "父楊武之為數學教授，因其出生於安徽合肥且祖籍近懷寧，遂以宗族「振」字輩配「寧」字命為「振寧」，既念鄉土又寓振興安寧，提出宇稱不守恆與規範場論改變現代物理。"
+  },
+  {
+    "name": "李政道",
+    "surname": "李",
+    "given_name": "政道",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1926,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "正道治世",
+      "諾貝爾物理學獎得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "三十一歲奪諾獎",
+      "CUSPEA計畫創辦人"
+    ],
+    "explanation": "名「政道」寓治理正道、探求大道，家族原期許其經世致用，他則將「求道」精神注入理論物理，與楊振寧同為首批獲諾貝爾獎的華人科學家。"
+  },
+  {
+    "name": "丁肇中",
+    "surname": "丁",
+    "given_name": "肇中",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1936,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "肇啟中華",
+      "發現J粒子諾貝爾獎"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "家族字輩",
+      "實驗物理巨擘"
+    ],
+    "explanation": "生於美國而成長於台灣，從家族「肇」字輩，名「肇中」寄託父母身在海外心繫中華、開創家國新局之願，發現 J/ψ 介子榮獲諾貝爾物理學獎。"
+  },
+  {
+    "name": "李遠哲",
+    "surname": "李",
+    "given_name": "遠哲",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1936,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "志遠明哲",
+      "首位台灣出生諾貝爾獎得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "新竹書香世家",
+      "交叉分子束化學家"
+    ],
+    "explanation": "新竹畫家李澤藩之子，從家族「遠」字輩，「哲」為明智賢哲，合義「致遠明哲」，以化學反應動力學研究榮獲諾貝爾化學獎並任中研院院長。"
+  },
+  {
+    "name": "朱棣文",
+    "surname": "朱",
+    "given_name": "棣文",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1948,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "常棣友愛",
+      "雷射冷卻諾貝爾物理學獎"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "典出經籍",
+      "美籍華裔科學家"
+    ],
+    "explanation": "名「棣文」出自《詩經·小雅·常棣》「常棣之華，鄂不韡韡」，喻兄弟友愛如棣花輝映並崇尚文雅，以雷射冷卻捕獲原子技術榮獲諾貝爾物理學獎。"
+  },
+  {
+    "name": "高錕",
+    "surname": "高",
+    "given_name": "錕",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1933,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "錕鋙寶劍",
+      "光纖之父諾貝爾獎"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《列子》",
+    "cultural_features": [
+      "單名雅緻",
+      "香港中文大學前校長"
+    ],
+    "explanation": "名「錕」出自古代神兵利器「錕鋙鐵」，從金部寓堅銳卓越；其提出玻璃纖維低損耗光通訊理論，開啟全球網際網路光纖時代。"
+  },
+  {
+    "name": "陳省身",
+    "surname": "陳",
+    "given_name": "省身",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1911,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "吾日三省吾身",
+      "微分幾何之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "典出經籍",
+      "沃爾夫數學獎得主"
+    ],
+    "explanation": "名「省身」直取《論語·學而》「吾日三省吾身」，蘊含儒家每日自省之嚴謹修身精神，正與其追求數學真理絲毫不苟的幾何大師風範相契。"
+  },
+  {
+    "name": "華羅庚",
+    "surname": "華",
+    "given_name": "羅庚",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1910,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "庚戌生人籮筐寓意",
+      "現代數論大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "干支紀年命名",
+      "自學成才傳奇"
+    ],
+    "explanation": "生於庚戌年（1910），父因老來得子，依江蘇金壇「把孩子裝進籮筐（諧音羅）以保長命」之民俗，配出生年干支「庚」取名「羅庚」，以初中學歷崛起為世界級數學家。"
+  },
+  {
+    "name": "丘成桐",
+    "surname": "丘",
+    "given_name": "成桐",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1949,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "孤桐成材",
+      "首位華人菲爾茲獎得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "字輩命名",
+      "卡拉比猜想證明者"
+    ],
+    "explanation": "父丘鎮英為哲學教授，依宗族「成」字輩取名「成桐」，以梧桐成良木、鳳凰棲止寄望其成大器；其證明卡拉比猜想，成就當代幾何分析一代宗師。"
+  },
+  {
+    "name": "梁思成",
+    "surname": "梁",
+    "given_name": "思成",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1901,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "詩經綏我思成",
+      "中國現代建築學之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "梁啟超長子",
+      "典出經籍"
+    ],
+    "explanation": "梁啟超長子，名「思成」直出《詩經·商頌·那》「湯孫奏假，綏我思成」，取先人慰藉所思得以成就之義，畢生測繪研究中國古建築，與林徽因同為建築史雙璧。"
+  },
+  {
+    "name": "貝聿銘",
+    "surname": "貝",
+    "given_name": "聿銘",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1917,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "聿修銘志",
+      "普立茲克建築獎大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "蘇州望族貝氏",
+      "字輩命名"
+    ],
+    "explanation": "蘇州獅子林貝氏「聿」字輩，「聿」為《詩經》常見古雅語詞「聿修厥德」，「銘」為銘刻長存，恰似其羅浮宮玻璃金字塔與東海大學路思義教堂般銘刻時代。"
+  },
+  {
+    "name": "漢寶德",
+    "surname": "漢",
+    "given_name": "寶德",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1934,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "以德為寶",
+      "台灣現代建築教育之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "罕姓雅名",
+      "科博館與南藝大創辦人"
+    ],
+    "explanation": "姓「漢」名「寶德」，化用《大學》「惟善以為寶」而尊崇美德，創辦《建築與計畫》並推動台灣博物館與生活美學教育。"
+  },
+  {
+    "name": "竺可楨",
+    "surname": "竺",
+    "given_name": "可楨",
+    "name_length": 2,
+    "courtesy_name": "藕舫",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1890,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "堪為楨幹",
+      "氣象與地理學奠基人"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "浙江大學名校長",
+      "物候學先驅"
+    ],
+    "explanation": "名「可楨」取堪當國家棟樑楨幹之材；字「藕舫」誌江南水鄉蓮藕畫舫清趣，長期記錄日記觀測氣候變遷，奠定中國現代氣象學與物候學基礎。"
+  },
+  {
+    "name": "李四光",
+    "surname": "李",
+    "given_name": "四光",
+    "name_length": 2,
+    "courtesy_name": "仲揆",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1889,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "報考誤寫成名",
+      "地質力學奠基人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "趣聞改名",
+      "現代地質學先驅"
+    ],
+    "explanation": "原名仲揆（次子且取「揆度」），十四歲赴武昌報考學堂時誤將年齡「十四」填於姓名欄，情急改「十」為「李」，又見匾額「光被四表」，遂急智湊成「李四光」，竟成一代名號。"
+  },
+  {
+    "name": "茅以昇",
+    "surname": "茅",
+    "given_name": "以昇",
+    "name_length": 2,
+    "courtesy_name": "唐臣",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1896,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "步步高昇",
+      "現代橋梁工程之父"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "錢塘江大橋總工程師",
+      "名與字呼應"
+    ],
+    "explanation": "名「以昇」取《周易·升卦》積德漸進、日新上升之意；字「唐臣」寓效法盛唐良臣報效國家，主持建成中國人自行設計的首座現代化雙層公鐵兩用錢塘江大橋。"
+  },
+  {
+    "name": "袁隆平",
+    "surname": "袁",
+    "given_name": "隆平",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1930,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "北平協和紀生",
+      "雜交水稻之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "地理山川",
+    "cultural_features": [
+      "出生時地命名",
+      "農業科學巨擘"
+    ],
+    "explanation": "1930 年生於北平，父袁興烈取興隆昌盛配出生地「平」（北平）命為「隆平」，既含民生富足太平之願，也正合其以雜交水稻養活數億人口的功績。"
+  },
+  {
+    "name": "鄧稼先",
+    "surname": "鄧",
+    "given_name": "稼先",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1924,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "稼穡先驅",
+      "核物理學家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "書香清流世家",
+      "鄧石如六世孫"
+    ],
+    "explanation": "清代書法家鄧石如六世孫，名「稼先」出自《尚書·無逸》「先知稼穡之艱難」，寓腳踏實地、勤懇奉獻，隱姓埋名數十年奉獻核物理研究。"
+  },
+  {
+    "name": "吳大猷",
+    "surname": "吳",
+    "given_name": "大猷",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1907,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "詩經秩秩大猷",
+      "台灣物理學之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "典出經籍",
+      "中研院前院長"
+    ],
+    "explanation": "名「大猷」直出《詩經·小雅·巧言》「秩秩大猷，聖人莫之」，意為宏遠的謀略大道；培養楊振寧、李政道等物理巨擘，並領導台灣基礎科學起飛。"
+  },
+  {
+    "name": "伍連德",
+    "surname": "伍",
+    "given_name": "連德",
+    "name_length": 2,
+    "courtesy_name": "星聯",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國初年",
+    "birth_year": 1879,
+    "gender": "M",
+    "domain": "科學技術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "連綿厚德",
+      "東北鼠疫防疫英雄"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "南洋華僑醫師",
+      "首位諾獎提名華人"
+    ],
+    "explanation": "生於馬來亞檳城，劍橋醫學博士。名「連德」寓德行相連、濟世不絕；字「星聯」如群星輝映，1910 年臨危受命撲滅東北肺鼠疫並發明「伍氏口罩」，奠定現代防疫體系。"
+  },
+  {
+    "name": "蔣中正",
+    "surname": "蔣",
+    "given_name": "中正",
+    "name_length": 2,
+    "courtesy_name": "介石",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1887,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "周易豫卦介于石",
+      "國民政府與行憲首任總統"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "名與字呼應",
+      "典出經籍"
+    ],
+    "explanation": "譜名周泰，幼名瑞元；名「中正」與字「介石」皆出《周易·豫卦》「介于石，不終日，貞吉……以中正也」，以堅貞如石、守中守正為政治人格標榜。"
+  },
+  {
+    "name": "毛澤東",
+    "surname": "毛",
+    "given_name": "澤東",
+    "name_length": 2,
+    "courtesy_name": "潤之",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1893,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "恩澤東方",
+      "名與字呼應"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《孟子》",
+    "cultural_features": [
+      "字輩命名",
+      "同義互訓典範"
+    ],
+    "explanation": "從韶山毛氏「澤」字輩，名「澤東」寓意恩澤廣被東方大地；字「潤之」以甘露滋潤互訓「澤」字，兼具宗族字輩與宏大地理氣象。"
+  },
+  {
+    "name": "周恩來",
+    "surname": "周",
+    "given_name": "恩來",
+    "name_length": 2,
+    "courtesy_name": "翔宇",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1898,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "天降恩澤",
+      "翺翔宇內"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "名與字對比",
+      "近代外交政治家"
+    ],
+    "explanation": "紹興望族之後，名「恩來」寄託家族感念恩澤降臨之祥瑞；字「翔宇」出自《漢書》翺翔宇宙，展露胸懷四海的寬廣格局。"
+  },
+  {
+    "name": "鄧小平",
+    "surname": "鄧",
+    "given_name": "小平",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1904,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "平實安定",
+      "改革開放總設計師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "改名明志",
+      "從希賢到小平"
+    ],
+    "explanation": "原名先聖，入學時師覺「先聖」過尊而改「希賢」（景仰賢者）；投身政治後自改「小平」，化繁為簡，寓謙遜務實、天下和平安泰之願。"
+  },
+  {
+    "name": "蔣經國",
+    "surname": "蔣",
+    "given_name": "經國",
+    "name_length": 2,
+    "courtesy_name": "建豐",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1910,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "經緯家國",
+      "台灣十大建設與解嚴總統"
+    ],
+    "name_courtesy_relation": "因果對應",
+    "source_classic": "《左傳》",
+    "cultural_features": [
+      "字輩命名",
+      "名與字呼應"
+    ],
+    "explanation": "從「經」字輩，名「經國」出自「經國濟民」，寄託治理國家大業；字「建豐」取建設豐足、豐功偉業，名與字呈「經國而致豐裕」之因果呼應。"
+  },
+  {
+    "name": "李登輝",
+    "surname": "李",
+    "given_name": "登輝",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1923,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "登高輝耀",
+      "台灣首位民選總統"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台灣三芝人",
+      "農經博士總統"
+    ],
+    "explanation": "新北三芝人，名「登輝」寄望步步登高、光輝顯揚，早年鑽研農業經濟，後主導台灣寧靜革命與總統直選，深刻形塑台灣民主化進程。"
+  },
+  {
+    "name": "顧維鈞",
+    "surname": "顧",
+    "given_name": "維鈞",
+    "name_length": 2,
+    "courtesy_name": "少川",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1888,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "秉持國鈞",
+      "民國第一外交家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "巴黎和會拒簽和約",
+      "典出經籍"
+    ],
+    "explanation": "名「維鈞」出自《詩經·小雅·節南山》「秉國之鈞，四方是維」，喻掌國家權衡大政；字「少川」取川流不息，以精湛法學與外交辭令名震國際聯盟。"
+  },
+  {
+    "name": "王永慶",
+    "surname": "王",
+    "given_name": "永慶",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1917,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "永享吉慶",
+      "台灣經營之神"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "台灣企業家",
+      "台塑集團創辦人"
+    ],
+    "explanation": "新北新店人，名「永慶」出自《周易》「積善之家，必有餘慶」的民間吉祥祈願，白手起家創辦台塑集團並設長庚醫院，成為戰後台灣經濟奇蹟象徵。"
+  },
+  {
+    "name": "張忠謀",
+    "surname": "張",
+    "given_name": "忠謀",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1931,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "忠誠深謀",
+      "全球半導體晶圓代工之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "字輩命名",
+      "台積電創辦人"
+    ],
+    "explanation": "生於浙江寧波，名「忠謀」源自《論語》「為人謀而不忠乎」，勉勵為人處世盡忠深謀；其創辦台積電並獨創專業晶圓代工模式，重塑全球科技產業版圖。"
+  },
+  {
+    "name": "李嘉誠",
+    "surname": "李",
+    "given_name": "嘉誠",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1928,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "嘉善誠信",
+      "華商企業領袖"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《中庸》",
+    "cultural_features": [
+      "潮汕商幫文化",
+      "儒商命名"
+    ],
+    "explanation": "廣東潮安人，名「嘉誠」取「嘉美良善、至誠無偽」之儒家商道核心，體現華人企業家世代以「誠信」立業的命名價值觀。"
+  },
+  {
+    "name": "齊璜",
+    "surname": "齊",
+    "given_name": "璜",
+    "name_length": 1,
+    "courtesy_name": "渭清",
+    "art_name": "白石、借山吟館主者",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1864,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "姜尚渭水得璜",
+      "一代水墨花鳥宗師"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《尚書中候》",
+    "cultural_features": [
+      "以號行世",
+      "名與字呼應"
+    ],
+    "explanation": "世稱齊白石，名「璜」（半璧玉）與字「渭清」典出姜太公垂釣渭水得玉璜之故事；晚年定居湘潭白石鋪而號「白石」，由木匠蛻變為享譽世界的水墨巨匠。"
+  },
+  {
+    "name": "張大千",
+    "surname": "張",
+    "given_name": "大千",
+    "name_length": 2,
+    "courtesy_name": "季爰",
+    "art_name": "大千居士",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1899,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "三千大千世界",
+      "潑墨潑彩繪畫大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "佛號行世",
+      "渡海三家"
+    ],
+    "explanation": "原名正權，後改名爰、字季爰；青年一度出家為僧獲法號「大千」，出自佛經「三千大千世界」，還俗後即以「張大千」行世，畫境磅礴包羅萬象，晚年築摩耶精舍於台北。"
+  },
+  {
+    "name": "徐悲鴻",
+    "surname": "徐",
+    "given_name": "悲鴻",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "江南布衣",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1895,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "哀鴻遍野",
+      "現代寫實美術先驅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "改名明志",
+      "奔馬水墨大家"
+    ],
+    "explanation": "原名壽康；少年因家貧漂泊、見亂世哀鴻遍野，化用《詩經·小雅·鴻雁》「哀鳴嗷嗷」而改名「悲鴻」，寄託悲憫蒼生與救亡熱血，筆下奔馬氣貫長虹。"
+  },
+  {
+    "name": "黃賓虹",
+    "surname": "黃",
+    "given_name": "賓虹",
+    "name_length": 2,
+    "courtesy_name": "樸存",
+    "art_name": "虹廬、予向",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1865,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "虹潭風景",
+      "渾厚華滋山水大家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "地理山川",
+    "cultural_features": [
+      "以號行世",
+      "黑密厚重山水"
+    ],
+    "explanation": "原名質，字樸存（質樸長存）；因故居安徽歙縣潭渡村有「賓虹亭」，取號「賓虹」並行世，九十歲猶創「黑、密、厚、重」山水奇境。"
+  },
+  {
+    "name": "傅抱石",
+    "surname": "傅",
+    "given_name": "抱石",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "抱石齋主人",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1904,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "慕石濤抱石",
+      "新金陵畫派領袖"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "藝文慕賢",
+    "cultural_features": [
+      "改名明志",
+      "抱石皴創始人"
+    ],
+    "explanation": "原名長生、學名瑞麟；自幼酷愛清初畫家石濤並兼取屈原懷沙抱石之高潔，遂自號「抱石」並行世，創「抱石皴」開現代山水人物新貌。"
+  },
+  {
+    "name": "愛新覺羅·溥儒",
+    "surname": "愛新覺羅",
+    "given_name": "溥儒",
+    "name_length": 2,
+    "courtesy_name": "心畬",
+    "art_name": "西山逸士",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1896,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "滿洲宗室字輩",
+      "渡海三家文人畫宗"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "滿洲宗室",
+      "以字行世"
+    ],
+    "explanation": "恭親王奕訢之孫，從「溥」字輩，「儒」寄望通儒典雅；字「心畬」取《詩經》「畬田」耕心養德之意，渡海來台後與張大千、黃君璧並稱「渡海三家」。"
+  },
+  {
+    "name": "黃君璧",
+    "surname": "黃",
+    "given_name": "君璧",
+    "name_length": 2,
+    "courtesy_name": "允瑄",
+    "art_name": "君翁",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1898,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "君子如璧",
+      "渡海三家白雲堂主"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "以號行世",
+      "台灣師大美術系奠基"
+    ],
+    "explanation": "原名韞之，字允瑄（瑄為祭天大璧），號「君璧」並以號行；名與字、號皆圍繞溫潤美玉與君子之德，畢生擅繪飛瀑雲煙，執教台灣培育無數美術人才。"
+  },
+  {
+    "name": "于右任",
+    "surname": "于",
+    "given_name": "右任",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "髯翁、太平老人",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1879,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "諧音改字",
+      "當代草聖與標準草書"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "以字行世",
+      "台灣書法宗師"
+    ],
+    "explanation": "原名伯循，初字「誘人」取《論語》「夫子循循然善誘人」；後諧音雅化改作「右任」行世，寓「尊右任重」之擔當，創「標準草書」體系嘉惠書壇。"
+  },
+  {
+    "name": "林風眠",
+    "surname": "林",
+    "given_name": "風眠",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1900,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "風吹鶴眠",
+      "中西繪畫融合先驅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代詩意",
+    "cultural_features": [
+      "改名明志",
+      "杭州藝專首任校長"
+    ],
+    "explanation": "原名紹瓊，字鳳鳴；留法習畫時改名「風眠」，脫去傳統吉瑞轉向清冷飄逸的詩畫意象，如秋風拂過沉睡蘆葦，恰如其融合彩墨與西方現代主義的孤高畫風。"
+  },
+  {
+    "name": "吳冠中",
+    "surname": "吳",
+    "given_name": "冠中",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "荼",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1919,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "冠絕中原",
+      "油畫民族化大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "江南水鄉畫家",
+      "簡筆簽名荼"
+    ],
+    "explanation": "名「冠中」直寓「冠絕群倫、光耀中華」，早年留法深受現代藝術啟發，後以油畫色彩融通水墨線條，筆名「荼」字簡潔銳利，成為現代美學名片。"
+  },
+  {
+    "name": "趙無極",
+    "surname": "趙",
+    "given_name": "無極",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1920,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "無極而太極",
+      "旅法抒情抽象畫宗師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《道德經》",
+    "cultural_features": [
+      "道家宇宙觀",
+      "法蘭西藝術院院士"
+    ],
+    "explanation": "名「無極」出自《道德經》「復歸於無極」與周敦頤《太極圖說》，意為無窮無盡的宇宙本源，神奇預示其一生以抽象光影與混沌空間征服西方藝壇。"
+  },
+  {
+    "name": "朱銘",
+    "surname": "朱",
+    "given_name": "銘",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1938,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "銘刻藝術",
+      "《太極系列》雕塑大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "藝文改名",
+    "cultural_features": [
+      "台灣苗栗人",
+      "簡名有力"
+    ],
+    "explanation": "本名朱川泰，苗栗通霄木雕學徒出身；拜師楊英風後改用簡潔有力的單名「銘」，寓意將創作與生命銘刻於天地，以《太極》《人間》系列享譽國際。"
+  },
+  {
+    "name": "梅蘭芳",
+    "surname": "梅",
+    "given_name": "蘭芳",
+    "name_length": 2,
+    "courtesy_name": "畹華",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1894,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "九畹滋蘭",
+      "京劇梅派藝術宗師"
+    ],
+    "name_courtesy_relation": "典故拆分",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "名與字呼應",
+      "藝名行世"
+    ],
+    "explanation": "名瀾，字「畹華」，藝名「蘭芳」並以之行世。名與字俱化用《離騷》「余既滋蘭之九畹兮」，寫幽蘭芬芳華美，將京劇旦角藝術推向世界舞台。"
+  },
+  {
+    "name": "冼星海",
+    "surname": "冼",
+    "given_name": "星海",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1905,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "星辰大海",
+      "《黃河大合唱》作曲家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代詩意",
+    "cultural_features": [
+      "澳門水上人家",
+      "人民音樂家"
+    ],
+    "explanation": "生於澳門漁船，母懷念出海亡夫並仰望海面滿天星斗，遂為其命名「星海」，遼闊深情且極富詩意，後留學巴黎並譜寫激昂雄壯的《黃河大合唱》。"
+  },
+  {
+    "name": "聶守信",
+    "surname": "聶",
+    "given_name": "守信",
+    "name_length": 2,
+    "courtesy_name": "子義",
+    "art_name": "聶耳",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1912,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "守信重義",
+      "現代音樂天才"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "拆姓筆名",
+      "音樂神童"
+    ],
+    "explanation": "名「守信」、字「子義」取儒家信義兼全；因雙耳靈敏擅長辨音且「聶」字本由三個「耳」組成，友人戲稱「耳朵先生」，遂以「聶耳」為藝名行世。"
+  },
+  {
+    "name": "黃自",
+    "surname": "黃",
+    "given_name": "自",
+    "name_length": 1,
+    "courtesy_name": "今吾",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1904,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "今吾非故吾",
+      "中國專業音樂教育奠基人"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《莊子》",
+    "cultural_features": [
+      "單名雅緻",
+      "《踏雪尋梅》作曲家"
+    ],
+    "explanation": "名「自」取自立自強，字「今吾」出自《莊子》「今吾喪我」與「今吾非故吾」，勉勵日新又新，創作《長恨歌》《踏雪尋梅》《花非花》等經典藝術歌曲。"
+  },
+  {
+    "name": "馬思聰",
+    "surname": "馬",
+    "given_name": "思聰",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1912,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "論語聽思聰",
+      "中國小提琴第一人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "典出經籍",
+      "《思鄉曲》作曲家"
+    ],
+    "explanation": "名「思聰」直出《論語·季氏》君子九思「視思明，聽思聰」，原為儒家修身語，用於音樂家竟恰如其分地呼應敏銳聽覺，其《思鄉曲》成一代游子心聲。"
+  },
+  {
+    "name": "李振藩",
+    "surname": "李",
+    "given_name": "振藩",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "李小龍",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1940,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "名震舊金山",
+      "截拳道與功夫電影巨星"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "時空記事",
+    "cultural_features": [
+      "藝名行世",
+      "龍年紀生"
+    ],
+    "explanation": "1940 庚辰龍年生於美國舊金山（三藩市），父取「振藩」寓「名震三藩、揚威海外」；藝名「李小龍」則誌龍年誕生並象徵中華武術騰飛全球。"
+  },
+  {
+    "name": "李安",
+    "surname": "李",
+    "given_name": "安",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1954,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "念安安平",
+      "兩屆奧斯卡最佳導演"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台灣屏東出生",
+      "單名溫潤"
+    ],
+    "explanation": "生於台灣屏東，父李昇念及渡海來台歷經動盪與母親懷孕安康，簡取單名「安」祈求一生平安順遂，正映照其溫潤內斂卻蘊藏驚人戲劇張力的電影美學。"
+  },
+  {
+    "name": "楊德昌",
+    "surname": "楊",
+    "given_name": "德昌",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1947,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "厚德昌盛",
+      "台灣新電影思想巨匠"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "《一一》《牯嶺街少年殺人事件》",
+      "坎城最佳導演"
+    ],
+    "explanation": "名「德昌」承襲華人傳統崇尚德行昌明之家訓，以冷峻深邃的現代城市凝視拍出《牯嶺街少年殺人事件》《一一》，享譽世界影壇。"
+  },
+  {
+    "name": "侯孝賢",
+    "surname": "侯",
+    "given_name": "孝賢",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1947,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "孝悌賢德",
+      "台灣新電影靈魂導演"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《孝經》",
+    "cultural_features": [
+      "《悲情城市》威尼斯金獅獎",
+      "客家子弟"
+    ],
+    "explanation": "成長於高雄鳳山，名「孝賢」質樸典雅，融合儒家孝親與賢能期許；以長鏡頭美學拍出《悲情城市》《童年往事》，將台灣歷史記憶推上國際影展巔峰。"
+  },
+  {
+    "name": "胡金銓",
+    "surname": "胡",
+    "given_name": "金銓",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1932,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "金聲玉銓",
+      "武俠電影美學宗師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《文選》",
+    "cultural_features": [
+      "《俠女》坎城技術大獎",
+      "書卷氣武俠"
+    ],
+    "explanation": "名「金銓」合「金質」與「銓衡」（品評衡量）之古雅文氣，恰如其將京劇鑼鼓、宋明山水與禪意融入《龍門客棧》《俠女》，開創華語武俠電影美學高峰。"
+  },
+  {
+    "name": "王家衛",
+    "surname": "王",
+    "given_name": "家衛",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1958,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "保家衛國",
+      "香港作者電影大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "《花樣年華》《春光乍洩》",
+      "時代命名印記"
+    ],
+    "explanation": "生於上海、成長於香港，名「家衛」帶有二十世紀中葉「保家衛國」的時代印記，卻以極致抽離、迷離詩意的光影語彙拍出《阿飛正傳》《花樣年華》。"
+  },
+  {
+    "name": "羅大佑",
+    "surname": "羅",
+    "given_name": "大佑",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1954,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "天賜大佑",
+      "華語流行音樂教父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "台灣醫師轉音樂人",
+      "《之乎者也》"
+    ],
+    "explanation": "台北苗栗醫師世家出身，名「大佑」出自《周易》天佑吉祥之意；棄醫從樂寫出《鹿港小鎮》《光陰的故事》《亞細亞的孤兒》，為華語流行樂注入深沉社會批判。"
+  },
+  {
+    "name": "李宗盛",
+    "surname": "李",
+    "given_name": "宗盛",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1958,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族興盛",
+      "華語樂壇詞曲大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台北北投成長",
+      "《山丘》《凡人歌》"
+    ],
+    "explanation": "生於台北北投，名「宗盛」寄寓家族興旺綿延之樸素期許；以最貼近凡人心聲的白描歌詞創作出無數跨世代經典，被譽為華語音樂的說書人。"
+  },
+  {
+    "name": "林懷民",
+    "surname": "林",
+    "given_name": "懷民",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1947,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "心懷斯民",
+      "雲門舞集創辦人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "嘉義新港望族",
+      "現代舞大師"
+    ],
+    "explanation": "嘉義新港林氏望族之後，名「懷民」寓「胸懷萬民、關愛鄉土」之儒家情懷；創辦華人世界首個當代舞團「雲門舞集」，以《薪傳》《行草》舞出台灣文化自信。"
+  },
+  {
+    "name": "蔡鍔",
+    "surname": "蔡",
+    "given_name": "鍔",
+    "name_length": 1,
+    "courtesy_name": "松坡",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國初年",
+    "birth_year": 1882,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "寶劍鋒鍔",
+      "護國軍神"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《莊子》",
+    "cultural_features": [
+      "單名剛烈",
+      "慕賢取字"
+    ],
+    "explanation": "原名艮寅，拜梁啟超門下後改單名「鍔」（寶劍利刃），寓挺身救國如出鞘利劍；字「松坡」仰慕明末抗清忠烈與青松氣節，發動護國戰爭捍衛共和。"
+  },
+  {
+    "name": "張自忠",
+    "surname": "張",
+    "given_name": "自忠",
+    "name_length": 2,
+    "courtesy_name": "藎忱",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1891,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "自我竭忠",
+      "抗戰殉國最高將領"
+    ],
+    "name_courtesy_relation": "同義互訓",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "名與字呼應",
+      "忠烈名將"
+    ],
+    "explanation": "名「自忠」勉勵克己盡忠；字「藎忱」出自《詩經·大雅·文王》「王之藎臣」，意為忠誠赤忱，與「忠」同義互訓，棗宜會戰壯烈殉國，名副其實。"
+  },
+  {
+    "name": "孫立人",
+    "surname": "孫",
+    "given_name": "立人",
+    "name_length": 2,
+    "courtesy_name": "撫民",
+    "art_name": "仲能",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1900,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "己立立人",
+      "緬甸仁安羌名將"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "文武兼資儒將",
+      "名與字呼應"
+    ],
+    "explanation": "名「立人」直出《論語》「己欲立而立人」，字「撫民」寓仁愛安撫蒼生，號「仲能」標次子才能；清華與維吉尼亞軍校畢業，以現代化練兵與仁安羌大捷名揚國際。"
+  },
+  {
+    "name": "葉公超",
+    "surname": "葉",
+    "given_name": "公超",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1904,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "超邁群倫",
+      "學者外交家與書畫家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "以字行世",
+      "中日和約簽署人"
+    ],
+    "explanation": "原名崇智，字「公超」並以字行，既有超越流俗之才氣，又具雅士風範；兼通英美文學、書畫墨竹與國際外交，為台灣戰後關鍵外交部長。"
+  },
+  {
+    "name": "陳嘉庚",
+    "surname": "陳",
+    "given_name": "嘉庚",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1874,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "嘉善庚生",
+      "南洋僑領與廈大創辦人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "星馬華僑領袖",
+      "傾資興學"
+    ],
+    "explanation": "福建同安人，下南洋白手致富。名「嘉庚」既含美好嘉善之德，亦合生辰干支吉字，一生傾資創辦廈門大學與集美學校，被譽為「華僑旗幟」。"
+  },
+  {
+    "name": "盧作孚",
+    "surname": "盧",
+    "given_name": "作孚",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1893,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "詩經萬邦作孚",
+      "中國船王與民生實業"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "改名明志",
+      "抗戰宜昌大撤退"
+    ],
+    "explanation": "原名魁先，後改名「作孚」，直出《詩經·大雅·文王》「儀刑文王，萬邦作孚」（成為天下誠信表率）；抗戰期間傾盡船隊完成「中國敦克爾克」宜昌大撤退，誠信昭著。"
+  },
+  {
+    "name": "邵逸夫",
+    "surname": "邵",
+    "given_name": "逸夫",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1907,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "才學文雅",
+    "philosophy_tags": [
+      "超逸儒雅",
+      "影視大亨與慈善家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "以號行世",
+      "邵氏電影與邵逸夫獎"
+    ],
+    "explanation": "原名仁楞，排行第六稱「六叔」，號「逸夫」並以號行，寓瀟灑超逸、從容大度；開創香港黃金影視時代並捐建數千座逸夫樓與創設「東方諾貝爾獎」邵逸夫獎。"
+  },
+  {
+    "name": "施振榮",
+    "surname": "施",
+    "given_name": "振榮",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1944,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "振興榮耀",
+      "台灣品牌教父與宏碁創辦人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "彰化鹿港人",
+      "微笑曲線理論"
+    ],
+    "explanation": "彰化鹿港人，名「振榮」承襲家族盼望振作興榮之期許；創辦宏碁電腦並提出「微笑曲線」與王道思維，帶領台灣科技業走向全球自有品牌。"
+  },
+  {
+    "name": "辜振甫",
+    "surname": "辜",
+    "given_name": "振甫",
+    "name_length": 2,
+    "courtesy_name": "公亮",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1917,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "振作亮節",
+      "兩岸辜汪會談代表"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "鹿港辜家",
+      "京劇名票與儒商"
+    ],
+    "explanation": "彰化鹿港人，名「振甫」寓振奮有為之美稱，字「公亮」取公正高亮、效法諸葛亮之風度；身兼企業領袖、京劇老生名票與海基會首任董事長。"
+  },
+  {
+    "name": "許文龍",
+    "surname": "許",
+    "given_name": "文龍",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1928,
+    "gender": "M",
+    "domain": "商業外交",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "文采如龍",
+      "奇美創辦人與愛樂企業家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台南人",
+      "奇美博物館創辦人"
+    ],
+    "explanation": "台南人，名「文龍」兼取文雅書香與龍騰祥瑞；創辦奇美實業締造 ABS 樹脂全球龍頭，更以回饋鄉土之心興建奇美博物館並免費出借名琴予青年音樂家。"
+  },
+  {
+    "name": "李國鼎",
+    "surname": "李",
+    "given_name": "國鼎",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1910,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "國家重鼎",
+      "台灣科技經濟之父"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "台灣經濟奇蹟推手",
+      "新竹科學園區催生者"
+    ],
+    "explanation": "名「國鼎」喻承擔國家社稷之重器大鼎；物理背景出身，戰後主導台灣財經轉型、設立新竹科學園區並邀張忠謀返台，奠定台灣半導體立國基業。"
+  },
+  {
+    "name": "孫運璿",
+    "surname": "孫",
+    "given_name": "運璿",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1913,
+    "gender": "M",
+    "domain": "政治軍事",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "運轉璿璣",
+      "台灣經濟建設名揆"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "典出經籍",
+      "工研院與積體電路推手"
+    ],
+    "explanation": "名「運璿」出自《尚書·舜典》「在璿璣玉衡，以齊七政」，「璿」為觀測天象之美玉儀器，寓運籌帷幄、精密治國，帶領台灣走出石油危機並推動電力與高科技起飛。"
+  },
+  {
+    "name": "李叔同",
+    "surname": "李",
+    "given_name": "叔同",
+    "name_length": 2,
+    "courtesy_name": "息霜",
+    "art_name": "弘一、晚晴老人",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1880,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "弘揚一乘",
+      "律宗高僧與藝術先驅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "名士出家",
+      "《送別》填詞人"
+    ],
+    "explanation": "原名文濤，字「叔同」誌排行與大同之願，引進西洋油畫、話劇與樂理；三十九歲出家法名演音、號「弘一」，取弘揚佛法不二法門之意，晚號「晚晴老人」境界澄澈。"
+  },
+  {
+    "name": "釋太虛",
+    "surname": "釋",
+    "given_name": "太虛",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "唯心",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1890,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "太虛無礙",
+      "近代佛教革新大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "佛教法號",
+      "人生佛教倡導者"
+    ],
+    "explanation": "俗姓呂、名沛林，出家法名唯心、字「太虛」並以字行；「太虛」取佛典與莊子「至大無外、虛空包容」之境，倡導「人生佛教」開啟近代佛教現代化轉型。"
+  },
+  {
+    "name": "釋印順",
+    "surname": "釋",
+    "given_name": "印順",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "盛正",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1906,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "契理契機印順佛法",
+      "人間佛教思想導師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "佛教法號",
+      "台灣佛學泰斗"
+    ],
+    "explanation": "俗名張鹿芹，法名「印順」，意為「印證三法印、隨順佛法真義」；來台著《妙雲集》等鉅著，深耕阿含與中觀思想，成為當代台灣「人間佛教」理論奠基者。"
+  },
+  {
+    "name": "釋聖嚴",
+    "surname": "釋",
+    "given_name": "聖嚴",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "慧空",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1930,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "聖德莊嚴",
+      "法鼓山創辦人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "佛教法號",
+      "禪宗教育家"
+    ],
+    "explanation": "俗名張保康，法名「聖嚴」，意為「以佛法聖道莊嚴身心國土」；赴日取得文學博士後於台灣創立中華佛學研究所與法鼓山，倡導心靈環保。"
+  },
+  {
+    "name": "釋星雲",
+    "surname": "釋",
+    "given_name": "星雲",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "悟徹",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1927,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "星辰雲海",
+      "佛光山開山宗長"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "自然與佛理",
+    "cultural_features": [
+      "佛教法號",
+      "人間佛教實踐者"
+    ],
+    "explanation": "俗名李國深，閱《王雲五大辭典》見「星雲團」浩瀚無垠之宇宙意象，遂自號「星雲」並行世，喻佛法如星雲普照十方，於高雄大樹開創佛光山並將佛教推向全球。"
+  },
+  {
+    "name": "南懷瑾",
+    "surname": "南",
+    "given_name": "懷瑾",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1918,
+    "gender": "M",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "懷瑾握瑜",
+      "儒釋道會通名家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "典出經籍",
+      "台灣國學講學大家"
+    ],
+    "explanation": "浙江樂清人，名「懷瑾」直出《楚辭·九章·懷沙》「懷瑾握瑜兮」，喻胸懷美玉純潔德性；長期在台講授儒釋道經典，影響無數華人讀者。"
+  },
+  {
+    "name": "陳之藩",
+    "surname": "陳",
+    "given_name": "之藩",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1925,
+    "gender": "M",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "詩經藩屏",
+      "科學家散文名家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "《謝天》《哲學家皇帝》",
+      "電機教授作家"
+    ],
+    "explanation": "電機工程學者兼散文大家，名「之藩」出自《詩經》「价人維藩」護衛家邦之義；旅美寫就《旅美小簡》《劍河倒影》，以「要感謝的人太多了，就感謝天吧」傳誦台灣課本。"
+  },
+  {
+    "name": "林徽因",
+    "surname": "林",
+    "given_name": "徽因",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1904,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "太姒嗣徽音",
+      "中國首位女建築師與詩人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "典出經籍",
+      "改字避重"
+    ],
+    "explanation": "原名「徽音」，祖父林孝恂取《詩經·大雅·思齊》「大姒嗣徽音，則百斯男」讚其美譽德音；後因常與同時期男作家林微音混淆，遂主動改「音」為「因」，展現獨立女性主體意識。"
+  },
+  {
+    "name": "張愛玲",
+    "surname": "張",
+    "given_name": "愛玲",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1920,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "英文名Eileen音譯",
+      "華語現代文學傳奇"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "外語音譯",
+    "cultural_features": [
+      "中西融合命名",
+      "《傾城之戀》《金鎖記》"
+    ],
+    "explanation": "原名張瑛，十歲入學時母黃逸梵臨時將其英文名「Eileen」音譯為「愛玲」，既有洋氣現代感又帶玉聲清脆，完美映襯其孤傲華麗、橫跨上海與香港的現代都市文學。"
+  },
+  {
+    "name": "陳懋平",
+    "surname": "陳",
+    "given_name": "懋平",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "三毛",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1943,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族字輩",
+      "筆名三毛行世"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《尚書》",
+    "cultural_features": [
+      "台灣流浪文學代表",
+      "《撒哈拉的故事》"
+    ],
+    "explanation": "原名「懋平」（從「懋」字輩，寓勤勉平安），因幼時總寫不好繁複的「懋」字遂自改「陳平」；筆名「三毛」既致敬張樂平漫畫《三毛流浪記》，又自謙「寫的東西只值三毛錢」，卻成華文世界最自由浪漫的靈魂。"
+  },
+  {
+    "name": "鄧麗君",
+    "surname": "鄧",
+    "given_name": "麗君",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1953,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "麗質淑君",
+      "華語樂壇永恆歌后"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "雲林褒忠出生",
+      "以藝名行世"
+    ],
+    "explanation": "原名鄧麗筠（筠為竹青皮，高潔柔韌），因眾人常將「筠」讀作「君」，登台後遂順勢改藝名「鄧麗君」，音律圓潤甜美，以《月亮代表我的心》《甜蜜蜜》撫慰全球華人。"
+  },
+  {
+    "name": "謝婉瑩",
+    "surname": "謝",
+    "given_name": "婉瑩",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "冰心",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1900,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "溫婉玉瑩",
+      "筆名一片冰心"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "唐宋詩詞",
+    "cultural_features": [
+      "五四女作家代表",
+      "《繁星》《春水》"
+    ],
+    "explanation": "本名「婉瑩」寫女子溫婉晶瑩；筆名「冰心」一方面取「瑩」字結構與繁體筆畫簡潔，更化用唐代王昌齡名句「一片冰心在玉壺」，彰顯其純淨愛心與母愛童真美學。"
+  },
+  {
+    "name": "張迺瑩",
+    "surname": "張",
+    "given_name": "迺瑩",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "蕭紅",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1911,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "美玉瑩澈",
+      "《呼蘭河傳》民國才女"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "筆名行世",
+      "東北鄉土悲歌"
+    ],
+    "explanation": "本名「迺瑩」從宗族字輩配玉光瑩潤；與蕭軍相戀創作後取筆名「蕭紅」，在蕭瑟東北冰雪中綻放一抹熱烈淒美的紅光，三十一歲留下不朽傑作《呼蘭河傳》。"
+  },
+  {
+    "name": "蔣偉",
+    "surname": "蔣",
+    "given_name": "偉",
+    "name_length": 1,
+    "courtesy_name": "冰之",
+    "art_name": "丁玲",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1904,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "去性別化單名",
+      "《莎菲女士的日記》"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "筆名行世",
+      "五四女性解放作家"
+    ],
+    "explanation": "本名「蔣偉」，取宏偉壯闊之陽剛單名，打破傳統閨閣命名；字「冰之」清冽獨立，筆名「丁玲」清脆俐落，開創現代華文女性內心書寫先河。"
+  },
+  {
+    "name": "楊季康",
+    "surname": "楊",
+    "given_name": "季康",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "楊絳",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1911,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "季女安康",
+      "翻譯家與散文大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "筆名諧音自簡",
+      "《我們仨》作者"
+    ],
+    "explanation": "本名「季康」誌排行第四並祝平安康泰；在清華唸書時因同學將「季康」快讀成「絳」，遂順手取單字「楊絳」為筆名行世，獨力譯出《堂吉訶德》全本並著《洗澡》《我們仨》。"
+  },
+  {
+    "name": "林海音",
+    "surname": "林",
+    "given_name": "海音",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1918,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "觀音海潮音",
+      "台灣文壇祖母與《城南舊事》"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "苗栗頭份客家人",
+      "純文學出版社創辦人"
+    ],
+    "explanation": "原名林含英，乳名小英子；名「海音」取佛經「妙音觀世音，梵音海潮音」之意象，寬廣溫厚。主編《聯合報》副刊十年提攜黃春明、七等生等無數台灣作家。"
+  },
+  {
+    "name": "聶華苓",
+    "surname": "聶",
+    "given_name": "華苓",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1925,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "華美芳苓",
+      "國際寫作計畫創辦人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "《桑青與桃紅》",
+      "兩岸三地文學橋梁"
+    ],
+    "explanation": "名「華苓」取《詩經》芬芳草木「苓」與中華文采，曾任台灣《自由中國》文藝主編，後與夫於美國愛荷華創辦國際寫作計畫，連結全球逾千位作家。"
+  },
+  {
+    "name": "潘希珍",
+    "surname": "潘",
+    "given_name": "希珍",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "琦君",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1917,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "稀有珍寶",
+      "溫柔敦厚散文大家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "筆名出恩師",
+      "《橘子紅了》《桂花雨》"
+    ],
+    "explanation": "本名「希珍」寓稀世珍寶；大學時恩師夏承燾據「希珍」之義為其取字「琦君」（琦為美玉），遂以「琦君」為筆名，文字溫潤典雅，陪伴數代台灣學子成長。"
+  },
+  {
+    "name": "陳喆",
+    "surname": "陳",
+    "given_name": "喆",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "瓊瑤",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1938,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "報之以瓊瑤",
+      "言情小說與影視教母"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "筆名典出詩經",
+      "《窗外》《還珠格格》"
+    ],
+    "explanation": "本名「陳喆」（雙吉明哲）；筆名「瓊瑤」直出《詩經·衛風·木瓜》「投我以木桃，報之以瓊瑤」，以美玉寄託深情回報，構築影響全球華人的浪漫愛情宇宙。"
+  },
+  {
+    "name": "龍應台",
+    "surname": "龍",
+    "given_name": "應台",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1952,
+    "gender": "F",
+    "domain": "思想哲學",
+    "philosophy_primary": "時空記事",
+    "philosophy_tags": [
+      "生於台灣紀地",
+      "《野火集》《大江大海》"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "地理山川",
+    "cultural_features": [
+      "出生時地命名",
+      "台灣首位文化部長"
+    ],
+    "explanation": "生於高雄大寮，父取母姓「應」並感念戰亂遷徙後落腳「台灣」，命為「應台」，將大時代流離與島嶼認同深植姓名之中，成為華人世界極具影響力的公共知識分子。"
+  },
+  {
+    "name": "席慕蓉",
+    "surname": "席",
+    "given_name": "慕蓉",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1943,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "仰慕芙蓉",
+      "草原詩人與畫家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "蒙古族女詩人",
+      "《七里香》《無怨的青春》"
+    ],
+    "explanation": "蒙古名穆倫·席連勃（意為大江河），漢名「席慕蓉」取《楚辭》「集芙蓉以為裳」清雅芳潔之意，詩作以溫柔真摯打動整個世代的華語讀者。"
+  },
+  {
+    "name": "簡敏媜",
+    "surname": "簡",
+    "given_name": "敏媜",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "簡媜",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1961,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "敏慧貞靜",
+      "台灣當代散文奇才"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "宜蘭冬山作家",
+      "《水問》《女兒紅》"
+    ],
+    "explanation": "宜蘭人，本名「敏媜」結合聰敏才思與端莊貞靜；創作時略去中間「敏」字以「簡媜」行世，字形清奇雅潔，文風華麗深情，開創台灣當代散文新境界。"
+  },
+  {
+    "name": "朱天文",
+    "surname": "朱",
+    "given_name": "天文",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1956,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "周易觀乎天文",
+      "台灣小說家與金牌編劇"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "文學世家字輩",
+      "《荒人手記》"
+    ],
+    "explanation": "作家朱西甯、劉慕沙長女，姊妹依「天」字排行（天文、天心、天衣）。名「天文」出自《周易·賁卦》「觀乎天文，以察時變」，與侯孝賢合作寫出多部台灣電影經典劇本。"
+  },
+  {
+    "name": "施淑端",
+    "surname": "施",
+    "given_name": "淑端",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "李昂",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1952,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "淑美端莊",
+      "《殺夫》女性主義小說家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "彰化鹿港作家",
+      "母姓筆名"
+    ],
+    "explanation": "彰化鹿港人，本名「淑端」寄託傳統淑女端莊之美德；十六歲創作時改借母姓「李」並取「昂揚」之意作筆名「李昂」，以犀利筆觸挑戰台灣父權與政治禁忌。"
+  },
+  {
+    "name": "路平",
+    "surname": "路",
+    "given_name": "平",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "平路",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1953,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "道路平順",
+      "顛倒姓名成筆名"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "台灣小說家",
+      "《行道天涯》"
+    ],
+    "explanation": "本名「路平」祈願人生道路坦蕩平和；寫作時巧將姓名倒置為筆名「平路」，由靜態祈福轉化為「親手鋪平前路」的主動姿態，擅寫歷史女性與心理懸疑小說。"
+  },
+  {
+    "name": "蘇雪林",
+    "surname": "蘇",
+    "given_name": "雪林",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "綠漪",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1897,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "踏雪寒梅林",
+      "《棘心》與楚辭學者"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "唐宋詩詞",
+    "cultural_features": [
+      "成大中文系名師",
+      "以字行世"
+    ],
+    "explanation": "原名梅，字「雪林」呼應雪中梅林，後以字行世，筆名「綠漪」清麗流暢；早年留法，來台執教成功大學數十年，壽逾百歲仍潛心楚辭與神話研究。"
+  },
+  {
+    "name": "凌叔華",
+    "surname": "凌",
+    "given_name": "叔華",
+    "name_length": 2,
+    "courtesy_name": "瑞棠",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1900,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "排行與文華",
+      "閨秀派作家與畫家"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "現代小說名家",
+      "《花之寺》"
+    ],
+    "explanation": "名「叔華」以「叔」誌排行配「華」表才華秀美；字「瑞棠」喻祥瑞海棠，作品筆觸細膩如工筆畫，曾與英國布盧姆茨伯里藝文圈深度交遊。"
+  },
+  {
+    "name": "黃淑儀",
+    "surname": "黃",
+    "given_name": "淑儀",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "廬隱",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1898,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "淑德嘉儀",
+      "五四悲情女作家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "筆名寄隱意",
+      "《海濱故人》"
+    ],
+    "explanation": "本名「淑儀」（亦名英），具傳統大家閨秀美德期許；筆名「廬隱」取「隱居草廬、退避塵囂」之意，卻以極度坦誠熾熱的筆調直面五四世代女性的情感困境。"
+  },
+  {
+    "name": "陸小曼",
+    "surname": "陸",
+    "given_name": "小曼",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1903,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "曼妙才情",
+      "民國京滬名媛畫家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "擅山水畫與崑曲",
+      "徐志摩摯愛"
+    ],
+    "explanation": "原名眉，學名「小曼」，「曼」意為柔美舒長、輕盈雅緻，既合江南名門閨秀溫婉韻致，亦映襯其精通法英外語、善工筆山水與京劇崑曲的多才丰姿。"
+  },
+  {
+    "name": "葉嘉瑩",
+    "surname": "葉",
+    "given_name": "嘉瑩",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "迦陵",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1924,
+    "gender": "F",
+    "domain": "思想哲學",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "嘉美玉瑩",
+      "古典詩詞教育宗師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "滿洲葉赫那拉氏後裔",
+      "台灣教澤深厚"
+    ],
+    "explanation": "本姓葉赫那拉，改漢姓葉。名「嘉瑩」取美好瑩潔，號「迦陵」典出佛經妙音鳥並由恩師顧隨賜與（兼致敬清詞人陳維崧），畢生跨越台大、北美與南開傳薪中華詩詞。"
+  },
+  {
+    "name": "齊邦媛",
+    "surname": "齊",
+    "given_name": "邦媛",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1924,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "詩經邦之媛也",
+      "《巨流河》作者與台灣外文推手"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "典出經籍",
+      "台大外文系名譽教授"
+    ],
+    "explanation": "名「邦媛」直出《詩經·鄘風·君子偕老》「展如之人兮，邦之媛也」，讚其為國家最美好的女子；一生致力英譯台灣文學，八十五歲完成《巨流河》感動無數讀者。"
+  },
+  {
+    "name": "曾寶蓀",
+    "surname": "曾",
+    "given_name": "寶蓀",
+    "name_length": 2,
+    "courtesy_name": "浩如",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1893,
+    "gender": "F",
+    "domain": "思想哲學",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "曾國藩曾孫女",
+      "近代女子教育先驅"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "字輩命名",
+      "藝芳女校創辦人"
+    ],
+    "explanation": "曾國藩曾孫女，從「寶」字輩，「蓀」為《楚辭》香草，喻家族珍寶清芬；字「浩如」取孟子浩然正氣，成為中國首位獲倫敦大學理學士的女性並奉獻教育終生。"
+  },
+  {
+    "name": "吳貽芳",
+    "surname": "吳",
+    "given_name": "貽芳",
+    "name_length": 2,
+    "courtesy_name": "冬生",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1893,
+    "gender": "F",
+    "domain": "思想哲學",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "留貽芳德",
+      "中國首位女大學校長"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "《聯合國憲章》簽署女性",
+      "金陵女大校長"
+    ],
+    "explanation": "名「貽芳」寓傳承芳名美德，字「冬生」誌寒冬出生而堅韌不拔；執掌金陵女子大學二十餘載，並於 1945 年成為全球少數簽署《聯合國憲章》的女性代表之一。"
+  },
+  {
+    "name": "宋靄齡",
+    "surname": "宋",
+    "given_name": "靄齡",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1889,
+    "gender": "F",
+    "domain": "商業外交",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "祥雲和靄",
+      "宋氏三姊妹長姊"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "女性字輩命名",
+      "近代金融實業家"
+    ],
+    "explanation": "宋嘉樹長女，三姊妹同從「齡」字輩祈祝長壽安康，「靄」為祥瑞和氣雲霧；早年赴美留學並嫁入孔家，在近代金融與外交幕後影響深遠。"
+  },
+  {
+    "name": "宋慶齡",
+    "surname": "宋",
+    "given_name": "慶齡",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1893,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "吉慶長齡",
+      "孫中山夫人與政治家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "女性字輩命名",
+      "保衛中國同盟"
+    ],
+    "explanation": "宋氏次女，從「齡」字輩配「慶」字，寄託喜慶吉祥、福壽永年；一生追隨孫中山革命理念並投身婦幼福利與反法西斯事業，深受海內外敬重。"
+  },
+  {
+    "name": "宋美齡",
+    "surname": "宋",
+    "given_name": "美齡",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代台灣",
+    "birth_year": 1898,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "美善長齡",
+      "二戰美國國會演說外交家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "女性字輩命名",
+      "壽逾百歲名實相副"
+    ],
+    "explanation": "宋氏么女，從「齡」字輩配「美」字，寓意美德高齡，竟果享壽 106 歲；1943 年在美國國會發表演說贏得國際援華支持，堪稱二十世紀最具影響力的華人女外交家。"
+  },
+  {
+    "name": "何香凝",
+    "surname": "何",
+    "given_name": "香凝",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "雙清樓主",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1878,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "清香凝結",
+      "同盟會女元老與獅虎畫家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "唐宋詩詞",
+    "cultural_features": [
+      "政治家兼畫家",
+      "廖仲愷夫人"
+    ],
+    "explanation": "原名諫，名「香凝」繪幽芳凝駐之雅緻，卻性格剛毅、擅畫雄獅猛虎與青松寒梅，成為同盟會首位女成員並一生奔走女權與抗日救亡。"
+  },
+  {
+    "name": "蔡英文",
+    "surname": "蔡",
+    "given_name": "英文",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1956,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "宗族倫理",
+    "philosophy_tags": [
+      "宗族字輩",
+      "台灣首位女總統"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "屏東楓港客家人",
+      "去性別化命名"
+    ],
+    "explanation": "家族原依族譜「瀛」字輩欲名「蔡瀛文」，因父嫌「瀛」字筆畫繁複改用簡潔的「英」字，遂成「蔡英文」，既帶英才文雅之氣，亦展現台灣現代政治女性去脂粉化的命名趨勢。"
+  },
+  {
+    "name": "呂秀蓮",
+    "surname": "呂",
+    "given_name": "秀蓮",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1944,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "清秀青蓮",
+      "台灣新女性主義先驅"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《愛蓮說》",
+    "cultural_features": [
+      "台灣首位女副總統",
+      "美麗島事件人物"
+    ],
+    "explanation": "桃園人，名「秀蓮」取蓮花出淤泥而不染之清秀剛直；1970 年代在台倡導「先做人，再做男人或女人」的新女性主義，後成為台灣首位女性副總統。"
+  },
+  {
+    "name": "吳健雄",
+    "surname": "吳",
+    "given_name": "健雄",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1912,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "健壯英雄",
+      "核物理女王與東方居禮夫人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《周易》",
+    "cultural_features": [
+      "去性別化命名",
+      "宇稱不守恆實驗驗證者"
+    ],
+    "explanation": "江蘇太倉人，父吳仲裔思想開明、力倡男女平權，為兒女依「英雄豪傑」排序，遂為愛女命名「健雄」，取「剛健英雄」之陽剛期許；其果以「吳氏實驗」驗證宇稱不守恆，震撼物理學界。"
+  },
+  {
+    "name": "屠呦呦",
+    "surname": "屠",
+    "given_name": "呦呦",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1930,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "呦呦鹿鳴食野之蒿",
+      "青蒿素諾貝爾醫學獎得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "典出經籍",
+      "姓名預言一生事業"
+    ],
+    "explanation": "父屠濂規取《詩經·小雅·鹿鳴》「呦呦鹿鳴，食野之苹／食野之蒿」命為「呦呦」；冥冥之中竟與她畢生從古籍《肘後備急方》提取「青蒿素」抗瘧、拯救數百萬人生命的志業奇妙契合，堪稱近代最富傳奇的典籍命名！"
+  },
+  {
+    "name": "林巧稚",
+    "surname": "林",
+    "given_name": "巧稚",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1901,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "靈巧赤子",
+      "萬嬰之母婦產科宗師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "福建鼓浪嶼人",
+      "現代婦產科學奠基人"
+    ],
+    "explanation": "生於廈門鼓浪嶼，名「巧稚」取心靈手巧與赤子童心，竟恰合其一生親手接生逾五萬名新生嬰兒的仁醫使命，被譽為「萬嬰之母」。"
+  },
+  {
+    "name": "何澤慧",
+    "surname": "何",
+    "given_name": "澤慧",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1914,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "恩澤靈慧",
+      "發現鈾核三分裂核物理家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "蘇州書香望族",
+      "錢三強夫人"
+    ],
+    "explanation": "名「澤慧」寓蒙受德澤、聰慧明達，與夫錢三強並稱「中國的居禮夫婦」，留學歐洲期間獨立發現正負電子彈性碰撞與鈾核三分裂現象。"
+  },
+  {
+    "name": "謝希德",
+    "surname": "謝",
+    "given_name": "希德",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1921,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "仰慕崇德",
+      "半導體物理學家與復旦校長"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "字輩命名",
+      "女性大學校長"
+    ],
+    "explanation": "物理學家謝玉銘之女，從「希」字輩，「希德」寓景仰聖賢、追求崇高品德；美國麻省理工博士，成為中國半導體物理與表面物理奠基人及復旦大學首位女校長。"
+  },
+  {
+    "name": "蔡阿信",
+    "surname": "蔡",
+    "given_name": "阿信",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1899,
+    "gender": "F",
+    "domain": "科學技術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "閩南阿字親稱",
+      "台灣首位女醫師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "台灣歷史人物",
+      "清信醫院創辦人"
+    ],
+    "explanation": "台北艋舺人，依台灣閩南習俗冠親暱前綴「阿」並配儒家美德「信」字；衝破殖民與性別重重枷鎖赴日習醫，成為台灣首位現代女醫師並於台中創設產婆講習所。"
+  },
+  {
+    "name": "許世賢",
+    "surname": "許",
+    "given_name": "世賢",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1908,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "當世賢者",
+      "台灣首位女醫學博士與嘉義媽祖婆"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《論語》",
+    "cultural_features": [
+      "台灣歷史人物",
+      "去性別化命名"
+    ],
+    "explanation": "台南人，名「世賢」不拘女性柔稱，直寄「當世賢才」之望；取得九州帝大醫學博士，戰後行醫濟世並當選嘉義市長，獲敬稱「嘉義媽祖婆」。"
+  },
+  {
+    "name": "潘玉良",
+    "surname": "潘",
+    "given_name": "玉良",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1895,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "改姓銘恩",
+      "旅法油畫雕塑一代女大師"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "從底層逆襲的傳奇",
+      "改姓報恩"
+    ],
+    "explanation": "本名張玉良，幼年孤苦流落青樓，得海關監督潘贊化贖身相助並扶持習畫，遂改姓「潘」以銘恩情；「玉良」寓如玉純良，其融合野獸派與東方線條的自畫像享譽巴黎藝壇。"
+  },
+  {
+    "name": "陳進",
+    "surname": "陳",
+    "given_name": "進",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "日治—當代台灣",
+    "birth_year": 1907,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "精進不懈",
+      "台灣首位女畫家與臺展三少年"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "台灣新竹香山人",
+      "去性別化單名"
+    ],
+    "explanation": "新竹香山望族千金，卻取極為簡潔陽剛的單名「進」，勉勵精進突破；留學東京女子美術學校，為台灣膠彩畫與閨秀美人畫開山巨擘，入選日本帝展。"
+  },
+  {
+    "name": "方君璧",
+    "surname": "方",
+    "given_name": "君璧",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1898,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "君子溫璧",
+      "首位入選巴黎沙龍中國女畫家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "福州革命世家",
+      "《吹笛女》畫家"
+    ],
+    "explanation": "名「君璧」兼具君子器度與美玉純潔，1924 年以油畫《吹笛女》成為首位入選巴黎春季沙龍的華人女畫家，獲法國藝評譽為「東方傑出的女畫家」。"
+  },
+  {
+    "name": "關紫蘭",
+    "surname": "關",
+    "given_name": "紫蘭",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1903,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "紫花幽蘭",
+      "民國前衛野獸派女油畫家"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《楚辭》",
+    "cultural_features": [
+      "上海閨秀前衛藝術家",
+      "花木閨名"
+    ],
+    "explanation": "廣東南海人、生於上海，名「紫蘭」芳雅華麗如閨閣幽蘭，繪畫風格卻大膽奔放、深受馬諦斯野獸派影響，為民國油畫現代化的女性先鋒。"
+  },
+  {
+    "name": "張李德和",
+    "surname": "張李",
+    "given_name": "德和",
+    "name_length": 2,
+    "courtesy_name": "連玉",
+    "art_name": "琳瑯山閣主人",
+    "dynasty": "近現代",
+    "era_detail": "日治—戰後台灣",
+    "birth_year": 1893,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "儒家德行",
+    "philosophy_tags": [
+      "冠夫姓雙姓",
+      "台灣女詩人書畫領袖"
+    ],
+    "name_courtesy_relation": "連類延展",
+    "source_classic": "《禮記》",
+    "cultural_features": [
+      "台灣嘉義才女",
+      "冠夫姓傳統"
+    ],
+    "explanation": "雲林西螺李氏女，嫁嘉義名醫張錦燦而冠夫姓稱「張李德和」；名「德和」取溫厚德和，字「連玉」喻珠聯璧合，主持「琳瑯山閣」凝聚日治至戰後台灣詩畫藝文界。"
+  },
+  {
+    "name": "阮玲玉",
+    "surname": "阮",
+    "given_name": "玲玉",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1910,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "玉聲玲瓏",
+      "中國無聲電影一代影后"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "藝名雅化",
+      "《神女》傳奇影星"
+    ],
+    "explanation": "原名阮鳳根，學名玉英，入影壇後改藝名「阮玲玉」，取玉佩玲瓏清澈之美，二十五歲芳華殞落，其演技與《神女》永恆定格民國影史。"
+  },
+  {
+    "name": "周璇",
+    "surname": "周",
+    "given_name": "璇",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國時期",
+    "birth_year": 1920,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "凱旋改玉",
+      "金嗓子民國歌后影后"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《說文解字》",
+    "cultural_features": [
+      "單名雅緻",
+      "《天涯歌女》《夜上海》"
+    ],
+    "explanation": "原名蘇璞，養家名周小紅；因演唱愛國名曲《民族之光》中「與敵人周旋於沙場之上」大獲讚賞，黎錦暉遂為其取藝名「周璇」（將旋改玉部美玉璇），成為十里洋場金嗓子傳奇。"
+  },
+  {
+    "name": "胡蝶",
+    "surname": "胡",
+    "given_name": "蝶",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "民國—當代",
+    "birth_year": 1908,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "姓氏巧合蝴蝶",
+      "民國首位電影皇后"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗詩意",
+    "cultural_features": [
+      "姓名諧趣雙關",
+      "民國影史巨星"
+    ],
+    "explanation": "原名胡瑞華，考入電影學校時巧用「胡」姓配「蝶」字取藝名「胡蝶」，既取「蝴蝶翩翩飛舞」的靈動美感，又琅琅上口極易記憶，成近代藝名諧音雙關典範。"
+  },
+  {
+    "name": "林秋鸞",
+    "surname": "林",
+    "given_name": "秋鸞",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "鳳飛飛",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1953,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "祥瑞吉兆",
+    "philosophy_tags": [
+      "金秋神鸞",
+      "帽子歌后台灣庶民記憶"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "民俗吉語",
+    "cultural_features": [
+      "桃園大溪人",
+      "藝名鳳飛飛"
+    ],
+    "explanation": "桃園大溪人，本名「秋鸞」結合生於秋季與神鳥青鸞祥瑞；初藝名林茜，後由導播張宗榮取「鳳飛飛」三字，疊字輕快亮麗，以《掌聲響起》《祝你幸福》溫暖台灣半世紀。"
+  },
+  {
+    "name": "林青霞",
+    "surname": "林",
+    "given_name": "青霞",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1954,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "青天彩霞",
+      "華語影壇永遠的女神"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "唐宋詩詞",
+    "cultural_features": [
+      "嘉義眷村成長",
+      "瓊瑤與武俠雙絕"
+    ],
+    "explanation": "成長於台灣眷村，名「青霞」如晴空映襯漫天彩霞，清麗脫俗又具大氣恢弘，橫跨文藝片與徐克武俠「東方不敗」經典形象，亦轉型散文作家。"
+  },
+  {
+    "name": "張曼玉",
+    "surname": "張",
+    "given_name": "曼玉",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1964,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "曼妙美玉",
+      "柏林與坎城雙料影后"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "香港電影黃金年代",
+      "《花樣年華》《阮玲玉》"
+    ],
+    "explanation": "生於香港，名「曼玉」兼取身姿曼妙與玉質溫潤，成為華語影壇唯一同時摘下柏林與坎城影展最佳女演員桂冠的表演藝術家。"
+  },
+  {
+    "name": "梅艷芳",
+    "surname": "梅",
+    "given_name": "艷芳",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1963,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "自然山水",
+    "philosophy_tags": [
+      "寒梅艷芳",
+      "香港女兒百變天后"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "唐宋詩詞",
+    "cultural_features": [
+      "姓氏呼應花木",
+      "歌影雙棲傳奇"
+    ],
+    "explanation": "巧承姓氏「梅」而名「艷芳」，寓意寒梅凌冬綻放、艷壓群芳；以豪爽俠義與百變舞台魅力成為香港流行文化精神象徵，被尊稱「香港的女兒」。"
+  },
+  {
+    "name": "楊紫瓊",
+    "surname": "楊",
+    "given_name": "紫瓊",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代華人",
+    "birth_year": 1962,
+    "gender": "F",
+    "domain": "文學藝術",
+    "philosophy_primary": "女性美德與才情",
+    "philosophy_tags": [
+      "紫氣瓊玉",
+      "首位亞裔奧斯卡影后"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "馬來西亞華裔",
+      "《臥虎藏龍》《媽的多重宇宙》"
+    ],
+    "explanation": "馬來西亞怡保華裔，名「紫瓊」結合祥瑞紫氣與美玉瓊瑤，溫雅華貴卻以俐落武打與深層演技征服好萊塢，成為首位榮獲奧斯卡最佳女主角的亞裔演員。"
+  },
+  {
+    "name": "紀政",
+    "surname": "紀",
+    "given_name": "政",
+    "name_length": 1,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1944,
+    "gender": "F",
+    "domain": "政治軍事",
+    "philosophy_primary": "志向抱負",
+    "philosophy_tags": [
+      "剛毅簡名",
+      "飛躍的羚羊奧運銅牌得主"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "現代新義",
+    "cultural_features": [
+      "台灣新竹人",
+      "去性別化單名"
+    ],
+    "explanation": "新竹人，單名「政」簡潔有力、毫無柔弱之氣，1968 年墨西哥奧運奪八十公尺跨欄銅牌並多次刷新世界紀錄，譽為「飛躍的羚羊」，後致力推動台灣體育與公益。"
+  },
+  {
+    "name": "釋證嚴",
+    "surname": "釋",
+    "given_name": "證嚴",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1937,
+    "gender": "F",
+    "domain": "宗教隱逸",
+    "philosophy_primary": "道釋哲思",
+    "philosophy_tags": [
+      "證悟莊嚴",
+      "台灣慈濟功德會創辦人"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "佛教典籍",
+    "cultural_features": [
+      "印順導師賜法名",
+      "台灣慈善全球化"
+    ],
+    "explanation": "台中清水人，俗名王錦雲；皈依印順導師獲賜法名「證嚴」，字「慧璋」，期勉「為佛教，為眾生」證悟真理並以大愛莊嚴世間，於花蓮創辦慈濟並將人道援助推展至全球。"
+  },
+  {
+    "name": "辜嚴倬雲",
+    "surname": "辜嚴",
+    "given_name": "倬雲",
+    "name_length": 2,
+    "courtesy_name": "",
+    "art_name": "",
+    "dynasty": "近現代",
+    "era_detail": "當代台灣",
+    "birth_year": 1920,
+    "gender": "F",
+    "domain": "商業外交",
+    "philosophy_primary": "典籍引據",
+    "philosophy_tags": [
+      "嚴復孫女詩經倬雲",
+      "台灣婦女公益領袖"
+    ],
+    "name_courtesy_relation": "無字或不明",
+    "source_classic": "《詩經》",
+    "cultural_features": [
+      "冠夫姓雙姓",
+      "書香名門之後"
+    ],
+    "explanation": "晚清啟蒙大師嚴復孫女、辜振甫夫人，冠夫姓稱「辜嚴倬雲」；名「倬雲」典出《詩經》「倬彼雲漢」，大氣高遠，長期領導台灣婦女公益與文化交流。"
+  }
+]
