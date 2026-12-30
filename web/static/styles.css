@@ -948,6 +948,100 @@ textarea {
   color: #FFFFFF;
 }
 
+.wuge-compact-line {
+  margin: 0;
+  font-size: 12px;
+  color: var(--ink-soft);
+  letter-spacing: 0.3px;
+}
+
+/* Crisp 5-tile Wuge card */
+.wuge-grid-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.wuge-tile {
+  padding: 10px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: #FFFFFF;
+  text-align: center;
+}
+
+.wuge-tile.luck-ji {
+  border-color: #C6DFD9;
+  background: #F6FBF9;
+}
+
+.wuge-tile.luck-xiong {
+  border-color: #FECACA;
+  background: #FEF7F7;
+}
+
+.wuge-tile.luck-half {
+  border-color: #FDE68A;
+  background: #FFFDF4;
+}
+
+.wuge-tile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.luck-badge {
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.luck-badge.luck-ji { background: #E6F4EA; color: #166534; }
+.luck-badge.luck-xiong { background: #FEE2E2; color: #991B1B; }
+.luck-badge.luck-half { background: #FEF3C7; color: #92400E; }
+
+.wuge-tile-num {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.wuge-tile-num small {
+  margin-left: 3px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.wuge-tile-title {
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wuge-sancai-line {
+  margin: 10px 0 0;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .wuge-grid-5 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* Collapsible advanced AI section inside baby batch */
 .advanced-ai-box {
   margin-top: 6px;

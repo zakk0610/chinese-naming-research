@@ -429,6 +429,72 @@ class TestWebAPI(unittest.TestCase):
         self.assertEqual(len(d4["candidates"]), 6)
         self.assertTrue(all(len(c["given"]) == 1 for c in d4["candidates"]))
 
+    def test_wuge_always_computed_and_strict_penalties_when_enabled(self) -> None:
+        # 1. 未勾五格：仍會回傳 wuge_preview 供對照
+        s0, d0 = server.handle_api_request(
+            "POST",
+            "/api/evaluate",
+            {},
+            {
+                "mode": "real",
+                "surname": "陳",
+                "given": "清澄",
+                "birth_date": "2026-05-18",
+                "birth_time": "14:30",
+                "include_wuge": False,
+            },
+        )
+        self.assertEqual(s0, 200)
+        self.assertIn("wuge_preview", d0)
+        self.assertEqual(len(d0["wuge_preview"]["main_xiong_grids"]), 3)
+        self.assertIn("主格含凶", d0["wuge_preview"]["status_tag"])
+
+        # 2. 勾選五格：陳清澄三大主格全凶應嚴格扣分（<=65分），陳思齊五格全吉應維持 S 級（>=90分）
+        s1, d1 = server.handle_api_request(
+            "POST",
+            "/api/evaluate",
+            {},
+            {
+                "mode": "real",
+                "surname": "陳",
+                "given": "清澄",
+                "birth_date": "2026-05-18",
+                "birth_time": "14:30",
+                "include_wuge": True,
+            },
+        )
+        self.assertEqual(s1, 200)
+        self.assertLessEqual(d1["summary"]["total_score"], 65)
+        self.assertIn("主格含凶", d1["summary"]["verdict"])
+
+        s2, d2 = server.handle_api_request(
+            "POST",
+            "/api/evaluate",
+            {},
+            {
+                "mode": "real",
+                "surname": "陳",
+                "given": "思齊",
+                "birth_date": "2026-05-18",
+                "birth_time": "14:30",
+                "include_wuge": True,
+            },
+        )
+        self.assertEqual(s2, 200)
+        self.assertGreaterEqual(d2["summary"]["total_score"], 90)
+        self.assertEqual(d2["wuge"]["status_tag"], "五格全吉")
+
+        # 3. 批量生名：不論有沒有勾，每組都帶 wuge_badge 與 wuge_compact；勾選時優先排無凶組合
+        sb, db = server.handle_api_request(
+            "POST",
+            "/api/baby-recommend",
+            {},
+            {"surname": "陳", "gender": "中性", "birth_date": "2026-05-18", "birth_time": "14:30", "include_wuge": True, "count": 10},
+        )
+        self.assertEqual(sb, 200)
+        self.assertTrue(all(c.get("wuge_badge") and c.get("wuge_compact") for c in db["candidates"]))
+        self.assertTrue(db["candidates"][0]["wuge_level"] in ("good", "ok"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -581,6 +581,8 @@ function renderBabyBatchResult(res, usedPayload, container, onShuffle) {
       .join(" ");
     const styleTags = (c.style_tags || []).map((st) => `<span class="tag">${escapeHtml(st)}</span>`).join("");
     const gpLabel = c.gender_profile?.spectrum_label || "";
+    const wgBadgeCls = c.wuge_level === "good" ? "tag-score" : c.wuge_level === "warn" ? "tag-bad" : "";
+    const wgBadgeHtml = c.wuge_badge ? `<span class="tag ${wgBadgeCls}">${escapeHtml(c.wuge_badge)}</span>` : "";
 
     return `
       <article class="baby-pick-card">
@@ -595,9 +597,10 @@ function renderBabyBatchResult(res, usedPayload, container, onShuffle) {
         <div class="tag-row">
           ${styleTags}
           ${gpLabel ? `<span class="tag">${escapeHtml(gpLabel)}</span>` : ""}
+          ${wgBadgeHtml}
         </div>
         <p class="baby-pick-meaning">${escapeHtml(c.meaning)}</p>
-        ${c.wuge_summary ? `<p class="form-hint">${escapeHtml(c.wuge_summary)}</p>` : ""}
+        ${c.wuge_compact ? `<p class="wuge-compact-line">${escapeHtml(c.wuge_compact)}</p>` : ""}
         <div class="baby-pick-actions">
           <button type="button" class="speak-btn" data-baby-speak="${idx}">試唸</button>
           <button type="button" class="btn-link-eval" data-baby-inspect="${idx}">看完整體檢 →</button>
@@ -879,24 +882,20 @@ function renderEvaluateResult(res, container) {
       zodiacCardHtml = `
         <div class="card">
           <h4 class="block-title">
-            <span>生肖部首參考（屬${escapeHtml(zc.zodiac)}）</span>
-            <span class="tag">次於八字喜用</span>
+            <span>生肖部首（屬${escapeHtml(zc.zodiac)}）</span>
+            <span class="tag">次於八字</span>
           </h4>
-          <p class="form-hint" style="margin-bottom:8px;">${escapeHtml(zc.boundary_note)}</p>
           <div class="zodiac-split">
             <div class="zodiac-box fav">
-              <strong>常見喜用部首</strong>
+              <strong>喜用部首</strong>
               <div class="radical-chips">${favChips}</div>
-              <div>${escapeHtml(zc.favorable_notes)}</div>
             </div>
             <div class="zodiac-box unfav">
-              <strong>常見忌用部首</strong>
+              <strong>忌用部首</strong>
               <div class="radical-chips">${unfavChips}</div>
-              <div>${escapeHtml(zc.unfavorable_notes)}</div>
             </div>
           </div>
           ${matchList}
-          <p class="form-hint" style="margin-top:8px;">${escapeHtml(zc.priority_note)}</p>
         </div>`;
     }
 
@@ -906,41 +905,71 @@ function renderEvaluateResult(res, container) {
       astroCardHtml = `
         <div class="card astro-card">
           <h4 class="block-title">
-            <span>太陽星座氣質靈感：${escapeHtml(wz.name)}</span>
-            <span class="tag">不計入命理評分</span>
+            <span>星座靈感：${escapeHtml(wz.name)}（${escapeHtml(wz.element)}）</span>
+            <span class="tag">不計分</span>
           </h4>
-          <div class="astro-meta">
-            <span class="tag">${escapeHtml(wz.element)}</span>
-            <span class="tag">${escapeHtml(wz.date_range)}</span>
-          </div>
-          <p style="margin:0 0 6px;font-size:14px;"><strong>氣質傾向：</strong>${escapeHtml(wz.vibe_real)}</p>
-          <p style="margin:0;font-size:13.5px;color:var(--ink-muted);"><strong>選字參考：</strong>${escapeHtml(wz.suggested_tone)}</p>
+          <p style="margin:0 0 4px;font-size:14px;">${escapeHtml(wz.vibe_real)}</p>
+          <p class="form-hint" style="margin:0;">選字方向：${escapeHtml(wz.suggested_tone)}</p>
         </div>`;
     }
 
-    let wugeHtml = "";
-    if (res.wuge) {
-      if (res.wuge.available) {
-        const rows = Object.entries(res.wuge.grids).map(([k, v]) =>
-          `<tr><td>${escapeHtml(k)}</td><td>${v.number}（${escapeHtml(v.element)}）</td><td>${escapeHtml(v.luck)}</td><td>${escapeHtml(v.title)}${v.gender_note ? `<div class="form-hint" style="margin-top:2px;">現代性別觀：${escapeHtml(v.gender_note)}</div>` : ""}</td></tr>`
-        ).join("");
-        wugeHtml = `
-          <div style="margin-top:16px;">
-            <h4 class="block-title">五格與三才（選配輔助參考）</h4>
-            <table class="data-table"><thead><tr><th>格位</th><th>數理</th><th>吉凶</th><th>說明</th></tr></thead><tbody>${rows}</tbody></table>
-            <p class="form-hint" style="margin-top:6px;">三才配置：${escapeHtml(res.wuge.sancai.combo)}（${escapeHtml(res.wuge.sancai.pattern)}）</p>
+    // 五格與三才獨立卡片（不論有無勾選預設皆算，清楚精簡呈現）
+    let wugeCardHtml = "";
+    const wgData = res.wuge || res.wuge_preview;
+    const wgWeighted = Boolean(sum.wuge_enabled);
+    if (wgData) {
+      if (wgData.available) {
+        const order = ["天格", "人格", "地格", "外格", "總格"];
+        const tiles = order.map((k) => {
+          const v = wgData.grids[k];
+          if (!v) return "";
+          const luckCls = v.luck === "吉" ? "luck-ji" : v.luck === "凶" ? "luck-xiong" : "luck-half";
+          return `
+            <div class="wuge-tile ${luckCls}">
+              <div class="wuge-tile-top">
+                <span>${escapeHtml(k)}</span>
+                <span class="luck-badge ${luckCls}">${escapeHtml(v.luck)}</span>
+              </div>
+              <div class="wuge-tile-num">${v.number}<small>${escapeHtml(v.element)}</small></div>
+              <div class="wuge-tile-title">${escapeHtml(v.title)}</div>
+            </div>`;
+        }).join("");
+        const statusCls = !(wgData.xiong_grids || []).length
+          ? "tag-score"
+          : (wgData.main_xiong_grids || []).length ? "tag-bad" : "";
+        const genderNotes = order
+          .map((k) => wgData.grids[k]?.gender_note ? `${k} ${wgData.grids[k].number}：${wgData.grids[k].gender_note}` : "")
+          .filter(Boolean);
+        wugeCardHtml = `
+          <div class="card">
+            <h4 class="block-title">
+              <span>五格與三才（康熙筆畫）</span>
+              <div class="tag-row">
+                <span class="tag ${statusCls}">${escapeHtml(wgData.status_tag || "")}</span>
+                <span class="tag">${wgWeighted ? "已計入總分" : "參考・未計分"}</span>
+              </div>
+            </h4>
+            <div class="wuge-grid-5">${tiles}</div>
+            <p class="wuge-sancai-line">
+              <strong>三才配置：</strong>${escapeHtml(wgData.sancai.combo)}（${escapeHtml(wgData.sancai.pattern)}）
+            </p>
+            ${genderNotes.length ? `<p class="form-hint" style="margin-top:4px;">現代性別觀：${escapeHtml(genderNotes.join("；"))}</p>` : ""}
           </div>`;
       } else {
-        wugeHtml = `<p class="form-hint" style="margin-top:10px;">五格提醒：${escapeHtml(res.wuge.reason)}</p>`;
+        wugeCardHtml = `
+          <div class="card">
+            <h4 class="block-title">五格與三才</h4>
+            <p class="form-hint">${escapeHtml(wgData.reason)}</p>
+          </div>`;
       }
     }
 
     modeCardHtml = `
+      ${wugeCardHtml}
       <div class="card">
-        <h4 class="block-title">八字喜用與地支聯動審查</h4>
+        <h4 class="block-title">八字喜用與地支聯動</h4>
         ${chartTable}
-        <ul class="bullet-list">${bzNotes || "<li>未填生辰時，依音韻字形、避諱與日常實用度評分。</li>"}</ul>
-        ${wugeHtml}
+        <ul class="bullet-list">${bzNotes || "<li>未填生辰：本次依音韻字形、避諱與實用度評分。</li>"}</ul>
       </div>
       ${zodiacCardHtml}
       ${astroCardHtml}`;
@@ -998,11 +1027,10 @@ function renderEvaluateResult(res, container) {
         </div>
         <p style="margin:10px 0 8px;font-size:14px;">${escapeHtml(gp.alignment_summary)}</p>
         <ul class="bullet-list">
-          <li><strong>尾字聲調聽感：</strong>${escapeHtml(gp.phonetic_note)}</li>
+          <li><strong>尾字聲調：</strong>${escapeHtml(gp.phonetic_note)}</li>
           ${charChips}
           ${extraNotes}
         </ul>
-        <p class="form-hint" style="margin-top:8px;">${escapeHtml(gp.ethics_note)}</p>
       </div>`;
   }
 

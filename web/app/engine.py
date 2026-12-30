@@ -615,6 +615,19 @@ def run_evaluate(payload: dict[str, Any]) -> dict[str, Any]:
         if bazi_chart and bazi_chart.get("input", {}).get("solar_date"):
             _, sm, sd = (int(x) for x in bazi_chart["input"]["solar_date"].split("-"))
             western_zodiac = compute_western_zodiac(sm, sd)
+
+        # 不論是否勾選「五格計入總分」，現實體檢預設都會算好五格與三才供前端清楚對照
+        if include_wuge and "wuge" in eval_res:
+            eval_res["wuge_preview"] = eval_res["wuge"]
+        else:
+            eval_data = get_eval_data()
+            kx_data = eval_data["kangxi"]
+            wuge_data = eval_data["wuge"]
+            s_infos = [name_evaluator.lookup_char(c, kx_data) for c in surname]
+            g_infos = [name_evaluator.lookup_char(c, kx_data) for c in given]
+            fav_wx = (bazi_chart.get("wuxing_analysis", {}).get("primary_favorable", []) if bazi_chart else []) or _split_list(payload.get("favorable"))
+            unfav_wx = (bazi_chart.get("wuxing_analysis", {}).get("unfavorable", []) if bazi_chart else []) or _split_list(payload.get("unfavorable"))
+            eval_res["wuge_preview"] = name_evaluator.compute_wuge(s_infos, g_infos, wuge_data, fav_wx, unfav_wx)
     else:
         # 創作軌道嚴格隔離八字與五格雜訊
         alignment = payload.get("alignment", "good")
@@ -1029,8 +1042,12 @@ def recommend_baby_names(payload: dict[str, Any]) -> dict[str, Any]:
             if len(raw_givens) >= 96:
                 break
 
-    # 逐一送進核心純 Python 評測引擎實算分數與避雷
+    # 逐一送進核心純 Python 評測引擎實算分數與避雷（不論有沒有勾，預設都會算五格供清楚顯示）
+    wuge_data = data["wuge"]
+    s_infos_cached = [name_evaluator.lookup_char(c, kx) for c in surname]
+
     approved: list[dict[str, Any]] = []
+    fallback_wuge_warn: list[dict[str, Any]] = []
     rejected_samples: list[dict[str, Any]] = []
     for given in raw_givens:
         ev = name_evaluator.evaluate_name(
@@ -1047,6 +1064,12 @@ def recommend_baby_names(payload: dict[str, Any]) -> dict[str, Any]:
         bz = ev.get("bazi_and_linkage", {})
         fam = ev.get("family_and_taboo", {})
         gp = ev.get("gender_profile", {})
+
+        # 不論是否勾選 include_wuge，都算出精簡五格三才供卡片呈現
+        wg = ev.get("wuge")
+        if wg is None:
+            g_infos_cur = [name_evaluator.lookup_char(c, kx) for c in given]
+            wg = name_evaluator.compute_wuge(s_infos_cached, g_infos_cur, wuge_data, favorable, unfavorable)
 
         hard_reasons: list[str] = []
         if bz.get("hard_reject_by_linkage"):
@@ -1079,12 +1102,40 @@ def recommend_baby_names(payload: dict[str, Any]) -> dict[str, Any]:
                 gloss_parts.append(f"「{ch}」家族指定字輩")
         meaning_str = "；".join(gloss_parts) + "。" if gloss_parts else "音韻平穩、結構端正。"
 
-        # 計算排序權重：實測總分為主，兼顧性別光譜貼合度與音律
+        # 五格精簡狀態標籤
+        wg_avail = bool(wg and wg.get("available"))
+        main_xiong = wg.get("main_xiong_grids", []) if wg_avail else []
+        sancai_combo = wg["sancai"]["combo"] if wg_avail else ""
+        sancai_pattern = wg["sancai"]["pattern"] if wg_avail else ""
+        if wg_avail:
+            wg_status = wg["status_tag"]
+            wg_level = "good" if not wg.get("xiong_grids") else ("ok" if not main_xiong else "warn")
+        else:
+            wg_status = ""
+            wg_level = "ok"
+
+        # 計算排序權重：實測總分為主，勾選五格時強優先主格全吉＋三才相生
         total_score = ev["summary"]["total_score"]
         fit_bonus = 2.0 if "契合" in (gp.get("fit_status") or "") else 0.0
-        sort_key = total_score + fit_bonus + ph.get("score", 0) * 0.15 + rng.uniform(0.0, 0.8)
+        wuge_rank_bonus = 0.0
+        if wg_avail:
+            if include_wuge:
+                if not wg.get("xiong_grids"):
+                    wuge_rank_bonus += 18.0
+                elif not main_xiong:
+                    wuge_rank_bonus += 10.0
+                else:
+                    wuge_rank_bonus -= 12.0 * len(main_xiong)
+                if "相生" in sancai_pattern or "比和" in sancai_pattern:
+                    wuge_rank_bonus += 4.0
+            else:
+                # 沒勾五格時仍給無主格凶的組合輕微加分，降低撞上多凶五格的機率
+                if not main_xiong:
+                    wuge_rank_bonus += 2.5
 
-        approved.append({
+        sort_key = total_score + fit_bonus + wuge_rank_bonus + ph.get("score", 0) * 0.15 + rng.uniform(0.0, 0.8)
+
+        entry = {
             "_sort_key": sort_key,
             "full_name": ev["full_name"],
             "surname": surname,
@@ -1106,12 +1157,26 @@ def recommend_baby_names(payload: dict[str, Any]) -> dict[str, Any]:
             "positives": ph.get("positives", []),
             "warnings": ph.get("warnings", []),
             "mouth_pressure_tests": ph.get("mouth_pressure_tests", []),
-            "wuge_summary": (
-                f"三才 {ev['wuge']['sancai']['combo']}（{ev['wuge']['sancai']['pattern']}）"
-                if ev.get("wuge") and ev["wuge"].get("available")
-                else None
-            ),
-        })
+            "wuge_badge": f"{wg_status}・{sancai_combo}" if wg_avail else None,
+            "wuge_level": wg_level,
+            "wuge_compact": wg.get("compact_line") if wg_avail else None,
+        }
+
+        # 勾選五格時，2 個以上主格為凶直接移出優先池並紀錄於過濾區
+        if include_wuge and wg_avail and len(main_xiong) >= 2:
+            if len(rejected_samples) < 3:
+                rejected_samples.append({
+                    "full_name": surname + given,
+                    "reason": f"五格{wg_status}",
+                })
+            fallback_wuge_warn.append(entry)
+        else:
+            approved.append(entry)
+
+    # 若勾選五格後候選太少（例如固定字輩鎖死），才從備選補齊
+    if len(approved) < count and fallback_wuge_warn:
+        fallback_wuge_warn.sort(key=lambda x: x["_sort_key"], reverse=True)
+        approved.extend(fallback_wuge_warn[: max(0, count - len(approved))])
 
     approved.sort(key=lambda x: x["_sort_key"], reverse=True)
 

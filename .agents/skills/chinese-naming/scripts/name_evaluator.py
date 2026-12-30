@@ -189,11 +189,13 @@ def compute_wuge(
         unfavorable,
     )
 
-    # 主格（人、地、外、總，不含天格姓氏固定值）吉凶統計
+    # 主格（人、地、總）與外格吉凶統計
     core_keys = ["人格", "地格", "外格", "總格"]
+    main_keys = ["人格", "地格", "總格"]
     ji_cnt = sum(1 for k in core_keys if grids[k]["luck"] == "吉")
     half_cnt = sum(1 for k in core_keys if grids[k]["luck"] == "半吉")
     xiong_keys = [k for k in core_keys if grids[k]["luck"] == "凶"]
+    main_xiong_keys = [k for k in main_keys if grids[k]["luck"] == "凶"]
 
     if ji_cnt == 4:
         wuge_score = 20
@@ -201,12 +203,26 @@ def compute_wuge(
         wuge_score = 17
     elif ji_cnt == 3 and xiong_keys == ["外格"]:
         wuge_score = 14
-    elif ji_cnt == 3:
-        wuge_score = 11
-    elif ji_cnt == 2:
-        wuge_score = 8
+    elif len(main_xiong_keys) == 0:
+        wuge_score = 13
+    elif len(main_xiong_keys) == 1 and ji_cnt >= 2:
+        wuge_score = 9
+    elif len(main_xiong_keys) == 1:
+        wuge_score = 6
+    elif len(main_xiong_keys) == 2:
+        wuge_score = 3
     else:
-        wuge_score = 5
+        wuge_score = 0
+
+    if not xiong_keys and half_cnt == 0:
+        status_tag = "五格全吉"
+    elif not main_xiong_keys:
+        status_tag = "主格無凶"
+    else:
+        bad_parts = "・".join(f"{k[0]}{grids[k]['number']}凶" for k in main_xiong_keys)
+        status_tag = f"主格含凶（{bad_parts}）"
+
+    compact_line = "｜".join(f"{k[0]}{grids[k]['number']}{grids[k]['luck']}" for k in ["天格", "人格", "地格", "外格", "總格"])
 
     return {
         "available": True,
@@ -216,7 +232,10 @@ def compute_wuge(
         "score": wuge_score,
         "max_score": 20,
         "xiong_grids": xiong_keys,
-        "note": "五格剖象法為 20 世紀初日本熊崎氏所創，僅作輔助參考，不應壓倒字義、音韻與八字核心。",
+        "main_xiong_grids": main_xiong_keys,
+        "status_tag": status_tag,
+        "compact_line": compact_line,
+        "note": "熊崎氏康熙筆畫系統（20 世紀現代輔助參考）。",
     }
 
 
@@ -927,6 +946,8 @@ def evaluate_name(
         wuge_incomplete = bool(include_wuge and (not wuge_res or not wuge_res.get("available")))
         if include_wuge and wuge_res and wuge_res.get("available"):
             # 八字30 + 聯動15 + 五格20 + 三才15 + 音韻字形10 + 避諱安全10 = 100
+            main_xiong_cnt = len(wuge_res.get("main_xiong_grids", []))
+            wuge_penalty = 14 if main_xiong_cnt >= 3 else (8 if main_xiong_cnt == 2 else 0)
             total_score = (
                 bazi_eval["wuxing_score"]
                 + bazi_eval["linkage_score"]
@@ -934,6 +955,7 @@ def evaluate_name(
                 + wuge_res["sancai"]["score"]
                 + phonetics["score"]
                 + round(safety_score * 10 / 15)
+                - wuge_penalty
             )
         else:
             # 預設（不依賴五格偽科學，強調八字＋聯動＋音韻字形＋避諱安全）：
@@ -954,6 +976,8 @@ def evaluate_name(
             notes_suffix = []
             if wuge_incomplete:
                 notes_suffix.append("不含五格：含未收錄字")
+            elif include_wuge and wuge_res and wuge_res.get("main_xiong_grids"):
+                notes_suffix.append(wuge_res["status_tag"])
             if family.get("soft_phonetic_notes"):
                 notes_suffix.append("含同音異調音近提醒")
             suffix_str = f"（{'；'.join(notes_suffix)}）" if notes_suffix else ""
