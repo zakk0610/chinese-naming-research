@@ -29,6 +29,7 @@ PY_BUNDLE_FILES = [
     ".agents/skills/chinese-naming/data/historical_figures_2000.json",
     ".agents/skills/chinese-naming/references/bazi_linkage_and_rules.md",
     ".agents/skills/chinese-naming/references/family_and_parents.md",
+    ".agents/skills/chinese-naming/references/gender_and_neutral_naming.md",
     ".agents/skills/chinese-naming/references/scoring_and_ethics.md",
     ".agents/skills/chinese-naming/references/classics_lexicon.md",
     ".agents/skills/chinese-naming/references/fiction_worldbuilding.md",

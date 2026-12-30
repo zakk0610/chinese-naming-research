@@ -328,6 +328,40 @@ class TestWebAPI(unittest.TestCase):
         self.assertEqual([c["full_name"] for c in d2["candidates"]], ["陳景行"])
         self.assertTrue(any(r["full_name"] == "陳明宇" and r["source"] == "script_guard" for r in d2["rejected"]))
 
+    def test_evaluate_da_zhong_tian_with_gender_and_bazi_luck_direction(self) -> None:
+        # 2026-05-18 為丙午年（陽年），男命應標示順行大運
+        status, data = server.handle_api_request(
+            "POST",
+            "/api/evaluate",
+            {},
+            {
+                "mode": "real",
+                "surname": "大",
+                "given": "中天",
+                "gender": "男",
+                "calendar_type": "solar",
+                "birth_date": "2026-05-18",
+                "birth_time": "14:30",
+                "longitude": 121.56,
+            },
+        )
+        self.assertEqual(status, 200)
+        self.assertEqual(data["full_name"], "大中天")
+        self.assertEqual(data["gender"], "男")
+        gp = data["gender_profile"]
+        self.assertEqual(gp["target_gender"], "男")
+        self.assertTrue(any("順行大運" in note for note in gp["metaphysics_notes"]))
+
+        # 提示詞預覽應同步載入性別命名光譜手冊
+        sp, dp = server.handle_api_request(
+            "POST",
+            "/api/prompt-preview",
+            {},
+            {"track": "real", "surname": "大", "gender": "中性", "story": "耐看"},
+        )
+        self.assertEqual(sp, 200)
+        self.assertIn("gender_and_neutral_naming.md", dp["loaded_references"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -434,6 +434,7 @@ def run_evaluate(payload: dict[str, Any]) -> dict[str, Any]:
     bazi_chart = None
     zodiac_card = None
     western_zodiac = None
+    gender = (payload.get("gender") or "中性").strip() or "中性"
     if mode == "real":
         bazi_chart = compute_bazi_from_payload(payload)
         include_wuge = bool(payload.get("include_wuge", False))
@@ -451,6 +452,7 @@ def run_evaluate(payload: dict[str, Any]) -> dict[str, Any]:
             zodiac_name=manual_zodiac,
             parents=(payload.get("parents") or "").strip() or None,
             generation_char=(payload.get("generation_char") or "").strip() or None,
+            gender=gender,
         )
         zodiac_card = build_chinese_zodiac_card(
             manual_zodiac,
@@ -472,6 +474,7 @@ def run_evaluate(payload: dict[str, Any]) -> dict[str, Any]:
             alignment=alignment,
             include_wuge=False,
             cast_names=_split_list(payload.get("cast_names")),
+            gender=gender,
         )
         eval_res["ai_cliche_alerts"] = detect_ai_fiction_cliche(surname, given)
 

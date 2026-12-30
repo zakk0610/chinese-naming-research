@@ -29,8 +29,8 @@ description: >-
 
 | 軌道 | 適用情境 | 必執行腳本 | 按需讀取參考檔（只讀命中者） |
 | :--- | :--- | :--- | :--- |
-| **軌道 A：現實生活取名／改名／測名** | 新生兒命名、個人改名、幫現有名字評測打分 | `scripts/calendar_bazi.py`<br>`scripts/name_evaluator.py --mode real` | `references/bazi_linkage_and_rules.md`<br>`references/family_and_parents.md`<br>`references/scoring_and_ethics.md`<br>*（需典故時）* `references/classics_lexicon.md`<br>*（問學派差異時）* `references/naming_systems.md` |
-| **軌道 B：小說／漫畫／遊戲創作取名** | 依個性與故事大綱取**好名或壞名**、名／字／號／小名／渾名、門派字輩、角色群體防撞 | `scripts/name_evaluator.py --mode fiction`<br>*（古裝考據時）* `scripts/history_query.py` | `references/fiction_worldbuilding.md`<br>*（查朝代慣例時）* `references/historical_patterns.md`<br>*（需典故時）* `references/classics_lexicon.md` |
+| **軌道 A：現實生活取名／改名／測名** | 新生兒命名、個人改名、幫現有名字評測打分 | `scripts/calendar_bazi.py`<br>`scripts/name_evaluator.py --mode real` | `references/bazi_linkage_and_rules.md`<br>`references/family_and_parents.md`<br>`references/gender_and_neutral_naming.md`<br>`references/scoring_and_ethics.md`<br>*（需典故時）* `references/classics_lexicon.md`<br>*（問學派差異時）* `references/naming_systems.md` |
+| **軌道 B：小說／漫畫／遊戲創作取名** | 依個性與故事大綱取**好名或壞名**、名／字／號／小名／渾名、門派字輩、角色群體防撞 | `scripts/name_evaluator.py --mode fiction`<br>*（古裝考據時）* `scripts/history_query.py` | `references/fiction_worldbuilding.md`<br>`references/gender_and_neutral_naming.md`<br>*（查朝代慣例時）* `references/historical_patterns.md`<br>*（需典故時）* `references/classics_lexicon.md` |
 | **軌道 C：歷史命名研究與典範檢索** | 查某朝代／典籍／哲學／女性之歷史人物命名範例 | `scripts/history_query.py` | `references/historical_patterns.md`<br>`references/naming_systems.md` |
 
 > **關鍵隔離規則**：進入 **軌道 B（創作）** 時，**預設不套用現代八字喜用、五格數理與生肖規則**（除非使用者明確指定角色生辰，或刻意要在現代／宋後設定中以八字凶象埋伏筆），避免八字術語干擾文學語感。
@@ -56,7 +56,7 @@ python3 scripts/calendar_bazi.py --solar YYYY-MM-DD --time HH:MM --lon 121.56
 ### Step 3：生成候選並強制跑腳本驗收
 依喜用神、命局必避地支（**直接淘汰命中者**）、父母意象融合、家族期許與典籍字庫擬定 8–12 組候選名，**逐一執行**：
 ```bash
-python3 scripts/name_evaluator.py --surname 姓 --given 名 --mode real --bazi-json /tmp/bazi_chart.json --parents "父名,母名" [--generation-char 字輩] [--wuge]
+python3 scripts/name_evaluator.py --surname 姓 --given 名 --mode real --gender 男|女|中性 --bazi-json /tmp/bazi_chart.json --parents "父名,母名" [--generation-char 字輩] [--wuge]
 ```
 - **跨方案用字多樣性與口語雙向覆檢**：精選 Top 5–6 方案之間，除姓氏與家族固定字輩外，單一用字原則上**不重複超過 2 次**（避免多組共用同一字或同音字湊數）；除依賴腳本諧音庫外，每組正選名皆須進行「姓＋名首字」與全名之國語／台語口語默唸覆檢，遇尷尬連讀立即移入淘汰區。
 
@@ -88,7 +88,7 @@ python3 scripts/history_query.py --dynasty 宋遼金元 --limit 10 --stats
 ### Step 3：聲學防撞與創作傾向驗收
 對候選名強制跑腳本（檢查三平三仄、同韻母／同聲母撞車、口語諧音、既有角色 `--cast` 防撞，並產出**嘴邊四句口語壓測**）：
 ```bash
-python3 scripts/name_evaluator.py --surname 姓 --given 名 --mode fiction --alignment good|bad|ironic|tragic|humble --cast "已有角色1,已有角色2"
+python3 scripts/name_evaluator.py --surname 姓 --given 名 --mode fiction --gender 男|女|中性 --alignment good|bad|ironic|tragic|humble --cast "已有角色1,已有角色2"
 ```
 - **跨候選去重與參數標示一致性**：精選候選間單一核心字不重複超過 2 次，**嚴禁僅更換姓氏湊數**；若正選區與淘汰區切換了 `--alignment` 參數，交付報告須明確標註該候選對應之 `--alignment` 模式，確保腳本評分可獨立重現驗證。
 

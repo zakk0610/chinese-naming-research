@@ -143,6 +143,33 @@ class TestNameEvaluator(unittest.TestCase):
         self.assertTrue(res_soft["family_and_taboo"]["passed"])
         self.assertTrue(len(res_soft["family_and_taboo"]["soft_phonetic_notes"]) > 0)
 
+    def test_gender_profile_spectrum_wuge_note_and_mouth_tests(self) -> None:
+        """驗證男／女／中性性別氣質光譜、五格現代性別觀與嘴邊四句稱謂調整。"""
+        # 1. 顯性陽剛名（男）
+        res_m = ne.evaluate_name("趙", "剛威", mode="real", gender="男")
+        self.assertEqual(res_m["gender"], "男")
+        self.assertGreaterEqual(res_m["gender_profile"]["spectrum_score"], 30)
+        self.assertTrue(any("先生" in line for line in res_m["phonetics_and_form"]["mouth_pressure_tests"]))
+
+        # 2. 顯性陰柔名（女）
+        res_f = ne.evaluate_name("林", "婉婷", mode="real", gender="女")
+        self.assertEqual(res_f["gender"], "女")
+        self.assertLessEqual(res_f["gender_profile"]["spectrum_score"], -30)
+        self.assertTrue(any("小姐" in line for line in res_f["phonetics_and_form"]["mouth_pressure_tests"]))
+
+        # 3. 中性雅名（中性）
+        res_n = ne.evaluate_name("周", "書禾", mode="real", gender="中性")
+        self.assertEqual(res_n["gender"], "中性")
+        self.assertGreaterEqual(res_n["gender_profile"]["spectrum_score"], -15)
+        self.assertLessEqual(res_n["gender_profile"]["spectrum_score"], 15)
+        self.assertEqual(res_n["gender_profile"]["fit_status"], "契合")
+
+        # 4. 五格 29 數帶 gender_note（陳清遠地格 29）應以現代性別觀輸出
+        res_wg = ne.evaluate_name("陳", "清遠", mode="real", gender="女", include_wuge=True)
+        self.assertTrue(
+            any("五格現代性別觀" in n and "29" in n for n in res_wg["gender_profile"]["metaphysics_notes"])
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

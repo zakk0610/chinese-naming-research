@@ -43,7 +43,7 @@
         </div>
         <div class="quick-pills">
           <span class="pill-label">快速試用：</span>
-          <button class="pill-btn" type="button" data-eval-preset="real_good">陳景行（現實＋八字）</button>
+          <button class="pill-btn" type="button" data-eval-preset="real_good">大中天（現實＋八字）</button>
           <button class="pill-btn" type="button" data-eval-preset="real_trap">魏生（諧音測試）</button>
           <button class="pill-btn" type="button" data-eval-preset="fiction_villain">謝孤煞（創作反派）</button>
         </div>
@@ -57,14 +57,22 @@
           </div>
           <input type="hidden" id="eval-mode" value="real" />
 
-          <div class="field-row two-col">
+          <div class="field-row three-col">
             <label class="field">
               <span>姓氏 <em class="req">*</em></span>
-              <input type="text" id="eval-surname" placeholder="如：陳、歐陽" maxlength="4" required />
+              <input type="text" id="eval-surname" placeholder="如：大、陳、歐陽" maxlength="4" required />
             </label>
             <label class="field">
               <span>名字 <em class="req">*</em></span>
-              <input type="text" id="eval-given" placeholder="如：景行" maxlength="4" required />
+              <input type="text" id="eval-given" placeholder="如：中天、景行" maxlength="4" required />
+            </label>
+            <label class="field">
+              <span>性別（氣質與稱謂）</span>
+              <select id="eval-gender">
+                <option value="中性">中性／皆可</option>
+                <option value="男">男</option>
+                <option value="女">女</option>
+              </select>
             </label>
           </div>
 
@@ -95,13 +103,7 @@
               </label>
             </div>
 
-            <div class="section-divider">選填：只看生肖、父母避諱與家族字輩</div>
-            <label class="field">
-              <span>只看生肖（沒填生日時適用；填生日會自動以立春生肖為準）</span>
-              <select id="eval-zodiac">
-                <option value="">不指定（或由出生日期自動推算）</option>
-              </select>
-            </label>
+            <div class="section-divider">選填：父母避諱與家族字輩</div>
             <div class="field-row two-col">
               <label class="field">
                 <span>父母或長輩姓名（逗號分隔）</span>
@@ -148,7 +150,7 @@
           <div class="card empty-state">
             <div class="empty-seal">試評</div>
             <h3>輸入名字，立刻看完整體檢報告</h3>
-            <p>會直接執行本機純 Python 引擎，列出康熙筆畫、五行部首、平仄起伏、國台語諧音提醒、八字地支聯動，並產生四句口語台詞讓你點一下直接唸出來聽。</p>
+            <p>會直接執行本機純 Python 引擎，列出康熙筆畫、五行部首、性別氣質光譜（男／女／中性）、平仄起伏、國台語諧音提醒、八字地支聯動，並產生四句依性別調整的口語台詞讓你點一下直接唸出來聽。</p>
           </div>
         </div>
       </div>

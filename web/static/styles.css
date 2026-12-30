@@ -748,6 +748,74 @@ textarea {
   margin-bottom: 8px;
 }
 
+/* Gender spectrum card */
+.gender-spectrum-wrap {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.gender-spectrum-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.gender-spectrum-track {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #F6D5DA 0%, #E7E5DF 50%, #D4E4F4 100%);
+  border: 1px solid var(--border-strong);
+}
+
+.gender-spectrum-mid {
+  position: absolute;
+  left: 50%;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  background: rgba(28, 25, 23, 0.25);
+  transform: translateX(-50%);
+}
+
+.gender-spectrum-pin {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--seal-red);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
+  transform: translate(-50%, -50%);
+}
+
+.gender-spectrum-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.gender-pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.gender-tag-m { background: #DBEAFE; color: #1E40AF; }
+.gender-tag-f { background: #FCE7F3; color: #9D174D; }
+.gender-tag-n { background: #E6F4EA; color: #166534; }
+
 @media (max-width: 640px) {
   .zodiac-split {
     grid-template-columns: 1fr;

@@ -309,7 +309,6 @@ async function initApp() {
 
     const cz = health.chinese_zodiacs || [];
     const wz = health.western_zodiacs || [];
-    populateSelect("eval-zodiac", cz, (z) => z, (z) => `屬${z}`);
     populateSelect("story-real-zodiac", cz, (z) => z, (z) => `屬${z}`);
     populateSelect("story-real-astro", wz, (a) => a.name, (a) => `${a.name}（${a.element}｜${a.date_range}）`);
     populateSelect("story-fic-astro", wz, (a) => a.name, (a) => `${a.name}（${a.element}）`);
@@ -362,12 +361,13 @@ function bindEvaluateForm() {
   const presets = {
     real_good: () => {
       setEvalMode("real");
-      document.getElementById("eval-surname").value = "陳";
-      document.getElementById("eval-given").value = "景行";
+      document.getElementById("eval-surname").value = "大";
+      document.getElementById("eval-given").value = "中天";
+      document.getElementById("eval-gender").value = "男";
       document.getElementById("eval-cal-type").value = "solar";
       document.getElementById("eval-birth-date").value = "2026-05-18";
       document.getElementById("eval-birth-time").value = "14:30";
-      document.getElementById("eval-parents").value = "陳志明,林雅婷";
+      document.getElementById("eval-parents").value = "";
       document.getElementById("eval-gen-char").value = "";
       document.getElementById("eval-wuge").checked = false;
     },
@@ -375,6 +375,7 @@ function bindEvaluateForm() {
       setEvalMode("real");
       document.getElementById("eval-surname").value = "魏";
       document.getElementById("eval-given").value = "生";
+      document.getElementById("eval-gender").value = "中性";
       document.getElementById("eval-birth-date").value = "";
       document.getElementById("eval-birth-time").value = "";
       document.getElementById("eval-parents").value = "";
@@ -384,6 +385,7 @@ function bindEvaluateForm() {
       setEvalMode("fiction");
       document.getElementById("eval-surname").value = "謝";
       document.getElementById("eval-given").value = "孤煞";
+      document.getElementById("eval-gender").value = "男";
       document.getElementById("eval-alignment").value = "bad";
       document.getElementById("eval-cast").value = "沈孤雲,顧清安";
     },
@@ -407,6 +409,7 @@ function bindEvaluateForm() {
       mode,
       surname: document.getElementById("eval-surname").value.trim(),
       given: document.getElementById("eval-given").value.trim(),
+      gender: document.getElementById("eval-gender").value || "中性",
     };
     if (mode === "real") {
       payload.calendar_type = document.getElementById("eval-cal-type").value;
@@ -415,7 +418,6 @@ function bindEvaluateForm() {
       payload.longitude = parseFloat(document.getElementById("eval-lon").value || "121.56");
       payload.parents = document.getElementById("eval-parents").value.trim();
       payload.generation_char = document.getElementById("eval-gen-char").value.trim();
-      payload.zodiac = document.getElementById("eval-zodiac").value;
       payload.include_wuge = document.getElementById("eval-wuge").checked;
     } else {
       payload.alignment = document.getElementById("eval-alignment").value;
@@ -567,7 +569,7 @@ function renderEvaluateResult(res, container) {
     if (res.wuge) {
       if (res.wuge.available) {
         const rows = Object.entries(res.wuge.grids).map(([k, v]) =>
-          `<tr><td>${escapeHtml(k)}</td><td>${v.number}（${escapeHtml(v.element)}）</td><td>${escapeHtml(v.luck)}</td><td>${escapeHtml(v.title)}</td></tr>`
+          `<tr><td>${escapeHtml(k)}</td><td>${v.number}（${escapeHtml(v.element)}）</td><td>${escapeHtml(v.luck)}</td><td>${escapeHtml(v.title)}${v.gender_note ? `<div class="form-hint" style="margin-top:2px;">現代性別觀：${escapeHtml(v.gender_note)}</div>` : ""}</td></tr>`
         ).join("");
         wugeHtml = `
           <div style="margin-top:16px;">
@@ -607,6 +609,51 @@ function renderEvaluateResult(res, container) {
       <button type="button" class="speak-btn" data-speak-idx="${idx}">試唸這句</button>
     </div>
   `).join("");
+
+  // 性別氣質光譜分析卡片（男／女／中性）
+  let genderCardHtml = "";
+  if (res.gender_profile) {
+    const gp = res.gender_profile;
+    const pct = Math.max(4, Math.min(96, Math.round((gp.spectrum_score + 100) / 2)));
+    const charChips = (gp.char_breakdown || []).map((cb) => {
+      const cls = cb.tendency === "偏男" ? "gender-tag-m" : cb.tendency === "偏女" ? "gender-tag-f" : "gender-tag-n";
+      return `<li><span class="gender-pill ${cls}">${escapeHtml(cb.char)}・${escapeHtml(cb.tendency)}</span> ${escapeHtml(cb.reason)}</li>`;
+    }).join("");
+    const extraNotes = [
+      ...(gp.suggestions || []).map((s) => `<li class="alert-warn">調整建議：${escapeHtml(s)}</li>`),
+      ...(gp.metaphysics_notes || []).map((m) => `<li>${escapeHtml(m)}</li>`),
+    ].join("");
+
+    genderCardHtml = `
+      <div class="card gender-card">
+        <h4 class="block-title">
+          <span>性別氣質光譜（目標：${escapeHtml(gp.target_gender)}）</span>
+          <span class="tag">${escapeHtml(gp.fit_status)}</span>
+        </h4>
+        <div class="gender-spectrum-wrap">
+          <div class="gender-spectrum-head">
+            <strong>${escapeHtml(gp.spectrum_label)}</strong>
+            <span class="form-hint">光譜指標 ${gp.spectrum_score > 0 ? `+${gp.spectrum_score}` : gp.spectrum_score}</span>
+          </div>
+          <div class="gender-spectrum-track" aria-label="性別氣質光譜">
+            <span class="gender-spectrum-mid"></span>
+            <span class="gender-spectrum-pin" style="left:${pct}%;"></span>
+          </div>
+          <div class="gender-spectrum-axis">
+            <span>偏陰柔（女）</span>
+            <span>中性平衡</span>
+            <span>偏陽剛（男）</span>
+          </div>
+        </div>
+        <p style="margin:10px 0 8px;font-size:14px;">${escapeHtml(gp.alignment_summary)}</p>
+        <ul class="bullet-list">
+          <li><strong>尾字聲調聽感：</strong>${escapeHtml(gp.phonetic_note)}</li>
+          ${charChips}
+          ${extraNotes}
+        </ul>
+        <p class="form-hint" style="margin-top:8px;">${escapeHtml(gp.ethics_note)}</p>
+      </div>`;
+  }
 
   // 歷史回聲
   const echoes = res.history_echoes || [];
@@ -654,6 +701,7 @@ function renderEvaluateResult(res, container) {
       <ul class="bullet-list">${alertItems.join("") || "<li>未發現明顯諧音或避諱地雷。</li>"}</ul>
     </div>
 
+    ${genderCardHtml}
     ${modeCardHtml}
     ${historyHtml}
   `;

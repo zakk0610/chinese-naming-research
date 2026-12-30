@@ -43,12 +43,14 @@ SPEAK_HUMAN_STYLE_RULES = """
 REAL_TRACK_REFERENCES = [
     "bazi_linkage_and_rules.md",
     "family_and_parents.md",
+    "gender_and_neutral_naming.md",
     "scoring_and_ethics.md",
     "classics_lexicon.md",
 ]
 
 FICTION_TRACK_REFERENCES = [
     "fiction_worldbuilding.md",
+    "gender_and_neutral_naming.md",
     "classics_lexicon.md",
 ]
 
@@ -479,6 +481,7 @@ def verify_and_partition_candidates(
             "mode": "real" if track == "real" else "fiction",
             "surname": surname,
             "given": given,
+            "gender": payload.get("gender") or "中性",
         }
 
         if track == "real":
