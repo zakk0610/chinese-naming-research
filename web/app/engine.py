@@ -7,7 +7,9 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
+import random
 import sys
 from collections import Counter
 from functools import lru_cache
@@ -64,6 +66,157 @@ CITY_PRESETS = [
 ]
 
 CHINESE_ZODIACS = ["鼠", "牛", "虎", "兔", "龍", "蛇", "馬", "羊", "猴", "雞", "狗", "豬"]
+
+BABY_NAME_STYLES = ["全部", "自然山水", "書香典籍", "溫潤現代", "沉穩大器"]
+
+# 精選跨齡耐久寶寶取名字池（全數 135 字皆核對收錄於康熙字典，橫跨五行、男／女／中性與四大風格）
+BABY_CHAR_POOL: list[tuple[str, str, str, str]] = [
+    # 木
+    ("林", "中性", "自然山水", "雙木成林，生機繁茂"),
+    ("松", "男", "自然山水", "青松蒼勁，堅定長青"),
+    ("柏", "男", "自然山水", "松柏後凋，沉穩耐寒"),
+    ("竹", "中性", "自然山水", "虛心有節，清雅挺拔"),
+    ("禾", "中性", "自然山水", "嘉禾豐年，溫潤踏實"),
+    ("若", "中性", "溫潤現代", "若水若蘭，從容留白"),
+    ("芷", "女", "溫潤現代", "香草白芷，清芬高潔"),
+    ("茗", "女", "溫潤現代", "清茶雅韻，淡泊明志"),
+    ("杉", "中性", "自然山水", "挺拔清秀，自然舒展"),
+    ("楓", "中性", "自然山水", "秋楓清朗，色彩明麗"),
+    ("森", "男", "自然山水", "眾木成森，開闊豐厚"),
+    ("楷", "男", "書香典籍", "端正楷模，立身有度"),
+    ("敬", "男", "書香典籍", "謹慎恭敬，端方守禮"),
+    ("啟", "男", "書香典籍", "啟明開新，思路通達"),
+    ("嘉", "中性", "溫潤現代", "美好嘉許，溫和得體"),
+    ("寬", "男", "沉穩大器", "寬厚容人，氣度舒展"),
+    ("謙", "中性", "書香典籍", "謙沖自牧，溫潤有禮"),
+    ("筠", "女", "自然山水", "竹青堅韌，清雅有骨"),
+    ("棠", "女", "自然山水", "海棠明潤，雅而不俗"),
+    ("桐", "中性", "自然山水", "梧桐棲鳳，清朗舒展"),
+    ("言", "中性", "書香典籍", "知言明理，清朗坦誠"),
+    ("可", "中性", "溫潤現代", "溫和合宜，簡潔輕快"),
+    ("芝", "女", "自然山水", "蘭芝清雅，芳華內斂"),
+    ("芸", "女", "書香典籍", "芸香書卷，靜雅細膩"),
+    ("景", "中性", "書香典籍", "光明闊大，景行仰止"),
+    ("榮", "男", "沉穩大器", "欣欣向榮，格局開闊"),
+    ("蔚", "中性", "自然山水", "草木蔚然，文采豐盛"),
+    ("原", "中性", "自然山水", "開闊平原，本真坦蕩"),
+    ("毅", "男", "沉穩大器", "弘毅果敢，堅忍能扛"),
+    # 火
+    ("明", "中性", "書香典籍", "明朗通透，心智澄澈"),
+    ("昭", "中性", "書香典籍", "光明昭著，氣度清朗"),
+    ("朗", "男", "自然山水", "開朗爽利，聲形敞亮"),
+    ("昀", "中性", "自然山水", "日光溫潤，柔和明亮"),
+    ("昕", "中性", "自然山水", "黎明初光，清新朝氣"),
+    ("晴", "女", "自然山水", "天光晴朗，明快柔和"),
+    ("晨", "中性", "自然山水", "清晨初曉，生機盎然"),
+    ("映", "中性", "自然山水", "光影相映，靈動有致"),
+    ("光", "中性", "沉穩大器", "光風霽月，磊落敞亮"),
+    ("暖", "女", "溫潤現代", "溫煦和暖，親切舒心"),
+    ("曦", "中性", "自然山水", "晨曦微光，開闊明淨"),
+    ("智", "男", "書香典籍", "明智通達，思慮清晰"),
+    ("哲", "男", "書香典籍", "明哲保身，學養深厚"),
+    ("志", "男", "沉穩大器", "立志篤行，方向明確"),
+    ("德", "男", "書香典籍", "厚德載物，端方穩重"),
+    ("禮", "中性", "書香典籍", "溫文有禮，進退得宜"),
+    ("泰", "男", "沉穩大器", "安泰平順，氣象穩健"),
+    ("寧", "中性", "溫潤現代", "安寧靜好，內心篤定"),
+    ("達", "男", "書香典籍", "通達明理，格局開闊"),
+    ("暢", "中性", "自然山水", "舒暢明快，自在開朗"),
+    ("耀", "男", "沉穩大器", "光耀明朗，氣場開展"),
+    ("恬", "女", "溫潤現代", "恬靜安適，溫柔不膩"),
+    ("樂", "中性", "溫潤現代", "喜樂自在，心胸開闊"),
+    ("知", "中性", "書香典籍", "知行合一，清明敏銳"),
+    ("致", "中性", "書香典籍", "致遠專注，細膩有度"),
+    ("丹", "女", "溫潤現代", "丹心明麗，典雅大方"),
+    ("南", "中性", "自然山水", "薰風南來，開闊溫暖"),
+    # 土
+    ("安", "中性", "溫潤現代", "平安篤定，歷久彌新"),
+    ("衡", "中性", "書香典籍", "權衡中正，冷靜有度"),
+    ("遠", "中性", "書香典籍", "致遠開闊，志趣長遠"),
+    ("岳", "男", "沉穩大器", "山岳沉穩，厚重可靠"),
+    ("嵐", "中性", "自然山水", "山嵐雲氣，清逸靈動"),
+    ("允", "中性", "溫潤現代", "誠信允當，溫潤克制"),
+    ("維", "男", "沉穩大器", "思維周密，穩健支撐"),
+    ("均", "中性", "沉穩大器", "均衡平穩，端正調和"),
+    ("培", "男", "沉穩大器", "厚積栽培，根基扎實"),
+    ("予", "中性", "溫潤現代", "給予從容，留白輕盈"),
+    ("亦", "中性", "溫潤現代", "從容舒展，百搭耐看"),
+    ("悠", "女", "溫潤現代", "悠然從容，韻味長久"),
+    ("婉", "女", "溫潤現代", "溫婉有致，柔而不弱"),
+    ("怡", "女", "溫潤現代", "怡然自得，和悅親切"),
+    ("音", "女", "書香典籍", "清音雅韻，溫潤書卷"),
+    ("羽", "中性", "自然山水", "輕盈舒展，自由灑脫"),
+    ("恩", "中性", "溫潤現代", "懷恩溫厚，親切平和"),
+    ("祐", "男", "沉穩大器", "安穩護持，踏實吉祥"),
+    ("容", "女", "溫潤現代", "從容大度，溫雅包容"),
+    ("屹", "男", "沉穩大器", "屹立不移，沉穩堅定"),
+    ("山", "男", "自然山水", "青山靜定，大氣樸實"),
+    ("岩", "男", "自然山水", "堅岩穩重，骨氣分明"),
+    ("韻", "女", "書香典籍", "氣韻生動，雅致耐聽"),
+    ("依", "女", "溫潤現代", "溫潤可親，柔美自然"),
+    ("宛", "女", "溫潤現代", "宛若清風，雅緻含蓄"),
+    # 金
+    ("書", "中性", "書香典籍", "書卷清氣，跨齡耐看"),
+    ("舒", "中性", "溫潤現代", "舒展從容，不疾不徐"),
+    ("修", "中性", "書香典籍", "修身立德，清雅有度"),
+    ("承", "中性", "沉穩大器", "承先啟後，穩重擔當"),
+    ("成", "男", "沉穩大器", "玉成其事，踏實有成"),
+    ("誠", "男", "沉穩大器", "誠摯篤實，信守承諾"),
+    ("正", "男", "沉穩大器", "端方正直，大氣坦蕩"),
+    ("靖", "中性", "沉穩大器", "安靖平穩，沉靜有威"),
+    ("然", "中性", "溫潤現代", "自然泰然，收尾雅致"),
+    ("素", "女", "溫潤現代", "素雅純淨，不落俗套"),
+    ("初", "中性", "溫潤現代", "初心澄明，清新俐落"),
+    ("川", "中性", "自然山水", "山川開闊，行止流暢"),
+    ("舟", "中性", "自然山水", "輕舟行遠，自在開朗"),
+    ("思", "中性", "書香典籍", "慎思明辨，細膩有深"),
+    ("詞", "女", "書香典籍", "清詞雅意，文采溫潤"),
+    ("詩", "女", "書香典籍", "詩意清朗，書香自然"),
+    ("悅", "女", "溫潤現代", "和悅舒心，明朗大方"),
+    ("瑜", "女", "書香典籍", "美玉無瑕，溫潤亮澤"),
+    ("瑾", "女", "書香典籍", "懷瑾握瑜，清貴典雅"),
+    ("珩", "中性", "書香典籍", "佩玉有節，清雅罕撞"),
+    ("瑤", "女", "溫潤現代", "瓊瑤溫潤，清亮優雅"),
+    ("錦", "中性", "沉穩大器", "前程似錦，華美有度"),
+    ("峻", "男", "沉穩大器", "山峻氣清，挺拔俐落"),
+    ("信", "男", "書香典籍", "守信篤行，平正踏實"),
+    ("鈞", "男", "沉穩大器", "千鈞穩重，格局端正"),
+    ("銘", "男", "沉穩大器", "銘記初衷，深沉穩健"),
+    ("齊", "男", "書香典籍", "見賢思齊，端方有序"),
+    ("白", "中性", "自然山水", "清白朗闊，留白高級"),
+    # 水
+    ("清", "中性", "自然山水", "清澈雅正，跨代耐久"),
+    ("澄", "中性", "自然山水", "澄明透亮，心境清朗"),
+    ("溪", "中性", "自然山水", "清溪流韻，靈動自然"),
+    ("潤", "中性", "溫潤現代", "溫潤如玉，平和圓融"),
+    ("澤", "男", "自然山水", "潤澤寬厚，格局大氣"),
+    ("涵", "中性", "溫潤現代", "涵養深厚，包容溫潤"),
+    ("霖", "男", "自然山水", "甘霖潤物，豐沛大器"),
+    ("和", "中性", "溫潤現代", "溫和致中，圓融耐看"),
+    ("平", "中性", "沉穩大器", "平和端正，安穩長遠"),
+    ("行", "男", "書香典籍", "景行行止，務實篤行"),
+    ("文", "中性", "書香典籍", "文質彬彬，雅正耐久"),
+    ("博", "男", "書香典籍", "博學開闊，見識深廣"),
+    ("弘", "男", "沉穩大器", "弘大開展，志氣穩健"),
+    ("希", "中性", "溫潤現代", "希望清朗，輕盈耐看"),
+    ("徽", "女", "書香典籍", "徽音清美，典雅大氣"),
+    ("敏", "中性", "書香典籍", "敏銳明達，俐落幹練"),
+    ("慧", "女", "書香典籍", "清慧明理，溫雅大方"),
+    ("雲", "中性", "自然山水", "行雲自在，開闊飄逸"),
+    ("霏", "女", "自然山水", "雨雪霏霏，輕盈靈動"),
+    ("微", "女", "溫潤現代", "細膩入微，清雅含蓄"),
+    ("沛", "中性", "自然山水", "充沛明朗，生機飽滿"),
+    ("泉", "中性", "自然山水", "清泉活水，澄澈長流"),
+    ("恆", "男", "沉穩大器", "持之以恆，沉穩長久"),
+    ("方", "男", "沉穩大器", "端方有節，格局清正"),
+    ("凡", "中性", "溫潤現代", "平淡見真，清爽俐落"),
+    ("慕", "女", "溫潤現代", "心懷仰慕，溫柔雅致"),
+]
+
+BABY_CHAR_META: dict[str, dict[str, str]] = {
+    ch: {"gender": g, "style": st, "gloss": gl}
+    for ch, g, st, gl in BABY_CHAR_POOL
+}
 
 # 允許使用星座人設標籤的非古裝時代（古裝朝代強制忽略以防穿幫）
 ASTROLOGY_ALLOWED_ERAS = {"現代都市", "仙俠奇幻", "民國"}
@@ -663,4 +816,336 @@ def run_cast_check(raw_names: list[str]) -> dict[str, Any]:
         "collisions": collisions,
         "group_notes": group_notes,
         "members": members,
+    }
+
+
+def recommend_baby_names(payload: dict[str, Any]) -> dict[str, Any]:
+    """純 Python 免金鑰寶寶批量取名推薦引擎（依八字喜用、性別光譜、避諱、音韻與風格即時產出精選名單）。"""
+    surname = (payload.get("surname") or "").strip()
+    if not surname:
+        raise ValueError("請先填寫寶寶姓氏。")
+
+    gender = name_evaluator.normalize_gender(payload.get("gender"))
+    length_pref = (payload.get("name_length_pref") or "雙名").strip()
+    is_single = length_pref == "單名"
+    style = (payload.get("style") or "全部").strip()
+    if style not in BABY_NAME_STYLES:
+        style = "全部"
+    include_wuge = bool(payload.get("include_wuge", False))
+    exclude_trendy = bool(payload.get("exclude_trendy", True))
+    count = max(4, min(20, int(payload.get("count", 12) or 12)))
+    batch_seed = int(payload.get("batch_seed", 0) or 0)
+
+    parents_str = (payload.get("parents") or "").strip() or None
+    generation_char = (payload.get("generation_char") or "").strip() or None
+    if generation_char and len(generation_char) > 1:
+        generation_char = generation_char[0]
+    generation_pos = (payload.get("generation_pos") or "first").strip()
+    if generation_pos not in ("first", "second"):
+        generation_pos = "first"
+
+    avoid_chars_raw = (payload.get("avoid_chars") or "").strip()
+    user_avoid_chars = {
+        ch for ch in avoid_chars_raw
+        if "\u4e00" <= ch <= "\u9fff"
+    }
+
+    bazi_chart = compute_bazi_from_payload(payload)
+    zodiac_card = build_chinese_zodiac_card(None, bazi_chart, []) if bazi_chart else None
+    western_zodiac = None
+    if bazi_chart and bazi_chart.get("input", {}).get("solar_date"):
+        _, sm, sd = (int(x) for x in bazi_chart["input"]["solar_date"].split("-"))
+        western_zodiac = compute_western_zodiac(sm, sd)
+
+    data = get_eval_data()
+    kx = data["kangxi"]
+    taboo = data["taboo"]
+    zodiac_data = data["zodiac"]
+
+    favorable: list[str] = []
+    unfavorable: list[str] = []
+    avoid_branches: list[str] = []
+    if bazi_chart:
+        wx_a = bazi_chart.get("wuxing_analysis", {})
+        lk_a = bazi_chart.get("branch_linkage", {})
+        favorable = list(wx_a.get("primary_favorable", []))
+        unfavorable = list(wx_a.get("unfavorable", []))
+        avoid_branches = [x["branch"] for x in lk_a.get("must_avoid_branches", [])]
+
+    # 解析長輩名之避諱字與同音同調
+    parent_forbidden_chars: set[str] = set()
+    parent_forbidden_py_tones: set[tuple[str, int]] = set()
+    if parents_str:
+        for pname in _split_list(parents_str):
+            pgiven = name_evaluator.split_full_name_given(pname)
+            for pch in pgiven:
+                parent_forbidden_chars.add(pch)
+                pinfo = name_evaluator.lookup_char(pch, kx)
+                if pinfo:
+                    parent_forbidden_py_tones.add((pinfo["py"], pinfo["tone"]))
+
+    # 姓氏首字諧音禁音表
+    surname_rule = taboo.get("surname_trap_rules", {}).get(surname)
+    surname_avoid_py = set(surname_rule.get("avoid_pinyin", [])) if surname_rule else set()
+
+    # 高重名爆款字池
+    trendy_data = taboo.get("trendy_overused", {})
+    trendy_chars = set(trendy_data.get("male_chars", [])) | set(trendy_data.get("female_chars", []))
+    cliche_pairs = set(trendy_data.get("top_cliche_pairs", []))
+
+    # 必避地支字根與強部首
+    branch_roots = zodiac_data.get("branch_root_chars", {})
+    branch_rads = zodiac_data.get("branch_strict_radicals", {})
+    avoid_root_chars: set[str] = set()
+    avoid_strict_rads: set[str] = set()
+    for br in avoid_branches:
+        avoid_root_chars.update(branch_roots.get(br, []))
+        avoid_strict_rads.update(branch_rads.get(br, []))
+
+    # 計算穩定隨機源（相同條件＋batch_seed 結果一致；按「換一批」時 batch_seed+1 產生新組合）
+    seed_key = f"{surname}|{gender}|{length_pref}|{style}|{payload.get('birth_date','')}|{payload.get('birth_time','')}|{parents_str or ''}|{generation_char or ''}|{batch_seed}"
+    rng = random.Random(int(hashlib.sha256(seed_key.encode("utf-8")).hexdigest()[:12], 16))
+
+    # 篩選與預評候選單字池
+    scored_chars: list[tuple[float, str, dict[str, Any], dict[str, str]]] = []
+    for ch, ch_gender, ch_style, gloss in BABY_CHAR_POOL:
+        if ch in user_avoid_chars or ch in parent_forbidden_chars or ch in surname:
+            continue
+        info = name_evaluator.lookup_char(ch, kx)
+        if not info:
+            continue
+        if (info["py"], info["tone"]) in parent_forbidden_py_tones:
+            continue
+        if ch in avoid_root_chars or info["rad"] in avoid_strict_rads:
+            continue
+        if exclude_trendy and ch in trendy_chars:
+            continue
+        # 性別過濾
+        if gender == "中性" and ch_gender != "中性":
+            continue
+        if gender == "男" and ch_gender == "女":
+            continue
+        if gender == "女" and ch_gender == "男":
+            continue
+
+        prio = 0.0
+        if favorable:
+            if info["wx"] in favorable:
+                prio += 32.0
+                if name_evaluator.STRONG_RADICAL_WX.get(info["rad"]) == info["wx"]:
+                    prio += 6.0
+            elif info["wx"] in unfavorable:
+                prio -= 24.0
+            else:
+                prio += 10.0
+        if style != "全部":
+            prio += 18.0 if ch_style == style else 0.0
+        if gender == "男":
+            prio += 6.0 if ch_gender == "男" else 4.0
+        elif gender == "女":
+            prio += 6.0 if ch_gender == "女" else 4.0
+        else:
+            prio += 6.0
+        # 輕微輪換擾動讓「換一批」能換出多元高分組合
+        prio += rng.uniform(0.0, 9.5)
+        scored_chars.append((prio, ch, info, {"gender": ch_gender, "style": ch_style, "gloss": gloss}))
+
+    # 若使用者條件過嚴（如排掉太多字），放寬 exclude_trendy 再補一次
+    if len(scored_chars) < 16 and exclude_trendy:
+        existing = {x[1] for x in scored_chars}
+        for ch, ch_gender, ch_style, gloss in BABY_CHAR_POOL:
+            if ch in existing or ch in user_avoid_chars or ch in parent_forbidden_chars or ch in surname:
+                continue
+            info = name_evaluator.lookup_char(ch, kx)
+            if not info or (info["py"], info["tone"]) in parent_forbidden_py_tones:
+                continue
+            if ch in avoid_root_chars or info["rad"] in avoid_strict_rads:
+                continue
+            if gender == "中性" and ch_gender != "中性":
+                continue
+            if gender == "男" and ch_gender == "女":
+                continue
+            if gender == "女" and ch_gender == "男":
+                continue
+            scored_chars.append((rng.uniform(0.0, 5.0), ch, info, {"gender": ch_gender, "style": ch_style, "gloss": gloss}))
+
+    scored_chars.sort(key=lambda x: x[0], reverse=True)
+
+    # 組裝候選名單（單名或雙名）
+    raw_givens: list[str] = []
+    seen_givens: set[str] = set()
+
+    if is_single:
+        for _, ch, info, _ in scored_chars[:45]:
+            if info["py"] in surname_avoid_py:
+                continue
+            if ch not in seen_givens:
+                seen_givens.add(ch)
+                raw_givens.append(ch)
+    elif generation_char:
+        for _, ch, info, _ in scored_chars[:60]:
+            if ch == generation_char:
+                continue
+            given = (generation_char + ch) if generation_pos == "first" else (ch + generation_char)
+            if given in cliche_pairs or given in seen_givens:
+                continue
+            if generation_pos == "second" and info["py"] in surname_avoid_py:
+                continue
+            seen_givens.add(given)
+            raw_givens.append(given)
+    else:
+        top_first = [x for x in scored_chars[:30] if x[2]["py"] not in surname_avoid_py]
+        top_second = scored_chars[:30]
+        pair_candidates: list[tuple[float, str]] = []
+        for p1, c1, inf1, _ in top_first:
+            for p2, c2, inf2, _ in top_second:
+                if c1 == c2:
+                    continue
+                if inf1["py"] == inf2["py"]:
+                    continue
+                given = c1 + c2
+                if given in cliche_pairs:
+                    continue
+                pair_score = p1 + p2
+                # 偏好聲調起伏、不同聲母與不同韻母
+                if inf1["tone"] != inf2["tone"]:
+                    pair_score += 5.0
+                if inf1["init"] != inf2["init"]:
+                    pair_score += 3.0
+                if inf1["fin"] != inf2["fin"]:
+                    pair_score += 3.0
+                if gender == "女" and inf2["tone"] in (1, 2):
+                    pair_score += 3.0
+                elif gender == "男" and inf2["tone"] in (2, 4):
+                    pair_score += 2.0
+                pair_score += rng.uniform(0.0, 6.0)
+                pair_candidates.append((pair_score, given))
+
+        pair_candidates.sort(key=lambda x: x[0], reverse=True)
+        for _, given in pair_candidates:
+            if given not in seen_givens:
+                seen_givens.add(given)
+                raw_givens.append(given)
+            if len(raw_givens) >= 96:
+                break
+
+    # 逐一送進核心純 Python 評測引擎實算分數與避雷
+    approved: list[dict[str, Any]] = []
+    rejected_samples: list[dict[str, Any]] = []
+    for given in raw_givens:
+        ev = name_evaluator.evaluate_name(
+            surname=surname,
+            given=given,
+            mode="real",
+            include_wuge=include_wuge,
+            bazi_chart=bazi_chart,
+            parents=parents_str,
+            generation_char=generation_char,
+            gender=gender,
+        )
+        ph = ev.get("phonetics_and_form", {})
+        bz = ev.get("bazi_and_linkage", {})
+        fam = ev.get("family_and_taboo", {})
+        gp = ev.get("gender_profile", {})
+
+        hard_reasons: list[str] = []
+        if bz.get("hard_reject_by_linkage"):
+            hard_reasons.extend(bz.get("linkage_alerts", []))
+        if fam.get("taboo_hits"):
+            hard_reasons.extend(fam.get("taboo_hits", []))
+        if ph.get("homophone_alerts"):
+            hard_reasons.extend(ph.get("homophone_alerts", []))
+        if ev.get("cliche_alerts"):
+            hard_reasons.extend(ev.get("cliche_alerts", []))
+
+        if hard_reasons:
+            if len(rejected_samples) < 3:
+                rejected_samples.append({
+                    "full_name": surname + given,
+                    "reason": "；".join(hard_reasons),
+                })
+            continue
+
+        # 組合逐字釋義與風格標籤
+        gloss_parts = []
+        style_tags: list[str] = []
+        for ch in given:
+            meta = BABY_CHAR_META.get(ch)
+            if meta:
+                gloss_parts.append(f"「{ch}」{meta['gloss']}")
+                if meta["style"] not in style_tags:
+                    style_tags.append(meta["style"])
+            elif ch == generation_char:
+                gloss_parts.append(f"「{ch}」家族指定字輩")
+        meaning_str = "；".join(gloss_parts) + "。" if gloss_parts else "音韻平穩、結構端正。"
+
+        # 計算排序權重：實測總分為主，兼顧性別光譜貼合度與音律
+        total_score = ev["summary"]["total_score"]
+        fit_bonus = 2.0 if "契合" in (gp.get("fit_status") or "") else 0.0
+        sort_key = total_score + fit_bonus + ph.get("score", 0) * 0.15 + rng.uniform(0.0, 0.8)
+
+        approved.append({
+            "_sort_key": sort_key,
+            "full_name": ev["full_name"],
+            "surname": surname,
+            "given": given,
+            "style_tags": style_tags or ["綜合平衡"],
+            "meaning": meaning_str,
+            "total_score": total_score,
+            "grade": ev["summary"]["grade"],
+            "verdict": ev["summary"]["verdict"],
+            "pinyin": ph.get("pinyin", ""),
+            "pingze": ph.get("pingze", ""),
+            "char_details": ev.get("char_details", []),
+            "gender_profile": {
+                "spectrum_label": gp.get("spectrum_label", ""),
+                "spectrum_score": gp.get("spectrum_score", 0),
+                "fit_status": gp.get("fit_status", ""),
+            },
+            "wuxing_details": bz.get("wuxing_details", []),
+            "positives": ph.get("positives", []),
+            "warnings": ph.get("warnings", []),
+            "mouth_pressure_tests": ph.get("mouth_pressure_tests", []),
+            "wuge_summary": (
+                f"三才 {ev['wuge']['sancai']['combo']}（{ev['wuge']['sancai']['pattern']}）"
+                if ev.get("wuge") and ev["wuge"].get("available")
+                else None
+            ),
+        })
+
+    approved.sort(key=lambda x: x["_sort_key"], reverse=True)
+
+    # 跨候選用字多樣性控制：除家族字輩外，單字最多出現 2 次（確保這批 12 組不重字湊數）
+    picked: list[dict[str, Any]] = []
+    char_usage: Counter[str] = Counter()
+    for max_repeat in (2, 3, 99):
+        for cand in approved:
+            if len(picked) >= count:
+                break
+            if any(p["full_name"] == cand["full_name"] for p in picked):
+                continue
+            non_gen_chars = [ch for ch in cand["given"] if ch != generation_char]
+            if any(char_usage[ch] >= max_repeat for ch in non_gen_chars):
+                continue
+            for ch in non_gen_chars:
+                char_usage[ch] += 1
+            picked.append({k: v for k, v in cand.items() if k != "_sort_key"})
+        if len(picked) >= count:
+            break
+
+    return {
+        "surname": surname,
+        "gender": gender,
+        "name_length_pref": length_pref,
+        "style": style,
+        "batch_seed": batch_seed,
+        "exclude_trendy": exclude_trendy,
+        "include_wuge": include_wuge,
+        "total_evaluated": len(raw_givens),
+        "passed_count": len(approved),
+        "bazi_chart": bazi_chart,
+        "zodiac_card": zodiac_card,
+        "western_zodiac": western_zodiac,
+        "candidates": picked,
+        "rejected_samples": rejected_samples,
     }

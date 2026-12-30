@@ -34,6 +34,7 @@ def handle_api_request(method: str, path: str, query: dict[str, list[str]], body
                     {"name": z["name"], "element": z["element"], "date_range": z["date_range"]}
                     for z in engine.WESTERN_ZODIAC_PROFILES
                 ],
+                "baby_styles": engine.BABY_NAME_STYLES,
                 "astrology_allowed_eras": sorted(engine.ASTROLOGY_ALLOWED_ERAS),
                 "server_llm": llm_service.get_server_llm_status(),
             }
@@ -47,6 +48,9 @@ def handle_api_request(method: str, path: str, query: dict[str, list[str]], body
 
         if method == "POST" and path == "/api/evaluate":
             return 200, engine.run_evaluate(body or {})
+
+        if method == "POST" and path == "/api/baby-recommend":
+            return 200, engine.recommend_baby_names(body or {})
 
         if method == "POST" and path == "/api/cast-check":
             payload = body or {}

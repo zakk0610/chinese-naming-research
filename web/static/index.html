@@ -16,13 +16,13 @@
         <span class="seal-mark" aria-hidden="true">名硯</span>
         <div>
           <h1 class="brand-title">中華文化取名與評測工坊</h1>
-          <p class="brand-sub">純 Python 天文八字與聲學防撞引擎，搭配可選 AI 創作驗收</p>
+          <p class="brand-sub">純 Python 天文八字與聲學防撞引擎，免金鑰即可批量取名與評測</p>
         </div>
       </div>
 
       <nav class="main-nav" aria-label="主要功能">
-        <button class="nav-tab active" data-tab="evaluate">姓名體檢</button>
-        <button class="nav-tab" data-tab="story">故事取名所</button>
+        <button class="nav-tab active" data-tab="baby">寶寶／現實取名</button>
+        <button class="nav-tab" data-tab="story">故事角色取名</button>
         <button class="nav-tab" data-tab="cast">卡司防撞雷達</button>
       </nav>
 
@@ -34,51 +34,216 @@
   </header>
 
   <main class="container">
-    <!-- 分頁一：姓名體檢與嘴邊四句 -->
-    <section class="tab-panel active" id="panel-evaluate">
-      <div class="panel-intro">
-        <div>
-          <h2>姓名體檢與嘴邊四句試唸</h2>
-          <p>免 AI 金鑰、本機即時運算。現實生活測名與小說創作測名分開計算，規則互不干擾。</p>
+    <!-- ========================================================= -->
+    <!-- 分頁一：寶寶／現實取名（兩種模式：生一堆名字挑選 ｜ 填名字看分數） -->
+    <!-- ========================================================= -->
+    <section class="tab-panel active" id="panel-baby">
+      <div class="mode-switch-bar" role="tablist" aria-label="寶寶取名模式">
+        <button type="button" class="mode-switch-btn active" data-baby-submode="batch">
+          <strong>1. 生一堆名字挑選</strong>
+          <small>免 AI 金鑰・依八字／性別／避諱即時產出 12–20 組高分名字</small>
+        </button>
+        <button type="button" class="mode-switch-btn" data-baby-submode="eval">
+          <strong>2. 填名字看分數</strong>
+          <small>已有候選名・查總分、八字聯動、性別光譜、諧音與嘴邊四句</small>
+        </button>
+      </div>
+
+      <!-- 寶寶模式 A：生一堆名字挑選 -->
+      <div id="baby-view-batch" class="submode-view">
+        <div class="panel-intro">
+          <div>
+            <h2>寶寶批量取名（生一堆名字給你選）</h2>
+            <p>免 API 金鑰、本機純 Python 即時運算。系統依八字喜用、地支必避、性別光譜與父母避諱從跨齡耐久字池組合並逐組打分，點任一組即可試唸或看完整體檢。</p>
+          </div>
+          <div class="quick-pills">
+            <span class="pill-label">快速試用：</span>
+            <button class="pill-btn" type="button" data-baby-batch-preset="da_zhong_tian_eval">大中天（看體檢分數）</button>
+            <button class="pill-btn" type="button" data-baby-batch-preset="da_boy">大姓男寶＋八字（生 12 組）</button>
+            <button class="pill-btn" type="button" data-baby-batch-preset="lin_girl">林姓女寶（自然山水）</button>
+            <button class="pill-btn" type="button" data-baby-batch-preset="chen_neutral">陳姓中性寶（避諱＋八字）</button>
+          </div>
         </div>
-        <div class="quick-pills">
-          <span class="pill-label">快速試用：</span>
-          <button class="pill-btn" type="button" data-eval-preset="real_good">大中天（現實＋八字）</button>
-          <button class="pill-btn" type="button" data-eval-preset="real_trap">魏生（諧音測試）</button>
-          <button class="pill-btn" type="button" data-eval-preset="fiction_villain">謝孤煞（創作反派）</button>
+
+        <div class="split-layout">
+          <form class="card form-card" id="baby-batch-form">
+            <div class="field-row three-col">
+              <label class="field">
+                <span>姓氏 <em class="req">*</em></span>
+                <input type="text" id="baby-surname" value="陳" placeholder="如：陳、林、歐陽" maxlength="4" required />
+              </label>
+              <label class="field">
+                <span>性別（男／女／中性）</span>
+                <select id="baby-gender">
+                  <option value="中性">中性／皆可</option>
+                  <option value="男">男</option>
+                  <option value="女">女</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>單雙名</span>
+                <select id="baby-len">
+                  <option value="雙名">雙名（預設）</option>
+                  <option value="單名">單名</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-row two-col">
+              <label class="field">
+                <span>偏好風格</span>
+                <select id="baby-style">
+                  <option value="全部">全部綜合（最豐富）</option>
+                  <option value="自然山水">自然山水（清朗舒展）</option>
+                  <option value="書香典籍">書香典籍（雅正耐看）</option>
+                  <option value="溫潤現代">溫潤現代（親切留白）</option>
+                  <option value="沉穩大器">沉穩大器（端方厚重）</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>每次產出數量</span>
+                <select id="baby-count">
+                  <option value="12" selected>12 組（建議）</option>
+                  <option value="16">16 組</option>
+                  <option value="20">20 組</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="section-divider">選填：出生時間（算八字喜用、地支必避，並自動推算生肖與星座）</div>
+            <div class="field-row two-col">
+              <label class="field">
+                <span>曆法</span>
+                <select id="baby-cal-type">
+                  <option value="solar">國曆（西元）</option>
+                  <option value="lunar">農曆</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>出生日期</span>
+                <input type="date" id="baby-birth-date" />
+              </label>
+            </div>
+            <div class="field-row two-col">
+              <label class="field">
+                <span>出生時間（不知道可留空）</span>
+                <input type="time" id="baby-birth-time" />
+              </label>
+              <label class="field">
+                <span>出生地經度（校正真太陽時）</span>
+                <select id="baby-lon"></select>
+              </label>
+            </div>
+
+            <div class="section-divider">選填：父母避諱、家族字輩與篩選條件</div>
+            <div class="field-row two-col">
+              <label class="field">
+                <span>父母或長輩姓名（自動避諱）</span>
+                <input type="text" id="baby-parents" placeholder="如：陳志明,林雅婷" />
+              </label>
+              <label class="field">
+                <span>家族固定字輩</span>
+                <input type="text" id="baby-gen-char" placeholder="單字，如：承" maxlength="2" />
+              </label>
+            </div>
+
+            <label class="field">
+              <span>不想用到的字（選填，直接連打或逗號分隔）</span>
+              <input type="text" id="baby-avoid-chars" placeholder="如：明,華,文" />
+            </label>
+
+            <label class="checkbox-card">
+              <input type="checkbox" id="baby-exclude-trendy" checked />
+              <div>
+                <strong>避開近十年高重名爆款字（建議開啟）</strong>
+                <small>自動排除幼兒園常見撞名流行字（如梓、軒、宇、辰、涵、宥、品、彤等）。</small>
+              </div>
+            </label>
+
+            <label class="checkbox-card">
+              <input type="checkbox" id="baby-wuge" />
+              <div>
+                <strong>加開五格剖象與三才參考（預設關閉）</strong>
+                <small>僅建議在長輩特別在意五格數理時開啟。</small>
+              </div>
+            </label>
+
+            <div class="action-row">
+              <button type="submit" class="btn-primary" id="baby-batch-submit">生出一批高分名字</button>
+              <button type="button" class="btn-secondary" id="baby-batch-shuffle">再換一批名字</button>
+            </div>
+
+            <!-- 進階：想融入父母故事或典故，交給外部 AI 深度發想＋回貼驗收 -->
+            <details class="advanced-ai-box">
+              <summary>進階：想融入父母故事或指定古籍典故？（複製提示詞交給 ChatGPT／Gemini）</summary>
+              <div class="advanced-ai-body">
+                <label class="field">
+                  <span>家庭期許、父母故事或特殊想法</span>
+                  <textarea id="baby-ai-story" rows="3" placeholder="例：希望融入爸爸喜歡山、媽媽喜歡海的意象，30 歲後簽合約依然體面。"></textarea>
+                </label>
+                <div class="action-stack">
+                  <button type="button" class="btn-secondary full-width" id="baby-copy-prompt-btn">步驟 1：複製完整 Skill 提示詞（免金鑰）</button>
+                  <div class="action-row">
+                    <button type="button" class="btn-ghost" id="baby-ai-demo-btn">看 AI 範例演示</button>
+                    <button type="button" class="btn-ghost" id="baby-ai-direct-btn">進階：AI 直連生成</button>
+                  </div>
+                </div>
+                <p class="form-hint" id="baby-prompt-meta">按「步驟 1」會自動把上面填的八字、避諱與完整 Skill 手冊打包，貼給慣用 AI 即可。</p>
+                <div class="verify-paste-box">
+                  <div class="section-divider" style="border-top:none;padding-top:0;">步驟 2：把 AI 給的名字貼回來，跑純 Python 腳本驗收</div>
+                  <textarea id="baby-paste-input" rows="3" placeholder="貼上 AI 回覆的 JSON 區塊，或一行一個候選名字"></textarea>
+                  <button type="button" class="btn-secondary full-width" id="baby-verify-paste-btn">立刻跑 Python 腳本驗收抓雷</button>
+                </div>
+              </div>
+            </details>
+          </form>
+
+          <div class="result-column" id="baby-batch-result">
+            <div class="card empty-state">
+              <div class="empty-seal">選名</div>
+              <h3>填好姓氏與條件，一次生出一批高分名字挑選</h3>
+              <p>免 AI 金鑰、純本機即時計算。系統會從 135 個跨齡耐久字中自動避開家諱、忌神地支、不雅諧音與高重名爆款字，算出分數排給你看；點任一組即可語音試唸，或一鍵帶入「填名字看分數」檢視完整命盤報告。</p>
+            </div>
+          </div>
         </div>
       </div>
 
-      <div class="split-layout">
-        <form class="card form-card" id="eval-form">
-          <div class="segmented-control" role="radiogroup" aria-label="評測軌道">
-            <button type="button" class="seg-btn active" data-eval-mode="real">現實生活測名</button>
-            <button type="button" class="seg-btn" data-eval-mode="fiction">小說／遊戲創作</button>
+      <!-- 寶寶模式 B：填名字看分數 -->
+      <div id="baby-view-eval" class="submode-view hidden">
+        <div class="panel-intro">
+          <div>
+            <h2>現實姓名體檢（填名字看分數）</h2>
+            <p>已經有想好的名字？直接輸入姓氏與名字，本機純 Python 即時跑出總分、性別氣質光譜、八字地支聯動、生肖與星座參考，並可點按鈕唸出嘴邊四句確認諧音。</p>
           </div>
-          <input type="hidden" id="eval-mode" value="real" />
-
-          <div class="field-row three-col">
-            <label class="field">
-              <span>姓氏 <em class="req">*</em></span>
-              <input type="text" id="eval-surname" placeholder="如：大、陳、歐陽" maxlength="4" required />
-            </label>
-            <label class="field">
-              <span>名字 <em class="req">*</em></span>
-              <input type="text" id="eval-given" placeholder="如：中天、景行" maxlength="4" required />
-            </label>
-            <label class="field">
-              <span>性別（氣質與稱謂）</span>
-              <select id="eval-gender">
-                <option value="中性">中性／皆可</option>
-                <option value="男">男</option>
-                <option value="女">女</option>
-              </select>
-            </label>
+          <div class="quick-pills">
+            <span class="pill-label">快速試用：</span>
+            <button class="pill-btn" type="button" data-eval-preset="real_good">大中天（現實＋八字）</button>
+            <button class="pill-btn" type="button" data-eval-preset="real_trap">魏生（諧音測試）</button>
           </div>
+        </div>
 
-          <!-- 現實軌道專屬欄位 -->
-          <div id="eval-real-fields" class="track-fields">
-            <div class="section-divider">選填：出生時間（算農曆、真太陽時、八字與地支必避）</div>
+        <div class="split-layout">
+          <form class="card form-card" id="eval-form">
+            <div class="field-row three-col">
+              <label class="field">
+                <span>姓氏 <em class="req">*</em></span>
+                <input type="text" id="eval-surname" placeholder="如：大、陳、歐陽" maxlength="4" required />
+              </label>
+              <label class="field">
+                <span>名字 <em class="req">*</em></span>
+                <input type="text" id="eval-given" placeholder="如：中天、景行" maxlength="4" required />
+              </label>
+              <label class="field">
+                <span>性別（氣質與稱謂）</span>
+                <select id="eval-gender">
+                  <option value="中性">中性／皆可</option>
+                  <option value="男">男</option>
+                  <option value="女">女</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="section-divider">選填：出生時間（算農曆、真太陽時、八字與地支必避，並自動推算生肖與星座）</div>
             <div class="field-row two-col">
               <label class="field">
                 <span>曆法</span>
@@ -122,65 +287,52 @@
                 <small>五格是 20 世紀初才出現的筆畫系統，並非古代傳統；僅建議在長輩特別在意時開啟參考。</small>
               </div>
             </label>
-          </div>
 
-          <!-- 創作軌道專屬欄位 -->
-          <div id="eval-fiction-fields" class="track-fields hidden">
-            <div class="info-strip">創作模式已自動隔離八字與五格數理，只評估角色張力、音律平仄、諧音出戲與 AI 套路感。</div>
-            <label class="field">
-              <span>角色命名傾向</span>
-              <select id="eval-alignment">
-                <option value="good">正派好名（清雅／剛正／溫厚）</option>
-                <option value="bad">壞名①：直白惡相／煞氣威壓</option>
-                <option value="ironic">壞名②：衣冠禽獸／偽君子反差</option>
-                <option value="tragic">壞名③：悲劇宿命／草蛇灰線伏筆</option>
-                <option value="humble">壞名④：底層邊緣／卑微賤名</option>
-              </select>
-            </label>
-            <label class="field">
-              <span>同作品既有角色（逗號分隔，抓撞音與撞字）</span>
-              <input type="text" id="eval-cast" placeholder="如：沈孤雲,顧清安,葉長安" />
-            </label>
-          </div>
+            <button type="submit" class="btn-primary full-width" id="eval-submit">立即體檢這個名字</button>
+          </form>
 
-          <button type="submit" class="btn-primary full-width" id="eval-submit">立即體檢這個名字</button>
-        </form>
-
-        <div class="result-column" id="eval-result">
-          <div class="card empty-state">
-            <div class="empty-seal">試評</div>
-            <h3>輸入名字，立刻看完整體檢報告</h3>
-            <p>會直接執行本機純 Python 引擎，列出康熙筆畫、五行部首、性別氣質光譜（男／女／中性）、平仄起伏、國台語諧音提醒、八字地支聯動，並產生四句依性別調整的口語台詞讓你點一下直接唸出來聽。</p>
+          <div class="result-column" id="eval-result">
+            <div class="card empty-state">
+              <div class="empty-seal">試評</div>
+              <h3>輸入名字，立刻看完整分數與體檢報告</h3>
+              <p>會直接執行本機純 Python 引擎，列出康熙筆畫、五行部首、性別氣質光譜（男／女／中性）、平仄起伏、國台語諧音提醒、八字地支聯動，並產生四句依性別調整的口語台詞讓你點一下直接唸出來聽。</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 分頁二：故事取名所 -->
+    <!-- ========================================================= -->
+    <!-- 分頁二：故事角色取名（創作專用，嚴格隔離八字與五格）            -->
+    <!-- ========================================================= -->
     <section class="tab-panel" id="panel-story">
-      <div class="panel-intro">
-        <div>
-          <h2>故事取名所（AI 發想 ＋ 腳本驗收）</h2>
-          <p>輸入故事大綱、角色性格或家庭期許。AI 擬出候選名單後，每一組都會送回 Python 引擎實測打分，踩到地雷直接進淘汰區。</p>
-        </div>
-        <div class="quick-pills">
-          <span class="pill-label">快速試用：</span>
-          <button class="pill-btn" type="button" data-story-preset="wuxia_b">南宋腹黑掌櫃（B 檔）</button>
-          <button class="pill-btn" type="button" data-story-preset="humble_c">底層流民黑化（C 檔）</button>
-          <button class="pill-btn" type="button" data-story-preset="real_baby">陳家寶寶（現實＋八字）</button>
-        </div>
+      <div class="mode-switch-bar" role="tablist" aria-label="故事角色取名模式">
+        <button type="button" class="mode-switch-btn active" data-story-submode="generate">
+          <strong>1. 故事取名發想（AI＋腳本驗收）</strong>
+          <small>依朝代、S/A/B/C 階級與大綱產出好名／四大壞名與稱謂矩陣</small>
+        </button>
+        <button type="button" class="mode-switch-btn" data-story-submode="eval">
+          <strong>2. 角色名體檢（好名／四大壞名）</strong>
+          <small>輸入角色名・即時查戲劇張力、AI 套路感、撞音與嘴邊四句</small>
+        </button>
       </div>
 
-      <div class="split-layout">
-        <form class="card form-card" id="story-form">
-          <div class="segmented-control" role="radiogroup" aria-label="取名軌道">
-            <button type="button" class="seg-btn active" data-story-track="fiction">小說／漫畫／遊戲角色</button>
-            <button type="button" class="seg-btn" data-story-track="real">現實新生兒／改名</button>
+      <!-- 創作模式 A：故事取名發想 -->
+      <div id="story-view-generate" class="submode-view">
+        <div class="panel-intro">
+          <div>
+            <h2>故事取名所（小說／漫畫／遊戲角色）</h2>
+            <p>嚴格隔離現代八字與五格，專注時代考據、階層華麗度分流（防全員進士腔）與四大壞名技法。AI 擬出候選後，全部送回純 Python 引擎抓撞音與套路雷。</p>
           </div>
-          <input type="hidden" id="story-track" value="fiction" />
+          <div class="quick-pills">
+            <span class="pill-label">快速試用：</span>
+            <button class="pill-btn" type="button" data-story-preset="wuxia_b">南宋腹黑掌櫃（B 檔）</button>
+            <button class="pill-btn" type="button" data-story-preset="humble_c">底層流民黑化（C 檔）</button>
+          </div>
+        </div>
 
-          <!-- 創作取名表單 -->
-          <div id="story-fiction-fields" class="track-fields">
+        <div class="split-layout">
+          <form class="card form-card" id="story-form">
             <div class="field-row two-col">
               <label class="field">
                 <span>世界觀與時代</span>
@@ -252,99 +404,106 @@
               <span>既有角色名單（自動防撞音與撞字）</span>
               <input type="text" id="story-cast" placeholder="如：沈孤雲,顧清安" />
             </label>
-          </div>
 
-          <!-- 現實取名表單 -->
-          <div id="story-real-fields" class="track-fields hidden">
+            <label class="field">
+              <span>角色個性、出身背景與故事大綱</span>
+              <textarea id="story-text" rows="5" placeholder="例：南宋北地鏢局出身，表面是笑臉迎人的藥鋪掌櫃，其實為了十年前的滅門舊案暗中佈局，最後跟仇人同歸於盡。"></textarea>
+            </label>
+
+            <div class="action-stack">
+              <button type="button" class="btn-primary full-width" id="story-copy-prompt-btn">步驟 1：複製完整 Skill 提示詞（免金鑰，貼給慣用 AI）</button>
+              <div class="action-row">
+                <button type="button" class="btn-secondary" id="story-demo-btn">免金鑰看範例演示</button>
+                <button type="submit" class="btn-ghost" id="story-submit">進階：AI 直連生成</button>
+              </div>
+            </div>
+            <p class="form-hint" id="story-prompt-meta">不用交出任何 API Key：按「步驟 1」會自動把創作軌道的完整 Skill 參考手冊與同朝代歷史典範打包，直接貼到 ChatGPT、Gemini 或 Claude 即可。</p>
+
+            <div class="verify-paste-box">
+              <div class="section-divider" style="border-top:none;padding-top:0;">步驟 2：把 AI 給的名字貼回來，由純 Python 腳本自動驗收</div>
+              <textarea id="story-paste-input" rows="4" placeholder="貼上 AI 回覆的 JSON 區塊，或直接貼一行一個候選名字（如：&#10;裴慎徽&#10;謝晚舟&#10;林默）"></textarea>
+              <button type="button" class="btn-secondary full-width" id="story-verify-paste-btn">立刻跑 Python 腳本驗收抓雷</button>
+            </div>
+          </form>
+
+          <div class="result-column" id="story-result">
+            <div class="card empty-state">
+              <div class="empty-seal">命題</div>
+              <h3>免貼 API Key，兩步用滿整套創作 Skill</h3>
+              <p>步驟 1 複製帶完整 Skill 手冊的提示詞貼給 ChatGPT／Gemini／Claude；步驟 2 把 AI 給的候選貼回來，由本網頁的純 Python 腳本實算平仄、諧音、AI 套路與角色撞音，把踩雷的直接踢進淘汰區。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 創作模式 B：角色名體檢 -->
+      <div id="story-view-eval" class="submode-view hidden">
+        <div class="panel-intro">
+          <div>
+            <h2>角色名體檢（好名／四大壞名）</h2>
+            <p>已自動隔離八字與五格數理，只評估角色張力、性別氣質光譜、音律平仄、諧音出戲、既有角色防撞與 AI 套路感。</p>
+          </div>
+          <div class="quick-pills">
+            <span class="pill-label">快速試用：</span>
+            <button class="pill-btn" type="button" data-fic-eval-preset="villain">謝孤煞（直白反派）</button>
+            <button class="pill-btn" type="button" data-fic-eval-preset="ironic">岳仁謙（偽君子反諷）</button>
+          </div>
+        </div>
+
+        <div class="split-layout">
+          <form class="card form-card" id="fic-eval-form">
             <div class="field-row three-col">
               <label class="field">
                 <span>姓氏 <em class="req">*</em></span>
-                <input type="text" id="story-real-surname" value="陳" maxlength="4" />
+                <input type="text" id="fic-eval-surname" placeholder="如：謝、歐陽" maxlength="4" required />
               </label>
               <label class="field">
-                <span>性別</span>
-                <select id="story-real-gender">
+                <span>名字 <em class="req">*</em></span>
+                <input type="text" id="fic-eval-given" placeholder="如：孤煞、仁謙" maxlength="4" required />
+              </label>
+              <label class="field">
+                <span>角色性別</span>
+                <select id="fic-eval-gender">
                   <option value="中性">中性／皆可</option>
                   <option value="男">男</option>
                   <option value="女">女</option>
                 </select>
               </label>
-              <label class="field">
-                <span>單雙名</span>
-                <select id="story-real-len">
-                  <option value="雙名">雙名（預設）</option>
-                  <option value="單名">單名</option>
-                </select>
-              </label>
             </div>
-            <div class="field-row two-col">
-              <label class="field">
-                <span>出生日期（選填，國曆）</span>
-                <input type="date" id="story-birth-date" />
-              </label>
-              <label class="field">
-                <span>出生時間（選填）</span>
-                <input type="time" id="story-birth-time" />
-              </label>
-            </div>
-            <div class="field-row two-col">
-              <label class="field">
-                <span>寶寶生肖（選填，預產期未定日可用）</span>
-                <select id="story-real-zodiac">
-                  <option value="">不指定（或由生日自動推算）</option>
-                </select>
-              </label>
-              <label class="field">
-                <span>星座氣質靈感（選填，不計入命理分數）</span>
-                <select id="story-real-astro">
-                  <option value="">不指定（填國曆生日會自動帶入）</option>
-                </select>
-              </label>
-            </div>
-            <div class="field-row two-col">
-              <label class="field">
-                <span>父母姓名（避諱或意象融合）</span>
-                <input type="text" id="story-parents" placeholder="如：陳志明,林雅婷" />
-              </label>
-              <label class="field">
-                <span>家族字輩（選填）</span>
-                <input type="text" id="story-gen-char" placeholder="單字" maxlength="2" />
-              </label>
-            </div>
-          </div>
 
-          <label class="field">
-            <span id="story-textarea-label">角色個性、出身背景與故事大綱</span>
-            <textarea id="story-text" rows="5" placeholder="例：南宋北地鏢局出身，表面是笑臉迎人的藥鋪掌櫃，其實為了十年前的滅門舊案暗中佈局，最後跟仇人同歸於盡。"></textarea>
-          </label>
+            <label class="field">
+              <span>角色命名傾向</span>
+              <select id="fic-eval-alignment">
+                <option value="good">正派好名（清雅／剛正／溫厚）</option>
+                <option value="bad">壞名①：直白惡相／煞氣威壓</option>
+                <option value="ironic">壞名②：衣冠禽獸／偽君子反差</option>
+                <option value="tragic">壞名③：悲劇宿命／草蛇灰線伏筆</option>
+                <option value="humble">壞名④：底層邊緣／卑微賤名</option>
+              </select>
+            </label>
 
-          <div class="action-stack">
-            <button type="button" class="btn-primary full-width" id="story-copy-prompt-btn">步驟 1：複製完整 Skill 提示詞（免金鑰，貼給慣用 AI）</button>
-            <div class="action-row">
-              <button type="button" class="btn-secondary" id="story-demo-btn">免金鑰看範例演示</button>
-              <button type="submit" class="btn-ghost" id="story-submit">進階：AI 直連生成</button>
+            <label class="field">
+              <span>同作品既有角色（逗號分隔，抓撞音與撞字）</span>
+              <input type="text" id="fic-eval-cast" placeholder="如：沈孤雲,顧清安,葉長安" />
+            </label>
+
+            <button type="submit" class="btn-primary full-width" id="fic-eval-submit">立即體檢這個角色名</button>
+          </form>
+
+          <div class="result-column" id="fic-eval-result">
+            <div class="card empty-state">
+              <div class="empty-seal">試劍</div>
+              <h3>輸入角色名，檢驗戲劇張力與 AI 套路感</h3>
+              <p>立刻跑本機純 Python 引擎，對照正派／反派／反諷／伏筆／底層五種角色傾向打分，抓出角色撞音並唸出嘴邊四句口語台詞。</p>
             </div>
-          </div>
-          <p class="form-hint" id="story-prompt-meta">不用交出任何 API Key：按「步驟 1」會自動把該軌道的完整 Skill 參考手冊與算好的八字／朝代典範打包，直接貼到 ChatGPT、Gemini 或 Claude 即可。</p>
-
-          <div class="verify-paste-box">
-            <div class="section-divider" style="border-top:none;padding-top:0;">步驟 2：把 AI 給的名字貼回來，由純 Python 腳本自動驗收</div>
-            <textarea id="story-paste-input" rows="4" placeholder="貼上 AI 回覆的 JSON 區塊，或直接貼一行一個候選名字（如：&#10;裴慎徽&#10;謝晚舟&#10;林默）"></textarea>
-            <button type="button" class="btn-secondary full-width" id="story-verify-paste-btn">立刻跑 Python 腳本驗收抓雷</button>
-          </div>
-        </form>
-
-        <div class="result-column" id="story-result">
-          <div class="card empty-state">
-            <div class="empty-seal">命題</div>
-            <h3>免貼 API Key，兩步用滿整套 Skill</h3>
-            <p>步驟 1 複製帶完整 Skill 手冊的提示詞貼給 ChatGPT／Gemini／Claude；步驟 2 把 AI 給的候選貼回來，由本網頁的純 Python 腳本實算平仄、諧音、八字聯動與撞音，把踩雷的直接踢進淘汰區。也可以先按「免金鑰看範例演示」試看效果。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 分頁三：角色群聲學防撞雷達 -->
+    <!-- ========================================================= -->
+    <!-- 分頁三：角色群聲學防撞雷達                                   -->
+    <!-- ========================================================= -->
     <section class="tab-panel" id="panel-cast">
       <div class="panel-intro">
         <div>
@@ -399,7 +558,7 @@
         <button class="icon-close" id="close-llm-modal" type="button" aria-label="關閉">×</button>
       </div>
       <p class="modal-desc">
-        <strong>不建議、也不必在陌生網站填寫付費金鑰。</strong>一般使用建議直接在「故事取名所」按「步驟 1 複製完整 Skill 提示詞 → 貼給慣用 AI → 步驟 2 貼回驗收」。這裡只提供給想接<strong>本機 Ollama（免金鑰）</strong>或自架本機版本的進階玩家；填入的設定只會暫存在本分頁的 <code>sessionStorage</code>，關掉分頁就清掉。
+        <strong>不建議、也不必在陌生網站填寫付費金鑰。</strong>寶寶取名可直接免金鑰一鍵批量生成，故事創作也可直接「步驟 1 複製完整 Skill 提示詞 → 貼給慣用 AI → 步驟 2 貼回驗收」。這裡只提供給想接<strong>本機 Ollama（免金鑰）</strong>或自架本機版本的進階玩家；填入的設定只會暫存在本分頁的 <code>sessionStorage</code>，關掉分頁就清掉。
       </p>
       <div id="server-llm-banner" class="info-strip hidden"></div>
 

@@ -20,6 +20,7 @@ const state = {
   serverLLM: { configured: false, provider: null, model: null },
   llmConfig: loadLLMConfig(),
   lastCopyablePrompt: "",
+  babyBatchSeed: 0,
   astrologyAllowedEras: new Set(["現代都市", "仙俠奇幻", "民國"]),
 };
 
@@ -184,7 +185,6 @@ async function apiRequest(url, options = {}) {
   const bodyObj = options.body ? JSON.parse(options.body) : null;
 
   if (state.runtimeMode === "pyodide") {
-    // 靜態環境下若進階使用者主動呼叫直連生成或測試連線，由瀏覽器直打官方 API 再交回 Pyodide 驗收
     if (url === "/api/llm/test") {
       const cfg = bodyObj?.llm || state.llmConfig;
       const sample = await callDirectLLMFromBrowser("請只回傳 JSON：{\"ok\": true}", cfg);
@@ -243,11 +243,48 @@ async function apiRequest(url, options = {}) {
   return data;
 }
 
-/* ---------------- 初始化與導覽切換 ---------------- */
+/* ---------------- 分頁與子模式切換 ---------------- */
+function setBabySubmode(mode) {
+  document.querySelectorAll("[data-baby-submode]").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.babySubmode === mode);
+  });
+  document.getElementById("baby-view-batch").classList.toggle("hidden", mode !== "batch");
+  document.getElementById("baby-view-eval").classList.toggle("hidden", mode !== "eval");
+}
+
+function setStorySubmode(mode) {
+  document.querySelectorAll("[data-story-submode]").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.storySubmode === mode);
+  });
+  document.getElementById("story-view-generate").classList.toggle("hidden", mode !== "generate");
+  document.getElementById("story-view-eval").classList.toggle("hidden", mode !== "eval");
+}
+
+function bindTabs() {
+  document.querySelectorAll(".nav-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.dataset.tab;
+      document.querySelectorAll(".nav-tab").forEach((b) => b.classList.toggle("active", b === btn));
+      document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `panel-${target}`));
+    });
+  });
+
+  document.querySelectorAll("[data-baby-submode]").forEach((btn) => {
+    btn.addEventListener("click", () => setBabySubmode(btn.dataset.babySubmode));
+  });
+
+  document.querySelectorAll("[data-story-submode]").forEach((btn) => {
+    btn.addEventListener("click", () => setStorySubmode(btn.dataset.storySubmode));
+  });
+}
+
+/* ---------------- 初始化 ---------------- */
 async function initApp() {
   bindTabs();
-  bindEvaluateForm();
+  bindBabyBatchForm();
+  bindEvaluateRealForm();
   bindStoryForm();
+  bindFictionEvaluateForm();
   bindCastForm();
   bindLLMModal();
 
@@ -255,7 +292,6 @@ async function initApp() {
   let health = null;
 
   try {
-    // 優先偵測本機 Python 伺服器（./run_web.sh）
     const resp = await fetch("./api/health", { cache: "no-store" });
     const ct = resp.headers.get("Content-Type") || "";
     if (resp.ok && ct.includes("application/json")) {
@@ -284,18 +320,6 @@ async function initApp() {
     state.serverLLM = health.server_llm || { configured: false };
     updateLLMStatusUI();
 
-    const lonSelect = document.getElementById("eval-lon");
-    (health.city_presets || []).forEach((item) => {
-      const opt = document.createElement("option");
-      opt.value = String(item.lon);
-      opt.textContent = item.label;
-      lonSelect.appendChild(opt);
-    });
-
-    if (Array.isArray(health.astrology_allowed_eras)) {
-      state.astrologyAllowedEras = new Set(health.astrology_allowed_eras);
-    }
-
     const populateSelect = (id, items, getVal, getLabel) => {
       const sel = document.getElementById(id);
       if (!sel) return;
@@ -307,10 +331,15 @@ async function initApp() {
       });
     };
 
-    const cz = health.chinese_zodiacs || [];
+    const cities = health.city_presets || [];
+    populateSelect("baby-lon", cities, (c) => String(c.lon), (c) => c.label);
+    populateSelect("eval-lon", cities, (c) => String(c.lon), (c) => c.label);
+
+    if (Array.isArray(health.astrology_allowed_eras)) {
+      state.astrologyAllowedEras = new Set(health.astrology_allowed_eras);
+    }
+
     const wz = health.western_zodiacs || [];
-    populateSelect("story-real-zodiac", cz, (z) => z, (z) => `屬${z}`);
-    populateSelect("story-real-astro", wz, (a) => a.name, (a) => `${a.name}（${a.element}｜${a.date_range}）`);
     populateSelect("story-fic-astro", wz, (a) => a.name, (a) => `${a.name}（${a.element}）`);
     syncFictionAstroVisibility();
 
@@ -318,7 +347,7 @@ async function initApp() {
       ? "瀏覽器本機運算（Pyodide，資料不上傳）"
       : "本機 Python 伺服器運作中";
     footerStats.textContent =
-      `${runtimeLabel}｜康熙正體 2,216 字字典・${health.history_count.toLocaleString()} 位歷史人物資料`;
+      `${runtimeLabel}｜康熙正體 13,000+ 字字典・${health.history_count.toLocaleString()} 位歷史人物資料`;
 
     if (state.serverLLM.configured) {
       const banner = document.getElementById("server-llm-banner");
@@ -330,37 +359,328 @@ async function initApp() {
   }
 }
 
-function bindTabs() {
-  document.querySelectorAll(".nav-tab").forEach((btn) => {
+/* ---------------- 分頁一・模式 A：寶寶批量取名（生一堆名字挑選） ---------------- */
+function bindBabyBatchForm() {
+  function collectBabyBatchPayload(seedOverride = null) {
+    return {
+      surname: document.getElementById("baby-surname").value.trim(),
+      gender: document.getElementById("baby-gender").value || "中性",
+      name_length_pref: document.getElementById("baby-len").value || "雙名",
+      style: document.getElementById("baby-style").value || "全部",
+      count: Number(document.getElementById("baby-count").value || 12),
+      calendar_type: document.getElementById("baby-cal-type").value || "solar",
+      birth_date: document.getElementById("baby-birth-date").value,
+      birth_time: document.getElementById("baby-birth-time").value || "unknown",
+      longitude: parseFloat(document.getElementById("baby-lon").value || "121.56"),
+      parents: document.getElementById("baby-parents").value.trim(),
+      generation_char: document.getElementById("baby-gen-char").value.trim(),
+      avoid_chars: document.getElementById("baby-avoid-chars").value.trim(),
+      exclude_trendy: document.getElementById("baby-exclude-trendy").checked,
+      include_wuge: document.getElementById("baby-wuge").checked,
+      batch_seed: seedOverride != null ? seedOverride : state.babyBatchSeed,
+    };
+  }
+
+  function collectBabyAIPayload(demoMode = false) {
+    const base = collectBabyBatchPayload();
+    return {
+      track: "real",
+      demo_mode: demoMode,
+      surname: base.surname || "陳",
+      gender: base.gender,
+      name_length_pref: base.name_length_pref,
+      calendar_type: base.calendar_type,
+      birth_date: base.birth_date,
+      birth_time: base.birth_time,
+      longitude: base.longitude,
+      parents: base.parents,
+      generation_char: base.generation_char,
+      include_wuge: base.include_wuge,
+      story: document.getElementById("baby-ai-story").value.trim(),
+      llm: state.llmConfig,
+    };
+  }
+
+  async function runBabyBatch(shuffle = false) {
+    const container = document.getElementById("baby-batch-result");
+    if (shuffle) state.babyBatchSeed += 1;
+    else state.babyBatchSeed = 0;
+
+    const payload = collectBabyBatchPayload(state.babyBatchSeed);
+    if (!payload.surname) {
+      showToast("請先填寫寶寶姓氏。");
+      return;
+    }
+
+    container.innerHTML = `<div class="card loading-card">正在用純 Python 引擎從耐久字池組合並逐組打分避雷⋯⋯</div>`;
+    try {
+      const res = await apiRequest("/api/baby-recommend", {
+        method: "POST",
+        body: JSON.stringify(payload),
+      });
+      renderBabyBatchResult(res, payload, container, () => runBabyBatch(true));
+    } catch (err) {
+      container.innerHTML = `<div class="card"><p class="verdict-text warn">${escapeHtml(err.message)}</p></div>`;
+    }
+  }
+
+  const batchPresets = {
+    da_boy: () => {
+      document.getElementById("baby-surname").value = "大";
+      document.getElementById("baby-gender").value = "男";
+      document.getElementById("baby-len").value = "雙名";
+      document.getElementById("baby-style").value = "全部";
+      document.getElementById("baby-count").value = "12";
+      document.getElementById("baby-cal-type").value = "solar";
+      document.getElementById("baby-birth-date").value = "2026-05-18";
+      document.getElementById("baby-birth-time").value = "14:30";
+      document.getElementById("baby-parents").value = "";
+      document.getElementById("baby-gen-char").value = "";
+      document.getElementById("baby-avoid-chars").value = "";
+      document.getElementById("baby-exclude-trendy").checked = true;
+      document.getElementById("baby-wuge").checked = false;
+    },
+    lin_girl: () => {
+      document.getElementById("baby-surname").value = "林";
+      document.getElementById("baby-gender").value = "女";
+      document.getElementById("baby-len").value = "雙名";
+      document.getElementById("baby-style").value = "自然山水";
+      document.getElementById("baby-count").value = "12";
+      document.getElementById("baby-cal-type").value = "solar";
+      document.getElementById("baby-birth-date").value = "";
+      document.getElementById("baby-birth-time").value = "";
+      document.getElementById("baby-parents").value = "";
+      document.getElementById("baby-gen-char").value = "";
+      document.getElementById("baby-avoid-chars").value = "";
+      document.getElementById("baby-exclude-trendy").checked = true;
+      document.getElementById("baby-wuge").checked = false;
+    },
+    chen_neutral: () => {
+      document.getElementById("baby-surname").value = "陳";
+      document.getElementById("baby-gender").value = "中性";
+      document.getElementById("baby-len").value = "雙名";
+      document.getElementById("baby-style").value = "全部";
+      document.getElementById("baby-count").value = "12";
+      document.getElementById("baby-cal-type").value = "solar";
+      document.getElementById("baby-birth-date").value = "2026-05-18";
+      document.getElementById("baby-birth-time").value = "14:30";
+      document.getElementById("baby-parents").value = "陳志明,林雅婷";
+      document.getElementById("baby-gen-char").value = "";
+      document.getElementById("baby-avoid-chars").value = "";
+      document.getElementById("baby-exclude-trendy").checked = true;
+      document.getElementById("baby-wuge").checked = false;
+    },
+  };
+
+  document.querySelectorAll("[data-baby-batch-preset]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const target = btn.dataset.tab;
-      document.querySelectorAll(".nav-tab").forEach((b) => b.classList.toggle("active", b === btn));
-      document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `panel-${target}`));
+      const key = btn.dataset.babyBatchPreset;
+      if (key === "da_zhong_tian_eval") {
+        setBabySubmode("eval");
+        const evalBtn = document.querySelector('[data-eval-preset="real_good"]');
+        if (evalBtn) evalBtn.click();
+        return;
+      }
+      const fn = batchPresets[key];
+      if (fn) {
+        fn();
+        runBabyBatch(false);
+      }
+    });
+  });
+
+  document.getElementById("baby-batch-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    runBabyBatch(false);
+  });
+
+  document.getElementById("baby-batch-shuffle").addEventListener("click", () => runBabyBatch(true));
+
+  // 進階 AI 區塊（收合於表單底部）
+  document.getElementById("baby-copy-prompt-btn").addEventListener("click", async () => {
+    const metaEl = document.getElementById("baby-prompt-meta");
+    try {
+      const res = await apiRequest("/api/prompt-preview", {
+        method: "POST",
+        body: JSON.stringify(collectBabyAIPayload(false)),
+      });
+      await navigator.clipboard.writeText(res.prompt);
+      const refs = (res.loaded_references || []).join("、");
+      metaEl.textContent = `已複製完整 Skill 提示詞（共 ${res.char_count?.toLocaleString() || res.prompt.length} 字，載入手冊：${refs || "主規則"}）。拿到 AI 回覆後貼進下方步驟 2 驗收。`;
+      showToast("已複製完整現實取名提示詞。");
+    } catch (err) {
+      showToast(`複製失敗：${err.message}`);
+    }
+  });
+
+  async function runBabyAI(demoMode) {
+    const container = document.getElementById("baby-batch-result");
+    container.innerHTML = `<div class="card loading-card">${demoMode ? "正在載入 AI 範例並現場跑 Python 腳本驗收⋯⋯" : "正在呼叫 AI 擬名並逐組送回 Python 引擎驗收⋯⋯"}</div>`;
+    try {
+      const res = await apiRequest("/api/generate", {
+        method: "POST",
+        body: JSON.stringify(collectBabyAIPayload(demoMode)),
+      });
+      renderStoryResult(res, container);
+    } catch (err) {
+      if (err.code === "llm_key_required") {
+        container.innerHTML = `
+          <div class="card">
+            <h4 class="block-title">還沒設定 AI 直連</h4>
+            <p style="font-size:14px;color:var(--ink-muted);margin-top:0;">${escapeHtml(err.message)}</p>
+            <div class="action-row" style="margin-top:12px;">
+              <button type="button" class="btn-primary" id="baby-inline-open-llm">開啟進階直連設定</button>
+              <button type="button" class="btn-secondary" id="baby-inline-run-batch">改用免金鑰批量生名</button>
+            </div>
+          </div>`;
+        container.querySelector("#baby-inline-open-llm").addEventListener("click", () => openLLMModal());
+        container.querySelector("#baby-inline-run-batch").addEventListener("click", () => runBabyBatch(false));
+      } else {
+        container.innerHTML = `<div class="card"><p class="verdict-text warn">${escapeHtml(err.message)}</p></div>`;
+      }
+    }
+  }
+
+  document.getElementById("baby-ai-demo-btn").addEventListener("click", () => runBabyAI(true));
+  document.getElementById("baby-ai-direct-btn").addEventListener("click", () => runBabyAI(false));
+
+  document.getElementById("baby-verify-paste-btn").addEventListener("click", async () => {
+    const pasted = document.getElementById("baby-paste-input").value.trim();
+    const container = document.getElementById("baby-batch-result");
+    if (!pasted) {
+      showToast("請先把 AI 回覆的 JSON 或候選名字貼到步驟 2 欄位。");
+      return;
+    }
+    container.innerHTML = `<div class="card loading-card">正在逐組跑純 Python 腳本驗收音律、諧音、八字聯動與家諱⋯⋯</div>`;
+    try {
+      const res = await apiRequest("/api/verify-batch", {
+        method: "POST",
+        body: JSON.stringify({ ...collectBabyAIPayload(false), pasted_text: pasted }),
+      });
+      renderStoryResult(res, container);
+    } catch (err) {
+      container.innerHTML = `<div class="card"><p class="verdict-text warn">${escapeHtml(err.message)}</p></div>`;
+    }
+  });
+}
+
+function renderBabyBatchResult(res, usedPayload, container, onShuffle) {
+  const cands = res.candidates || [];
+  let baziSummary = "未填生日：本次以音韻平仄、字形結構、性別光譜、諧音與家諱實測排序。";
+  if (res.bazi_chart) {
+    const wx = res.bazi_chart.wuxing_analysis;
+    const zodiac = res.zodiac_card ? `屬${res.zodiac_card.zodiac}` : "";
+    const astro = res.western_zodiac ? res.western_zodiac.name : "";
+    baziSummary = `八字四柱：${res.bazi_chart.bazi.eight_chars}｜喜用神：${wx.primary_favorable.join("、")}｜忌神：${wx.unfavorable.join("、")}${zodiac ? `｜${zodiac}` : ""}${astro ? `・${astro}` : ""}`;
+  }
+
+  const cardsHtml = cands.map((c, idx) => {
+    const wxBadges = (c.char_details || [])
+      .slice(c.surname.length)
+      .map((ch) => ch.wuxing ? `<span class="wx-badge wx-${escapeHtml(ch.wuxing)}" style="margin-top:0;">${escapeHtml(ch.char)}・${escapeHtml(ch.wuxing)}</span>` : "")
+      .join(" ");
+    const styleTags = (c.style_tags || []).map((st) => `<span class="tag">${escapeHtml(st)}</span>`).join("");
+    const gpLabel = c.gender_profile?.spectrum_label || "";
+
+    return `
+      <article class="baby-pick-card">
+        <div class="baby-pick-head">
+          <span class="baby-pick-name">${escapeHtml(c.full_name)}</span>
+          <span class="baby-pick-score">${escapeHtml(c.grade)} 級・${c.total_score} 分</span>
+        </div>
+        <div class="tag-row">
+          <span class="pinyin-tag">${escapeHtml(c.pinyin)}｜${escapeHtml(c.pingze)}</span>
+          ${wxBadges}
+        </div>
+        <div class="tag-row">
+          ${styleTags}
+          ${gpLabel ? `<span class="tag">${escapeHtml(gpLabel)}</span>` : ""}
+        </div>
+        <p class="baby-pick-meaning">${escapeHtml(c.meaning)}</p>
+        ${c.wuge_summary ? `<p class="form-hint">${escapeHtml(c.wuge_summary)}</p>` : ""}
+        <div class="baby-pick-actions">
+          <button type="button" class="speak-btn" data-baby-speak="${idx}">試唸</button>
+          <button type="button" class="btn-link-eval" data-baby-inspect="${idx}">看完整體檢 →</button>
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  const rejHtml = (res.rejected_samples || []).length
+    ? `
+      <div class="rejected-card">
+        <h4 class="block-title" style="color:var(--seal-red);">Python 防雷過濾紀錄（隨機抽列）</h4>
+        ${res.rejected_samples.map((r) => `
+          <div class="rejected-item">
+            <div>
+              <strong>${escapeHtml(r.full_name)}</strong>
+              <div style="color:var(--ink-muted);margin-top:2px;">攔截原因：${escapeHtml(r.reason)}</div>
+            </div>
+            <span class="rej-badge">已自動避開</span>
+          </div>
+        `).join("")}
+      </div>`
+    : "";
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="score-banner">
+        <div>
+          <div class="tag-row" style="margin-bottom:6px;">
+            <span class="tag tag-score">免金鑰純 Python 實測精選 ${cands.length} 組</span>
+            <span class="tag">性別：${escapeHtml(res.gender)}</span>
+            <span class="tag">風格：${escapeHtml(res.style)}</span>
+            <span class="tag">已掃描 ${res.total_evaluated} 組</span>
+          </div>
+          <p class="form-hint" style="margin:0;color:var(--ink-muted);">${escapeHtml(baziSummary)}</p>
+        </div>
+        <button type="button" class="btn-secondary" id="result-shuffle-btn">換一批新名字</button>
+      </div>
+    </div>
+
+    ${cands.length
+      ? `<div class="baby-batch-grid">${cardsHtml}</div>`
+      : `<div class="card"><p>目前避諱與條件較嚴格，沒有篩出符合的組合；請放寬「避開爆款字」或減少「不想用到的字」後再試。</p></div>`
+    }
+    ${rejHtml}
+  `;
+
+  const shuffleBtn = container.querySelector("#result-shuffle-btn");
+  if (shuffleBtn) shuffleBtn.addEventListener("click", onShuffle);
+
+  container.querySelectorAll("[data-baby-speak]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cand = cands[Number(btn.dataset.babySpeak)];
+      if (cand) speakText(cand.mouth_pressure_tests?.[0] || cand.full_name);
+    });
+  });
+
+  // 一鍵帶入「2. 填名字看分數」執行完整報告
+  container.querySelectorAll("[data-baby-inspect]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cand = cands[Number(btn.dataset.babyInspect)];
+      if (!cand) return;
+      document.getElementById("eval-surname").value = cand.surname;
+      document.getElementById("eval-given").value = cand.given;
+      document.getElementById("eval-gender").value = usedPayload.gender || "中性";
+      document.getElementById("eval-cal-type").value = usedPayload.calendar_type || "solar";
+      document.getElementById("eval-birth-date").value = usedPayload.birth_date || "";
+      document.getElementById("eval-birth-time").value = usedPayload.birth_time === "unknown" ? "" : (usedPayload.birth_time || "");
+      document.getElementById("eval-lon").value = String(usedPayload.longitude ?? 121.56);
+      document.getElementById("eval-parents").value = usedPayload.parents || "";
+      document.getElementById("eval-gen-char").value = usedPayload.generation_char || "";
+      document.getElementById("eval-wuge").checked = Boolean(usedPayload.include_wuge);
+      setBabySubmode("eval");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      document.getElementById("eval-form").requestSubmit();
     });
   });
 }
 
-/* ---------------- 分頁一：姓名體檢 ---------------- */
-function bindEvaluateForm() {
-  const modeInput = document.getElementById("eval-mode");
-  const realFields = document.getElementById("eval-real-fields");
-  const ficFields = document.getElementById("eval-fiction-fields");
-
-  function setEvalMode(mode) {
-    modeInput.value = mode;
-    document.querySelectorAll("[data-eval-mode]").forEach((b) => b.classList.toggle("active", b.dataset.evalMode === mode));
-    realFields.classList.toggle("hidden", mode !== "real");
-    ficFields.classList.toggle("hidden", mode !== "fiction");
-  }
-
-  document.querySelectorAll("[data-eval-mode]").forEach((btn) => {
-    btn.addEventListener("click", () => setEvalMode(btn.dataset.evalMode));
-  });
-
-  // 快速試用按鈕
+/* ---------------- 分頁一・模式 B：現實姓名體檢（填名字看分數） ---------------- */
+function bindEvaluateRealForm() {
   const presets = {
     real_good: () => {
-      setEvalMode("real");
       document.getElementById("eval-surname").value = "大";
       document.getElementById("eval-given").value = "中天";
       document.getElementById("eval-gender").value = "男";
@@ -372,22 +692,14 @@ function bindEvaluateForm() {
       document.getElementById("eval-wuge").checked = false;
     },
     real_trap: () => {
-      setEvalMode("real");
       document.getElementById("eval-surname").value = "魏";
       document.getElementById("eval-given").value = "生";
       document.getElementById("eval-gender").value = "中性";
       document.getElementById("eval-birth-date").value = "";
       document.getElementById("eval-birth-time").value = "";
       document.getElementById("eval-parents").value = "";
+      document.getElementById("eval-gen-char").value = "";
       document.getElementById("eval-wuge").checked = false;
-    },
-    fiction_villain: () => {
-      setEvalMode("fiction");
-      document.getElementById("eval-surname").value = "謝";
-      document.getElementById("eval-given").value = "孤煞";
-      document.getElementById("eval-gender").value = "男";
-      document.getElementById("eval-alignment").value = "bad";
-      document.getElementById("eval-cast").value = "沈孤雲,顧清安";
     },
   };
 
@@ -404,25 +716,19 @@ function bindEvaluateForm() {
   document.getElementById("eval-form").addEventListener("submit", async (e) => {
     e.preventDefault();
     const container = document.getElementById("eval-result");
-    const mode = modeInput.value;
     const payload = {
-      mode,
+      mode: "real",
       surname: document.getElementById("eval-surname").value.trim(),
       given: document.getElementById("eval-given").value.trim(),
       gender: document.getElementById("eval-gender").value || "中性",
+      calendar_type: document.getElementById("eval-cal-type").value,
+      birth_date: document.getElementById("eval-birth-date").value,
+      birth_time: document.getElementById("eval-birth-time").value || "unknown",
+      longitude: parseFloat(document.getElementById("eval-lon").value || "121.56"),
+      parents: document.getElementById("eval-parents").value.trim(),
+      generation_char: document.getElementById("eval-gen-char").value.trim(),
+      include_wuge: document.getElementById("eval-wuge").checked,
     };
-    if (mode === "real") {
-      payload.calendar_type = document.getElementById("eval-cal-type").value;
-      payload.birth_date = document.getElementById("eval-birth-date").value;
-      payload.birth_time = document.getElementById("eval-birth-time").value || "unknown";
-      payload.longitude = parseFloat(document.getElementById("eval-lon").value || "121.56");
-      payload.parents = document.getElementById("eval-parents").value.trim();
-      payload.generation_char = document.getElementById("eval-gen-char").value.trim();
-      payload.include_wuge = document.getElementById("eval-wuge").checked;
-    } else {
-      payload.alignment = document.getElementById("eval-alignment").value;
-      payload.cast_names = document.getElementById("eval-cast").value.trim();
-    }
 
     container.innerHTML = `<div class="card loading-card">正在執行純 Python 引擎評測⋯⋯</div>`;
     try {
@@ -434,6 +740,58 @@ function bindEvaluateForm() {
   });
 }
 
+/* ---------------- 分頁二・模式 B：創作角色名體檢 ---------------- */
+function bindFictionEvaluateForm() {
+  const presets = {
+    villain: () => {
+      document.getElementById("fic-eval-surname").value = "謝";
+      document.getElementById("fic-eval-given").value = "孤煞";
+      document.getElementById("fic-eval-gender").value = "男";
+      document.getElementById("fic-eval-alignment").value = "bad";
+      document.getElementById("fic-eval-cast").value = "沈孤雲,顧清安";
+    },
+    ironic: () => {
+      document.getElementById("fic-eval-surname").value = "岳";
+      document.getElementById("fic-eval-given").value = "仁謙";
+      document.getElementById("fic-eval-gender").value = "男";
+      document.getElementById("fic-eval-alignment").value = "ironic";
+      document.getElementById("fic-eval-cast").value = "沈孤雲,顧清安";
+    },
+  };
+
+  document.querySelectorAll("[data-fic-eval-preset]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const fn = presets[btn.dataset.ficEvalPreset];
+      if (fn) {
+        fn();
+        document.getElementById("fic-eval-form").requestSubmit();
+      }
+    });
+  });
+
+  document.getElementById("fic-eval-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const container = document.getElementById("fic-eval-result");
+    const payload = {
+      mode: "fiction",
+      surname: document.getElementById("fic-eval-surname").value.trim(),
+      given: document.getElementById("fic-eval-given").value.trim(),
+      gender: document.getElementById("fic-eval-gender").value || "中性",
+      alignment: document.getElementById("fic-eval-alignment").value,
+      cast_names: document.getElementById("fic-eval-cast").value.trim(),
+    };
+
+    container.innerHTML = `<div class="card loading-card">正在執行純 Python 創作評測⋯⋯</div>`;
+    try {
+      const res = await apiRequest("/api/evaluate", { method: "POST", body: JSON.stringify(payload) });
+      renderEvaluateResult(res, container);
+    } catch (err) {
+      container.innerHTML = `<div class="card"><p class="verdict-text warn">${escapeHtml(err.message)}</p></div>`;
+    }
+  });
+}
+
+/* ---------------- 共用姓名體檢結果渲染器（現實與創作共用） ---------------- */
 function renderEvaluateResult(res, container) {
   const sum = res.summary || {};
   const ph = res.phonetics_and_form || {};
@@ -444,7 +802,6 @@ function renderEvaluateResult(res, container) {
     : scoreVal >= 85 ? "S" : scoreVal >= 75 ? "A" : scoreVal >= 65 ? "B" : "C";
   const isReject = (sum.verdict || "").includes("淘汰");
 
-  // 逐字卡片
   const charCards = (res.char_details || []).map((c) => {
     if (c.status === "未收錄") {
       return `<div class="char-box"><div class="char-glyph">${escapeHtml(c.char)}</div><div class="char-meta">字典未收錄</div></div>`;
@@ -458,7 +815,6 @@ function renderEvaluateResult(res, container) {
       </div>`;
   }).join("");
 
-  // 綜合警報清單
   const alertItems = [];
   (ph.homophone_alerts || []).forEach((x) => alertItems.push(`<li class="alert-danger">諧音警訊：${escapeHtml(x)}</li>`));
   (ph.cast_collisions || []).forEach((x) => alertItems.push(`<li class="alert-danger">角色防撞：${escapeHtml(x)}</li>`));
@@ -471,7 +827,6 @@ function renderEvaluateResult(res, container) {
     alertItems.push(`<li class="alert-ok">字輩核對：${escapeHtml(res.family_and_taboo.generation_check.detail)}</li>`);
   }
 
-  // 現實軌道：八字＋地支聯動卡片
   let modeCardHtml = "";
   if (isReal) {
     const bz = res.bazi_and_linkage || {};
@@ -512,7 +867,6 @@ function renderEvaluateResult(res, container) {
       ...(bz.linkage_bonuses || []).map((x) => `<li class="alert-ok">地支聯動加分：${escapeHtml(x)}</li>`),
     ].join("");
 
-    // 獨立清晰的生肖部首圖卡
     let zodiacCardHtml = "";
     if (res.zodiac_card) {
       const zc = res.zodiac_card;
@@ -546,7 +900,6 @@ function renderEvaluateResult(res, container) {
         </div>`;
     }
 
-    // 太陽星座氣質靈感小卡（不計入命理評分）
     let astroCardHtml = "";
     if (res.western_zodiac) {
       const wz = res.western_zodiac;
@@ -601,7 +954,6 @@ function renderEvaluateResult(res, container) {
       </div>`;
   }
 
-  // 嘴邊四句口語壓測
   const mouthLines = ph.mouth_pressure_tests || [];
   const speechHtml = mouthLines.map((line, idx) => `
     <div class="speech-item">
@@ -610,7 +962,6 @@ function renderEvaluateResult(res, container) {
     </div>
   `).join("");
 
-  // 性別氣質光譜分析卡片（男／女／中性）
   let genderCardHtml = "";
   if (res.gender_profile) {
     const gp = res.gender_profile;
@@ -655,7 +1006,6 @@ function renderEvaluateResult(res, container) {
       </div>`;
   }
 
-  // 歷史回聲
   const echoes = res.history_echoes || [];
   const historyHtml = echoes.length ? `
     <div class="card">
@@ -713,6 +1063,7 @@ function renderEvaluateResult(res, container) {
   if (speakAll) speakAll.addEventListener("click", () => speakSequence(mouthLines));
 }
 
+/* ---------------- 分頁二・模式 A：故事角色取名所 ---------------- */
 function syncFictionAstroVisibility() {
   const eraEl = document.getElementById("story-era");
   const wrap = document.getElementById("story-fic-astro-wrap");
@@ -725,30 +1076,11 @@ function syncFictionAstroVisibility() {
   }
 }
 
-/* ---------------- 分頁二：故事取名所 ---------------- */
 function bindStoryForm() {
-  const trackInput = document.getElementById("story-track");
-  const ficFields = document.getElementById("story-fiction-fields");
-  const realFields = document.getElementById("story-real-fields");
-  const labelEl = document.getElementById("story-textarea-label");
   const textEl = document.getElementById("story-text");
 
   document.getElementById("story-era").addEventListener("change", syncFictionAstroVisibility);
   syncFictionAstroVisibility();
-
-  function setStoryTrack(track) {
-    trackInput.value = track;
-    document.querySelectorAll("[data-story-track]").forEach((b) => b.classList.toggle("active", b.dataset.storyTrack === track));
-    ficFields.classList.toggle("hidden", track !== "fiction");
-    realFields.classList.toggle("hidden", track !== "real");
-    if (track === "real") {
-      labelEl.textContent = "家庭期許、父母故事或想避開的字";
-      textEl.placeholder = "例：希望名字中性耐看、筆畫不要太複雜，長大後簽合約也穩重，避開近十年太常見的字。";
-    } else {
-      labelEl.textContent = "角色個性、出身背景與故事大綱";
-      textEl.placeholder = "例：南宋北地鏢局出身，表面是笑臉迎人的藥鋪掌櫃，其實為了十年前的滅門舊案暗中佈局，最後跟仇人同歸於盡。";
-    }
-  }
 
   function setTier(tier) {
     document.getElementById("story-tier").value = tier;
@@ -762,19 +1094,12 @@ function bindStoryForm() {
     });
   }
 
-  document.querySelectorAll("[data-story-track]").forEach((btn) => {
-    btn.addEventListener("click", () => setStoryTrack(btn.dataset.storyTrack));
-  });
-
-  // 階級四格按鈕
   document.querySelectorAll("[data-tier]").forEach((btn) => {
     btn.addEventListener("click", () => setTier(btn.dataset.tier));
   });
 
-  // 快速試用範例（自動填入設定並現場跑腳本驗收演示）
   const storyPresets = {
     wuxia_b: () => {
-      setStoryTrack("fiction");
       document.getElementById("story-era").value = "宋遼金元／南宋武俠";
       syncFictionAstroVisibility();
       document.getElementById("story-fic-surname").value = "";
@@ -786,7 +1111,6 @@ function bindStoryForm() {
       textEl.value = "南宋北地鏢局出身，表面是笑臉迎人的藥鋪掌櫃，其實為了十年前的滅門舊案暗中佈局，最後跟仇人同歸於盡。";
     },
     humble_c: () => {
-      setStoryTrack("fiction");
       document.getElementById("story-era").value = "宋遼金元／南宋武俠";
       syncFictionAstroVisibility();
       document.getElementById("story-fic-surname").value = "";
@@ -796,19 +1120,6 @@ function bindStoryForm() {
       setAlignments(["humble", "tragic"]);
       document.getElementById("story-cast").value = "沈孤雲,顧清安";
       textEl.value = "災年被賣進大宅的粗使小廝，從小被主家隨口叫排行，逃荒落草後最恨別人再喊他原本的名字。";
-    },
-    real_baby: () => {
-      setStoryTrack("real");
-      document.getElementById("story-real-surname").value = "陳";
-      document.getElementById("story-real-gender").value = "中性";
-      document.getElementById("story-real-len").value = "雙名";
-      document.getElementById("story-birth-date").value = "2026-05-18";
-      document.getElementById("story-birth-time").value = "14:30";
-      document.getElementById("story-real-zodiac").value = "";
-      document.getElementById("story-real-astro").value = "";
-      document.getElementById("story-parents").value = "陳志明,林雅婷";
-      document.getElementById("story-gen-char").value = "";
-      textEl.value = "希望名字中性耐看、筆畫不要太複雜，長大後簽合約也穩重，避開近十年常撞名的字。";
     },
   };
 
@@ -823,41 +1134,23 @@ function bindStoryForm() {
   });
 
   function collectStoryPayload(demoMode = false) {
-    const track = trackInput.value;
-    const base = {
-      track,
+    const checkedAligns = [...document.querySelectorAll("#alignment-chips input:checked")].map((el) => el.value);
+    const eraVal = document.getElementById("story-era").value;
+    return {
+      track: "fiction",
       demo_mode: demoMode,
       story: textEl.value.trim(),
       llm: state.llmConfig,
-    };
-    if (track === "fiction") {
-      const checkedAligns = [...document.querySelectorAll("#alignment-chips input:checked")].map((el) => el.value);
-      const eraVal = document.getElementById("story-era").value;
-      return {
-        ...base,
-        era: eraVal,
-        surname: document.getElementById("story-fic-surname").value.trim(),
-        social_tier: document.getElementById("story-tier").value,
-        perspective: document.getElementById("story-perspective").value,
-        gender: document.getElementById("story-fic-gender").value.trim(),
-        alignments: checkedAligns.length ? checkedAligns : ["good"],
-        western_zodiac: state.astrologyAllowedEras.has(eraVal)
-          ? document.getElementById("story-fic-astro").value
-          : "",
-        cast_names: document.getElementById("story-cast").value.trim(),
-      };
-    }
-    return {
-      ...base,
-      surname: document.getElementById("story-real-surname").value.trim() || "陳",
-      gender: document.getElementById("story-real-gender").value,
-      name_length_pref: document.getElementById("story-real-len").value,
-      birth_date: document.getElementById("story-birth-date").value,
-      birth_time: document.getElementById("story-birth-time").value || "unknown",
-      zodiac: document.getElementById("story-real-zodiac").value,
-      western_zodiac: document.getElementById("story-real-astro").value,
-      parents: document.getElementById("story-parents").value.trim(),
-      generation_char: document.getElementById("story-gen-char").value.trim(),
+      era: eraVal,
+      surname: document.getElementById("story-fic-surname").value.trim(),
+      social_tier: document.getElementById("story-tier").value,
+      perspective: document.getElementById("story-perspective").value,
+      gender: document.getElementById("story-fic-gender").value.trim(),
+      alignments: checkedAligns.length ? checkedAligns : ["good"],
+      western_zodiac: state.astrologyAllowedEras.has(eraVal)
+        ? document.getElementById("story-fic-astro").value
+        : "",
+      cast_names: document.getElementById("story-cast").value.trim(),
     };
   }
 

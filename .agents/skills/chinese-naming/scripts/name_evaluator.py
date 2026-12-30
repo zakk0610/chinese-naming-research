@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -49,6 +50,7 @@ STRONG_RADICAL_WX = {
 }
 
 
+@lru_cache(maxsize=1)
 def load_data() -> dict[str, Any]:
     return {
         "kangxi": json.loads((DATA_DIR / "kangxi_wuxing_dict.json").read_text(encoding="utf-8")),

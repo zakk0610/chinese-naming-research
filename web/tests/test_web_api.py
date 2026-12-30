@@ -362,6 +362,73 @@ class TestWebAPI(unittest.TestCase):
         self.assertEqual(sp, 200)
         self.assertIn("gender_and_neutral_naming.md", dp["loaded_references"])
 
+    def test_baby_recommend_batch_generation_constraints_and_shuffle(self) -> None:
+        # 1. 雙名＋八字＋父母避諱＋中性過濾
+        s1, d1 = server.handle_api_request(
+            "POST",
+            "/api/baby-recommend",
+            {},
+            {
+                "surname": "陳",
+                "gender": "中性",
+                "birth_date": "2026-05-18",
+                "birth_time": "14:30",
+                "parents": "陳志明,林雅婷",
+                "count": 12,
+                "batch_seed": 0,
+            },
+        )
+        self.assertEqual(s1, 200)
+        self.assertEqual(len(d1["candidates"]), 12)
+        self.assertIsNotNone(d1["bazi_chart"])
+        self.assertIsNotNone(d1["zodiac_card"])
+        self.assertIsNotNone(d1["western_zodiac"])
+        # 確保完全避開父母名中用字「志、明、雅、婷」
+        for c in d1["candidates"]:
+            for forbidden in ("志", "明", "雅", "婷"):
+                self.assertNotIn(forbidden, c["given"])
+
+        # 2. 按「再換一批名字」(batch_seed=1) 應產出不同組合
+        s2, d2 = server.handle_api_request(
+            "POST",
+            "/api/baby-recommend",
+            {},
+            {
+                "surname": "陳",
+                "gender": "中性",
+                "birth_date": "2026-05-18",
+                "birth_time": "14:30",
+                "parents": "陳志明,林雅婷",
+                "count": 12,
+                "batch_seed": 1,
+            },
+        )
+        self.assertEqual(s2, 200)
+        names1 = [c["full_name"] for c in d1["candidates"]]
+        names2 = [c["full_name"] for c in d2["candidates"]]
+        self.assertNotEqual(names1, names2)
+
+        # 3. 家族固定字輩與單名模式
+        s3, d3 = server.handle_api_request(
+            "POST",
+            "/api/baby-recommend",
+            {},
+            {"surname": "林", "gender": "男", "generation_char": "承", "count": 8},
+        )
+        self.assertEqual(s3, 200)
+        self.assertEqual(len(d3["candidates"]), 8)
+        self.assertTrue(all("承" in c["given"] for c in d3["candidates"]))
+
+        s4, d4 = server.handle_api_request(
+            "POST",
+            "/api/baby-recommend",
+            {},
+            {"surname": "林", "gender": "女", "name_length_pref": "單名", "count": 6},
+        )
+        self.assertEqual(s4, 200)
+        self.assertEqual(len(d4["candidates"]), 6)
+        self.assertTrue(all(len(c["given"]) == 1 for c in d4["candidates"]))
+
 
 if __name__ == "__main__":
     unittest.main()
