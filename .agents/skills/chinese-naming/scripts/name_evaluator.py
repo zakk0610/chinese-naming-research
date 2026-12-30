@@ -102,8 +102,12 @@ def evaluate_sancai(tian_el: str, ren_el: str, di_el: str, favorable: list[str],
         pattern = "全相生流通"
         base_score = 13
     elif tian_el == ren_el == di_el:
-        pattern = "三才同氣比和"
-        base_score = 10
+        if tian_el == "金":
+            pattern = "三金比和（偏剛硬）"
+            base_score = 7
+        else:
+            pattern = "三才同氣比和"
+            base_score = 10
     elif r_tr in ("相生", "反生", "比和") and r_rd in ("相生", "反生", "比和"):
         pattern = "生扶比和"
         base_score = 12
@@ -215,7 +219,7 @@ def compute_wuge(
         wuge_score = 0
 
     if not xiong_keys and half_cnt == 0:
-        status_tag = "五格全吉"
+        status_tag = "五格全吉" if grids["天格"]["luck"] == "吉" else "四主格全吉"
     elif not main_xiong_keys:
         status_tag = "主格無凶"
     else:

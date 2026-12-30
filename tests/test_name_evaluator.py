@@ -170,6 +170,12 @@ class TestNameEvaluator(unittest.TestCase):
             any("五格現代性別觀" in n and "29" in n for n in res_wg["gender_profile"]["metaphysics_notes"])
         )
 
+        # 5. 天格凶但四主格全吉應標「四主格全吉」，三金比和應標「偏剛硬」
+        res_lsh = ne.evaluate_name("林", "書禾", mode="real", gender="女", include_wuge=True)
+        self.assertEqual(res_lsh["wuge"]["status_tag"], "四主格全吉")
+        res_cqc = ne.evaluate_name("陳", "清澄", mode="real", include_wuge=True)
+        self.assertIn("偏剛硬", res_cqc["wuge"]["sancai"]["pattern"])
+
 
 if __name__ == "__main__":
     unittest.main()
